@@ -188,6 +188,21 @@ class Change:
             o.write(b'\0' * (sectors(self.size) * SECTOR - self.size))
 
 
+class Replace:
+    """Un archivo del disco reemplazado entero (puede cambiar de largo)."""
+
+    def __init__(self, data):
+        self.data = data
+
+    @property
+    def size(self):
+        return len(self.data)
+
+    def write(self, iso, f, o):
+        o.write(self.data)
+        o.write(b'\0' * (sectors(len(self.data)) * SECTOR - len(self.data)))
+
+
 def main():
     iso = Iso(sys.argv[1])
     dest = sys.argv[2] if len(sys.argv) > 2 else None

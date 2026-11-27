@@ -24,6 +24,7 @@ sys.path.insert(0, str(Path.home() / '.claude/loc-kit/tools'))
 import iso as isomod    # noqa: E402
 import scripts          # noqa: E402
 import uml              # noqa: E402
+import exe              # noqa: E402
 import xsarc            # noqa: E402
 
 LOCAL = (ROOT / '../local/xenosaga-episode-i').resolve()
@@ -56,6 +57,7 @@ def export_lines(iso):
             lines += scripts.export_file(path, g.file(path))
         for path in uml_paths(g):
             lines += uml.export_file(path, g.file(path))
+    lines += exe.export({n: iso.read(n) for n in exe.FILES})
     return lines
 
 
@@ -101,7 +103,13 @@ def pseudo(lines):
         for i in range(0, len(parts), 2):
             if re.search('[A-Za-z]', parts[i]):
                 parts[i] += sample
-        out[x['key']] = ''.join(parts)
+        es = ''.join(parts)
+        if 'max' in x and len(encode(es)) > x['max']:
+            # no se puede mover: solo las vocales con tilde, si caben
+            es = s.translate(str.maketrans('aeiou', 'áéíóú'))
+            if len(encode(es)) > x['max']:
+                es = s
+        out[x['key']] = es
     return out
 
 
@@ -134,6 +142,10 @@ def build(tr, out):
             ch = g.changes(files)
             moved += sum(len(c.tail) for c in ch.values())
             changes.update(ch)
+    files = {n: iso.read(n) for n in exe.FILES}
+    for n, data in exe.build(files, tr, encode).items():
+        if data != files[n]:
+            changes[n] = isomod.Replace(data)
     out.parent.mkdir(parents=True, exist_ok=True)
     iso.write(out, changes)
     print(f'ISO -> {out} ({moved // 1024} KB movidos al final de su grupo)')
