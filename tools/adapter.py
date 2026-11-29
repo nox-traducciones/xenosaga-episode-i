@@ -14,6 +14,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 import sys
 from pathlib import Path
 
@@ -27,6 +28,11 @@ import scripts          # noqa: E402
 import uml              # noqa: E402
 import exe              # noqa: E402
 import xsarc            # noqa: E402
+import evtxt            # noqa: E402
+import fixed            # noqa: E402
+import mapex            # noqa: E402
+import card             # noqa: E402
+import think            # noqa: E402
 
 LOCAL = (ROOT / '../local/xenosaga-episode-i').resolve()
 ORIGINAL = LOCAL / 'original.iso'
@@ -50,6 +56,17 @@ def uml_paths(group):
     return [e[0] for e in group.entries if e[0].startswith('sed/umn/') and e[0].endswith('.uml')]
 
 
+# archivos de datos sueltos: (patrón de la ruta, módulo con export_file/import_file)
+DATA = [
+    (re.compile(r'sed/umn/event\d+\.txt$'), evtxt),
+]
+
+
+def data_paths(group):
+    out = [(e[0], mod) for e in group.entries for pat, mod in DATA if pat.search(e[0])]
+    return out + [(e[0], mod) for e in group.entries for mod in (fixed, mapex, card, think) if mod.handles(e[0])]
+
+
 def export_lines(iso):
     lines = []
     for n in GROUPS:
@@ -58,6 +75,8 @@ def export_lines(iso):
             lines += scripts.export_file(path, g.file(path))
         for path in uml_paths(g):
             lines += uml.export_file(path, g.file(path))
+        for path, mod in data_paths(g):
+            lines += mod.export_file(path, g.file(path))
     lines += exe.export({n: iso.read(n) for n in exe.FILES})
     return lines
 
@@ -136,6 +155,11 @@ def build(tr, out):
             umls[int(path[-8:-4])] = new
             if new != data:
                 files[path] = new
+        for path, mod in data_paths(g):
+            data = g.file(path)
+            new = mod.import_file(path, data, tr, encode)
+            if new != data:
+                files[path] = new
         if any(p.endswith('.uml') for p in files):
             for lst in ('sed/umn/header.lst', 'sed/umn/dbheader.lst'):
                 data = g.file(lst)
@@ -147,7 +171,11 @@ def build(tr, out):
             moved += sum(len(c.tail) for c in ch.values())
             changes.update(ch)
     files = {n: iso.read(n) for n in exe.FILES}
-    for n, data in exe.build(files, tr, encode).items():
+    built = exe.build(files, tr, encode)
+    g0 = xsarc.Group(iso, '0')
+    _, starts = mapex.build(mapex.PATH, g0.file(mapex.PATH), tr, encode)
+    built['SLUS_204.69'] = mapex.patch_slus(built['SLUS_204.69'], exe.Elf(files['SLUS_204.69']), starts)
+    for n, data in built.items():
         if data != files[n]:
             changes[n] = isomod.Replace(data)
     out.parent.mkdir(parents=True, exist_ok=True)
