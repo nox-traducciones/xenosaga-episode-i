@@ -26,9 +26,9 @@ Cada fase cierra con su pull request (sin firma; lo fusiona el usuario). `loc.py
 
 Antes de esto no se decide nada más.
 
-- [ ] Extraer los archivos del juego, a una carpeta fuera del repo.
-- [ ] Adaptador: exportar el texto al formato común (`source` de `loc.json`) e importarlo de vuelta.
-- [ ] Ida y vuelta idéntica: exportar e importar sin cambios da los mismos archivos.
+- [x] Extraer los archivos del juego, a una carpeta fuera del repo.
+- [x] Adaptador: exportar el texto al formato común (`source` de `loc.json`) e importarlo de vuelta.
+- [x] Ida y vuelta idéntica: exportar e importar sin cambios da los mismos archivos.
 - [ ] Caracteres: si la fuente tiene las letras españolas, o cómo se agregan (T-5).
 - [ ] Límites: bytes, ancho y renglones de cada tipo de texto (T-3, T-4), y sus chequeos en `hooks`.
 - [ ] Pseudolocalización: todo el texto más largo y con letras españolas, en el juego, para ver cortes y glifos que faltan.
@@ -59,8 +59,7 @@ Obligatorio: sin él, `loc.py prepare` no arma lotes.
 - [ ] Ajustar documentos y roles con lo que salga (y volver a pasar el set de oro si cambia un prompt).
 
 ### Fase 6. Traducción
-
-- [ ] (una casilla por sección de `loc.json`: la pone `loc.py progress --readme`, y la marca cuando la sección llega al 100 %)
+- [ ] Otros
 
 ### Fase 7. Prueba en el juego
 
