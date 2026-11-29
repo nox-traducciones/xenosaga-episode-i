@@ -18,14 +18,19 @@ segmento que se carga en RELOC, por debajo de los overlays; el heap de crt0
 termina en 0x9AD910 y nada apunta a esa zona) y se corrigen sus referencias.
 No se puede mover una cadena sin referencias (está en un registro de largo
 fijo), una que se usa por gp ni una cuyo lui se comparte con otra cosa: esas
-llevan «max» (bytes, T-4).
+llevan «max» (bytes, T-4). Tampoco una que el código lee directamente (el
+compilador copia en línea las cadenas constantes con lwl/lwr o ldl/ldr y su
+largo fijo: «Changed to »): esas no pueden crecer, «max» es su largo original.
 """
+import bisect
 import re
 import struct
 
 from elfstr import Elf, TEXT
 
 GP = 0x4DFB70
+# lecturas: lb lh lwl lw lbu lhu lwr lwu ld lq ldl ldr
+LOADS = {0x20, 0x21, 0x22, 0x23, 0x24, 0x25, 0x26, 0x27, 0x37, 0x1E, 0x1A, 0x1B}
 RELOC = 0x9C0000
 RELOC_END = 0xA00000
 
@@ -46,6 +51,12 @@ IDENT = re.compile(rb'^[A-Z]{3,5}\d{2,3}[A-Z]?\s*$|^(Code|SourceFile|LineNumberT
 # rótulos en mayúsculas que sí se ven: los títulos de la ayuda de Xeno Card
 # (OV10, un bloque seguido), «AP MAX» y «HARD MODE»
 CAPS_UI = (('OV10.OVL', 0xA47F00, 0xA482E0), ('OV01.OVL', 0xA4DAA0, 0xA4DAA1), ('OV12.OVL', 0xA51658, 0xA51659))
+
+# funciones que reciben nombres internos o mensajes de depuración: una cadena que
+# solo se pasa a ellas no es texto del jugador
+NOT_TEXT_CALLS = {'RgError', 'RgWarn', '_Error', '_Error1', 'RgHeapDump_sub', 'tracePrint',
+                  'xglFontDebugPrintf', 'keyCmd2tid', 'xglSoundLoadEffect', '_LoadSequence',
+                  'RgWeaponSetup', 'InstanceOfRgHeap'}
 
 # nombres internos en CamelCase (KickEvent, MagicCarpetCome, BattleWindowTest, NaN)
 CAMEL = re.compile(rb'[a-z][A-Z]')
@@ -134,6 +145,8 @@ class Program:
         found = []
         hi = {}
         uses = {}
+        lo_reg = {}     # registro -> dirección de cadena que quedó en él (par lui/addiu)
+        starts = sorted(targets) if not words else None
         for i in range(0, end - start - 3, 4):
             off = sec_off + i
             w = struct.unpack_from('<I', d, off)[0]
@@ -148,9 +161,19 @@ class Program:
             for r in {rs, rt} if op != 0x0F else {rs}:
                 if r in hi:
                     uses[hi[r][1]] = uses.get(hi[r][1], 0) + 1
+            if not words and op in LOADS:
+                simm = imm - 0x10000 if imm & 0x8000 else imm
+                v = None
+                if rs in lo_reg:
+                    v = lo_reg[rs]
+                elif rs in hi:
+                    v = self._containing(starts, (hi[rs][0] + simm) & 0xFFFFFFFF)
+                if v is not None:
+                    found.append((v, ('inline', n, off)))
             if op == 0x0F:
                 hi[rt] = (imm << 16, off)
                 uses[off] = 0
+                lo_reg.pop(rt, None)
             elif op in (0x09, 0x0D, 0x19) and rs == 28 and op == 0x09:
                 v = (GP + (imm - 0x10000 if imm & 0x8000 else imm)) & 0xFFFFFFFF
                 if v in targets:
@@ -160,9 +183,37 @@ class Program:
                 v = (base + (imm - 0x10000 if imm & 0x8000 and op != 0x0D else imm)) & 0xFFFFFFFF
                 if v in targets:
                     found.append((v, ('pair', n, lui_off, off, rt == rs)))
+                    lo_reg[rt] = v
             if op == 0 and (w & 63) in (8, 9) or op in (2, 3):
                 hi = {}     # salto: el valor de los lui ya no sirve
+                lo_reg = {}
         return found, uses
+
+    def calls(self, key):
+        """Funciones que se llaman justo después de armar la cadena (primer jal en 12 instrucciones)."""
+        out = set()
+        for r in self.refs[key]:
+            if r[0] != 'pair':
+                continue
+            d = self.data[r[1]]
+            for i in range(1, 13):
+                w = struct.unpack_from('<I', d, r[3] + 4 * i)[0]
+                if w >> 26 == 3:
+                    t = (w & 0x3FFFFFF) << 2
+                    out.add(next((e.funcs[t] for e in self.elf.values() if t in e.funcs), hex(t)))
+                    break
+        return out
+
+    def _containing(self, starts, v):
+        """La cadena que contiene la dirección v (o los 8 bytes que siguen a su NUL)."""
+        i = bisect.bisect_right(starts, v) - 1
+        if i < 0:
+            return None
+        a = starts[i]
+        for key in (('SLUS_204.69', a),) + tuple((m, a) for m in FILES[1:]):
+            if key in self.strings:
+                return a if v < a + len(self.strings[key]) + 8 else None
+        return None
 
     def _refs(self):
         """Referencias de cada cadena. La copia de OV02 del ejecutable no se recorre:
@@ -212,7 +263,7 @@ class Program:
         if not refs:
             return False
         for r in refs:
-            if r[0] == 'gp':
+            if r[0] in ('gp', 'inline'):
                 return False
             if r[0] == 'pair' and self.lui_uses.get((r[1], r[2]), 99) > 1:
                 return False
@@ -229,6 +280,9 @@ def visible_keys(prog):
             v = struct.unpack('<I', t.ljust(4, b'\0'))[0]
             if prog.elf[n].off(v) is not None or 0xA00000 <= v < 0xA80000:
                 continue    # los bytes de un puntero, no texto
+        calls = prog.calls(key)
+        if calls and calls <= NOT_TEXT_CALLS:
+            continue
         if visible(t, any(n == f and lo <= a < hi for f, lo, hi in CAPS_UI)):
             out.append(key)
     return sorted(out, key=lambda k: (FILES.index(k[0]), k[1]))
@@ -241,7 +295,9 @@ def export(files):
         n, a = key
         t = prog.strings[key]
         item = {'key': f'exe/{n.split(".")[0]}#{a:06x}', 'en': t.decode('euc-jp')}
-        if not prog.movable(key):
+        if any(r[0] == 'inline' for r in prog.refs[key]):
+            item['max'] = len(t)        # se copia en línea con su largo: no puede crecer
+        elif not prog.movable(key):
             item['max'] = prog.slot(key)
         lines.append(item)
     return lines

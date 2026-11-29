@@ -27,6 +27,15 @@ class Elf:
         for s in secs:
             name = data[so + s[0]:data.index(b'\0', so + s[0])].decode()
             self.sections[name] = (s[3], s[4], s[5], s[2])     # addr, off, size, flags
+        self.funcs = {}         # dirección -> nombre de cada función (tabla de símbolos)
+        for s in secs:
+            if s[1] != 2:       # SHT_SYMTAB
+                continue
+            strtab = secs[s[6]][4]
+            for i in range(s[5] // 16):
+                nm, val, size, info = struct.unpack_from('<IIIB', data, s[4] + i * 16)
+                if info & 15 == 2:      # STT_FUNC
+                    self.funcs[val] = data[strtab + nm:data.index(b'\0', strtab + nm)].decode()
 
     def off(self, addr):
         for va, off, fs, fl in self.segs:
