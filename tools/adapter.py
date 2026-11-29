@@ -90,10 +90,10 @@ def pseudo(lines, skip=()):
     """Pseudolocalización: cada texto termina con todas las letras españolas.
 
     Alarga el texto (para ver cortes y cajas) y muestra si la fuente dibuja
-    bien los signos nuevos (T-5). En el ejecutable (menús, combate) el
-    agregado es proporcional, un 40 % del largo (lo que suele crecer el
-    español): con la muestra entera un rótulo corto se cuadruplica y no se
-    sabe si el límite real alcanza.
+    bien los signos nuevos (T-5). El agregado es proporcional, un 40 % del
+    largo (lo que suele crecer el español): con la muestra entera un rótulo
+    corto se cuadruplica y no se sabe si el límite real alcanza. Los signos
+    ya se probaron enteros en prueba-1 y prueba-2 (TECH.md).
     """
     import re
     sample = ' ¿Ñandú? ¡ÁÉÍÓÚÜ! «áéíóúü»'
@@ -106,10 +106,7 @@ def pseudo(lines, skip=()):
         parts = re.split(r'(/\[[^\]]*\]|\{[0-9A-F]{2}(?::[0-9A-F]+)?\}|\n)', s)
         for i in range(0, len(parts), 2):
             if re.search('[A-Za-z]', parts[i]):
-                if x['key'].startswith('exe/'):
-                    parts[i] += sample[:max(3, round(len(parts[i]) * 0.4))]
-                else:
-                    parts[i] += sample
+                parts[i] += sample[:max(3, round(len(parts[i]) * 0.4))]
         es = ''.join(parts)
         if 'max' in x and len(encode(es)) > x['max']:
             # no se puede mover: solo las vocales con tilde, si caben
