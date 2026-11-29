@@ -9,18 +9,23 @@ códigos EUC con primer byte >= 0xD0 a esa fuente:
     idx = (primero * 94 + segundo - 19745) & 0xffff
     fila = (~(idx >> 5)) & 7, con 0 y 1 intercambiados;  columna = idx & 31
 Así que cada signo de la fuente proporcional tiene un código EUC propio (T-5).
+
+Las posiciones son las de font1.tex, la fuente que usan el diálogo y los menús
+(prueba en PCSX2). font0.tex trae los mismos signos, pero con las agudas y las
+graves de e, i, o, u intercambiadas: si aparece en algún lado, hay que
+reordenar sus glifos.
 """
 
 ENC = 'euc-jp'
 
 # signo -> (fila, columna) en la fuente proporcional
 PROP = {}
-for row, chars in ((6, {'à': 1, 'â': 2, 'ä': 3, 'á': 4, 'ã': 6, 'ç': 7, 'è': 8, 'ê': 9, 'ë': 10, 'é': 11,
-                        'ì': 14, 'î': 15, 'ï': 16, 'í': 17, 'ñ': 18, 'ò': 20, 'ô': 21, 'ö': 22, 'ó': 23,
-                        'õ': 24, 'ù': 26, 'û': 27, 'ü': 28, 'ú': 29}),
-                   (7, {'À': 1, 'Â': 2, 'Ä': 3, 'Á': 4, 'Ã': 6, 'Ç': 7, 'È': 8, 'Ê': 9, 'Ë': 10, 'É': 11,
-                        'Ì': 12, 'Î': 13, 'Ï': 14, 'Í': 15, 'Ñ': 17, 'Ò': 19, 'Ô': 20, 'Ö': 21, 'Ó': 22,
-                        'Õ': 23, 'Ù': 25, 'Û': 26, 'Ü': 27, 'Ú': 28}),
+for row, chars in ((6, {'à': 1, 'â': 2, 'ä': 3, 'á': 4, 'ã': 6, 'ç': 7, 'é': 8, 'ê': 9, 'ë': 10, 'è': 11,
+                        'í': 14, 'î': 15, 'ï': 16, 'ì': 17, 'ñ': 18, 'ó': 20, 'ô': 21, 'ö': 22, 'ò': 23,
+                        'õ': 24, 'ú': 26, 'û': 27, 'ü': 28, 'ù': 29}),
+                   (7, {'À': 1, 'Â': 2, 'Ä': 3, 'Á': 4, 'Ã': 6, 'Ç': 7, 'É': 8, 'Ê': 9, 'Ë': 10, 'È': 11,
+                        'Í': 12, 'Î': 13, 'Ï': 14, 'Ì': 15, 'Ñ': 17, 'Ó': 19, 'Ô': 20, 'Ö': 21, 'Ò': 22,
+                        'Õ': 23, 'Ú': 25, 'Û': 26, 'Ü': 27, 'Ù': 28}),
                    (5, {'€': 6, '™': 7, '©': 8, '®': 9, 'ª': 11, 'º': 12, '¡': 19, '¿': 21}),
                    (4, {'«': 6, '»': 7}),
                    (3, {'—': 6})):

@@ -34,25 +34,37 @@ SLUS_DATA = ['.data', '.rodata', '.sdata']
 
 JP = re.compile(rb'[\xa4\xa5][\xa1-\xfe]|[\xb0-\xfe][\xa1-\xfe]')
 PATH = re.compile(rb'\.(xtx|bin|tex|lex|evt|jpg|ipu|dat|res|fpk|SWD|SED|SMD|cam|pss|IRX|ELF|vds|esd|jnt|uml|lst|txt|id|IMG|OVL|bxx|c|h)\b'
-                  rb'|\\|cdrom|host0|^[a-z]+:', re.I)
+                  rb'|\\|cdrom|host0|^[a-z0-9]+:', re.I)
 DEBUG = re.compile(rb'%[-0-9.]*[xXpf]|\(\)|==|!=|<=|>=|->|\bNIL\b|\*\*|ASSERT|\berr\b|failure|^sce|\bm_|\bp[A-Z]\w*'
                    rb'|\[%|=%|=\s*%|: %[dsx]|\n$|^\s*$|_')
 
 
 # identificadores con pinta de texto: modelos (GUNO021), atributos de Java, pruebas
 IDENT = re.compile(rb'^[A-Z]{3,5}\d{2,3}[A-Z]?\s*$|^(Code|SourceFile|LineNumberTable|InnerClasses|Synthetic|'
-                   rb'ConstantValue|Exceptions|LocalVariableTable)$|hoge|^[A-Z]+ [A-Z]*MOVE$')
+                   rb'ConstantValue|Exceptions|Exceotions|LocalVariableTable|Infinity)$|hoge|^[A-Z]+ [A-Z]*MOVE$'
+                   rb'|ABCDEFGHIJ|0123456789')
+# rótulos en mayúsculas que sí se ven: los títulos de la ayuda de Xeno Card
+# (OV10, un bloque seguido), «AP MAX» y «HARD MODE»
+CAPS_UI = (('OV10.OVL', 0xA47F00, 0xA482E0), ('OV01.OVL', 0xA4DAA0, 0xA4DAA1), ('OV12.OVL', 0xA51658, 0xA51659))
+
+# nombres internos en CamelCase (KickEvent, MagicCarpetCome, BattleWindowTest, NaN)
+CAMEL = re.compile(rb'[a-z][A-Z]')
 
 
-def visible(t):
+def visible(t, caps_ok=False):
     """¿Es texto que ve el jugador?"""
-    if JP.search(t) or PATH.search(t) or DEBUG.search(t) or IDENT.search(t):
+    if JP.search(t) or PATH.search(t) or DEBUG.search(t) or IDENT.search(t) or CAMEL.search(t):
+        return False
+    if not caps_ok and not re.search(rb'[a-z]', t):
+        # sin minúsculas: nombres internos (MAP, CAM, MOT, SHION, UKUN, REGISTCF,
+        # DRILL STOP). Algún rótulo en mayúsculas puede quedar fuera (PAUSE, TECH):
+        # se agrega a mano cuando se confirme en el juego que se ve.
         return False
     words = re.findall(rb'[A-Za-z]{3,}', t)
     if not words:
         return False
     if b' ' not in t.strip() and b'\n' not in t:
-        # una palabra suelta: nombre propio o rótulo con mayúscula (Hydra, Equip, MEMORY)
+        # una palabra suelta: nombre propio o rótulo con mayúscula (Hydra, Equip)
         return bool(re.fullmatch(rb"[A-Z][A-Za-z.'\-]+[0-9]*|[A-Z][A-Z0-9.\-]+", t.strip()))
     return True
 
@@ -217,7 +229,7 @@ def visible_keys(prog):
             v = struct.unpack('<I', t.ljust(4, b'\0'))[0]
             if prog.elf[n].off(v) is not None or 0xA00000 <= v < 0xA80000:
                 continue    # los bytes de un puntero, no texto
-        if visible(t):
+        if visible(t, any(n == f and lo <= a < hi for f, lo, hi in CAPS_UI)):
             out.append(key)
     return sorted(out, key=lambda k: (FILES.index(k[0]), k[1]))
 

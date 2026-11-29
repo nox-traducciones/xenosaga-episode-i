@@ -1,8 +1,9 @@
 """Adaptador de Xenosaga Episode I (PS2, USA) para el kit de traducción.
 
   adapter.py export          ISO original -> source de loc.json (formato común)
-  adapter.py import [--out ISO] [--pseudo]
-                             translation/ -> ISO traducida
+  adapter.py import [--out ISO] [--pseudo [--skip PREFIJO ...]]
+                             translation/ -> ISO traducida (--skip: esas claves
+                             quedan en inglés; para aislar un problema en la prueba)
   adapter.py roundtrip       exporta, importa sin cambios y compara la ISO byte a byte
 
 Rutas (fuera del repo, REPO.md «Archivos»):
@@ -85,7 +86,7 @@ def read_translation():
     return corpus.translations()
 
 
-def pseudo(lines):
+def pseudo(lines, skip=()):
     """Pseudolocalización: cada texto termina con todas las letras españolas.
 
     Alarga el texto (para ver cortes y cajas) y muestra si la fuente dibuja
@@ -96,7 +97,7 @@ def pseudo(lines):
     out = {}
     for x in lines:
         s = x['en']
-        if x.get('note', '').startswith('nombre'):
+        if x.get('note', '').startswith('nombre') or x['key'].startswith(tuple(skip)):
             out[x['key']] = s
             continue
         parts = re.split(r'(/\[[^\]]*\]|\{[0-9A-F]{2}(?::[0-9A-F]+)?\}|\n)', s)
@@ -181,6 +182,7 @@ def main():
     p = sub.add_parser('import')
     p.add_argument('--out', default=str(BUILD / 'xenosaga-es.iso'))
     p.add_argument('--pseudo', action='store_true')
+    p.add_argument('--skip', nargs='*', default=[])
     sub.add_parser('roundtrip')
     a = ap.parse_args()
     if a.cmd == 'export':
@@ -189,7 +191,7 @@ def main():
         roundtrip()
     else:
         if a.pseudo:
-            tr = pseudo(export_lines(isomod.Iso(ORIGINAL)))
+            tr = pseudo(export_lines(isomod.Iso(ORIGINAL)), a.skip)
         else:
             tr = read_translation()
         build(tr, Path(a.out))
