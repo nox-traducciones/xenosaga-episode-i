@@ -10,10 +10,9 @@
   "requirements": "",
   "install": [],
   "downloads": [],
+  "igdb": 1227,
   "art": {
-    "cover": "art/cover.jpg",
     "wide": "art/wide.jpg",
-    "card": "cover",
     "fill": ""
   }
 }
