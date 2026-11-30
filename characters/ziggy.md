@@ -1,0 +1,51 @@
+# Ziggy
+
+Ficha del perfilador, aprobada por el usuario [DECISIONS 2026-11-30]. Los tratos marcados como dudosos o «se confirma» quedan con la propuesta y se confirman al llegar a sus escenas. En el original aparece como hablante con los nombres `Ziggy` (campo), `ziggy` y `ジギー` (escenas), y también `Ziggurat 8` (campo, small/scene/ST0810, ST0819, ST0820, ST0829, ST0840, ST0849, ST0850): es el mismo personaje y la ficha vale para todos. Las líneas de `Ziggurat 8` no están en `build/work/profiles/ziggy.txt`; se leyeron igual. Sus líneas son solo suyas: las variantes de la misma réplica que dicen otros miembros del grupo (small/scene/ST2110, ST2160, ST1805) tienen clave propia, así que sus líneas pueden concordar en masculino.
+
+- **Género:** masculino. Lo marca el juego: dice de sí mismo *technically I am still a man* (*一応男だ*, small/scene/ST0601:0444) y *a machine like me is preparing a bed for himself* (small/scene/ST0581:0435); en el comité hablan de él como *this man* (vda/scene/SCE02001A:2444); Jr. lo llama *オッサン* (small/scene/ST2020:0514). En la versión de apoyo dice *俺*. En sus propias líneas casi nunca se marca el género; cuando haga falta, va en masculino.
+- **Trato (propuesta, E-30):** sale de la versión de apoyo (E-1). Habla llano (*だ*, *か*, *君*, *お前*) con casi todos, también con desconocidos desde la primera frase; *です/ます* solo con el comité que le encarga la misión. Los honoríficos no aparecen en sus líneas (llama a todos por el nombre solo: *モモ*, *シオン*).
+  - **Tú:**
+    - Shion (*君がこの船の責任者か？*, small/scene/ST0540:0690; *君の都合を優先するといい*, small/scene/ST0601:0444; *どうしたんだ、顔色が良くないようだが？*, small/scene/ST2020:0470). Shion le habla de usted (ficha de Shion: *ジギーさん* y *です/ます*), así que el trato entre los dos es asimétrico, como en el japonés.
+    - MOMO (*おまえは笑うかもしれないが*, vda/scene/SCE02041:1922; *…ついてこれるか？*, small/scene/ST0701:0317; *俺のことより自分の身を心配しろ*, small/scene/ST0840:0599). Lo que MOMO le dice a él lo fija su propia ficha.
+    - Allen (*モモを見なかったか*, mpeg2/scene/SCE03038:1632). Allen le habla de usted (ficha de Allen, mpeg2/scene/SCE03038:1700): asimétrico, como en el japonés.
+    - Jr. (*頼む*, mpeg2/scene/SCE03038:1734; *精神リンクのリバース*, mpeg2/scene/SCE03047A:1999). Jr. le habla llano y lo llama *オッサン* (small/scene/ST2020:0514): simétrico.
+    - chaos (*要するにこの世界は……常に変化するということか*, mpeg2/scene/SCE03024:1986, 2446, 2328).
+    - Matthews, el capitán del Elsa (*無論だ*, vda/scene/SCE02030:2306).
+    - Hammer (*どうした、アレンが一緒ではないのか？*, small/scene/ST0520:0971).
+    - El Profesor y su ayudante Scott (small/scene/ST2110). Con el Profesor es brusco: lo llama *老人* y *アンタ* (*……おい、老人。ここで一体何をしているんだ？*, ST2110:2709; *……ところでアンタの名前は？*, ST2110:2426). A Scott: *で、なんと呼ぼう？「スコット」で構わないか？* (ST2110:3161).
+  - **Usted:**
+    - El comité que le encarga la misión (vda/scene/SCE02001A). Ahí cambia a *私* y a *です/ます* con fórmulas de respeto: *この少女の確保を優先しろとおっしゃるわけですね* (SCE02001A:2920), *一つ希望を申し上げてもよろしいでしょうか* (SCE02001A:2278), *ありがとうございます* (SCE02001A:2452). Es el único lugar de la muestra donde habla así.
+  - **Sin líneas directas en la muestra (propuesta para confirmar al llegar a sus escenas):**
+    - KOS-MOS: se propone tú, por coherencia con cómo habla con todo el grupo. KOS-MOS le habla de usted (ficha de KOS-MOS), así que sería asimétrico. Sus preguntas al grupo (*炉心の場所は分かるか？*, small/scene/ST3090:0444) no van claramente a ella.
+    - Gaignun: solo dice su nombre y su cargo, sin hablarle (mpeg2/scene/SCE03003D:1725, 1864). Dudoso: se propone tú, como con Matthews y el Profesor; la alternativa es usted, porque es el anfitrión y el jefe de la Fundación. Lo decide el usuario.
+    - El comandante Cherenkov: no le habla; con Shion lo nombra *中佐* (small/scene/ST0580:0609). Se propone tú, porque no es su superior y Ziggy solo cambia de trato con quien le da órdenes; la alternativa es usted, por ser oficial. Lo decide el usuario.
+  - **Plural:** siempre *ustedes* (E-11): *お前達だけで楽しんでくるといい* (small/scene/ST1800:0806), *二人とも落ち着かないか！！* (small/scene/ST2110:2411).
+- **Registro:** sobrio, seco y directo, de soldado veterano. Frases cortas, sin adornos ni coloquialismos marcados; en inglés usa pocas contracciones cuando aconseja o informa (*I do not think you need to be overly concerned*, small/scene/ST0580:0609; *We cannot have him delaying our departure*, small/scene/ST0581:0362; *We must hurry*, small/scene/ST0541:0730), aunque no tanto como KOS-MOS (*It's okay. I didn't go all out.*, small/scene/ST1751:0511). En español: frases completas y cortas, sin muletillas juveniles, pero naturales (E-21); no tan formal como KOS-MOS. Varía según la situación:
+  - Informa y analiza como en una operación: *The enemy units that invaded the ship are the U-TIC Organization's Auto-Techs. Basically, they're unmanned craft.* (small/scene/ST0540:0801), *It wouldn't be possible to manufacture A.G.W.S. here.* (small/scene/ST2110:2788), *They were transferred to Miltia for treatment, just like those Realians we saw earlier. An odd coincidence.* (small/scene/ST3080:0586).
+  - En los monólogos de infiltración piensa en voz alta, entre paréntesis en inglés: *(Let's see...the mission objective is to rescue a 100-Series Realian.)* (small/scene/ST0810:0489), *(It would be best not to run, in order to avoid alerting the enemy.)* (small/scene/ST0820:0473). Algunos son tutoriales y nombran botones (*R2 Button*, small/scene/ST0820:0451).
+  - Con Shion es cortés a su manera: duda, cede y ayuda (*……わかった。そういうことならば協力しよう*, small/scene/ST0580:0527); se disculpa y agradece con pocas palabras (*Sorry for all the trouble. Thank you.*, *すまない。よろしく頼む。*, small/scene/ST0580:0591).
+  - Con MOMO es protector y paternal, a veces evasivo con lo que ella no entiende: *Hmm...well, she means, take good care of yourself.* (small/scene/ST0581:0377).
+  - Con el comité es disciplinado y formal, y pide las cosas con rodeos corteses (*I don't mean to demand any compensation, but...may I make one request?*, vda/scene/SCE02001A:2278).
+  - Con el Profesor es brusco e impaciente: *Hey, old man* (small/scene/ST2110:2709), *An utterly rude old man.* (ST2110:2371), *There's no talking sense with this old man.* (*やれやれ、全く常識の通じん老人だ……*, ST2110:3244).
+  - Humor seco, sin cambiar el tono: *she might not look it, but she's actually more useful than me.* (small/scene/ST0540:0814), *Cleaning? I don't mind helping, if you don't care what happens.* (small/scene/ST2110:2479), *Heh, you're quite the romanticist.* (*……ふ、随分とロマンチストだな……*, ST2110:2696). Habla de sí mismo como máquina sin dramatismo (*98% of my body may be machine*, small/scene/ST0601:0444; *This body's getting pretty old.*, vda/scene/SCE02041:1757). No se le agrega ni se le quita gracia.
+- **Muletillas y tics:**
+  - Preguntas cortas cuando alguien se le acerca: *What is it?* (*どうした？*; small/scene/ST0580:0615, ST0630:0460, ST0631:0366) e *Is something the matter?* (*どうかしたのか？*; small/scene/ST1751:0509, ST2160:0779, ST2110:2795).
+  - Acepta con una pausa: *All right.* (*……わかった。*; small/scene/ST0580:0527, ST0581:0362, ST0630:0392).
+  - Fórmulas de acuerdo militares: el japonés repite *了解した* / *了解だ* y el inglés las varía: *Right.* (small/scene/ST0540:0757), *Affirmative.* (small/scene/ST0840:0598), *Roger that.* (small/scene/ST2110:3083), *Understood.* (ST2110:3257), *I see.* (ST2110:2742). También *Of course.* (*無論だ*, vda/scene/SCE02030:2306) y *Agreed.* (*同感だ*, small/scene/ST0691:0497).
+  - Pausas y frases que quedan abiertas: en japonés muchas líneas empiezan con *……*; en inglés a veces van como *...* (*Call me Ziggy...*, small/scene/ST0540:0697; *Joachim Mizrahi...*, small/scene/ST1760:0336). Donde el inglés no los pone, no se agregan (E-3).
+  - Interjecciones mínimas: *Hmm* (*ん*; small/scene/ST0581:0377, ST2110:2720), *Heh* (*ふ*; ST2110:2696).
+  - Apartes entre paréntesis en el Profesor: *(What a pushy old man.)* (small/scene/ST2110:2297), *(This is too absurd for words.)* (ST2110:2294).
+- **Groserías:** casi ninguna. Lo más fuerte es *These guys are certainly not idiots.* (*流石に、馬鹿ではないな*, small/scene/ST0831:0340) y llamar *old man* al Profesor (*老人*): brusco, no insultante. Se mantiene la intensidad (E-22): ni más ni menos.
+- **Ejemplos:**
+  - small/scene/ST0581:0432 y ST0581:0362: seco y llano con Shion, que le habla de usted: *The Commander can take care of himself. I do not think you need to be overly concerned.* / *All right. We cannot have him delaying our departure. I will help you look for him.*
+  - vda/scene/SCE02001A:2278: formal con el comité (usted): *I don't mean to demand any compensation, but...may I make one request?*
+  - small/scene/ST2110:2709: brusco con el Profesor: *Hey, old man, what are you doing here?*
+  - small/scene/ST0540:0814: humor seco: *Yes, she might not look it, but she's actually more useful than me.*
+- **Dudas para el usuario:**
+  - Trato con Gaignun y con Cherenkov (ver *Trato*).
+  - small/scene/ST0849:0605 (*Hmm...it can't be helped. The continuation will be in the product version....*, final de la demo): la versión de apoyo de esa clave no corresponde al inglés (trae el texto de otra línea del mismo archivo, *…と、いきたいところだけど、もう時間だよ。今日はここまで。*), así que no se usó. Puede que la línea no sea de Ziggy: lo confirma el contexto al traducirla.
+  - Las líneas con hablante `Ziggurat 8` no están en el perfil `ziggy.txt`; si deben traducirse con esta ficha, conviene agregarlas.
+- **Fuente:** se leyeron sus 190 líneas del perfil, todas, con la versión de apoyo de cada una, y las 24 líneas con hablante `Ziggurat 8`. Contexto:
+  - Escenas completas: vda/scene/SCE02001A, SCE02030 (en torno a sus líneas), SCE02041; mpeg2/scene/SCE03003D, SCE03024, SCE03038, SCE03047A (en torno a sus líneas, unas seis líneas antes y después).
+  - Campo, con unas cuatro líneas de contexto antes y después: small/scene/ST0520, ST0540, ST0541, ST0560, ST0580, ST0581, ST0601, ST0630, ST0631, ST0690, ST0691, ST0701, ST0830, ST0831, ST0849, ST1220, ST1710, ST1751, ST1760, ST1800, ST1801, ST1805, ST1845, ST2020, ST2160, ST2711, ST3070, ST3080, ST3090. Archivo completo: small/scene/ST0840.
+  - small/scene/ST2110 (45 líneas): cada línea con la anterior y la siguiente, que suelen ser las variantes de la misma réplica de otros personajes.

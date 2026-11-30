@@ -1,0 +1,41 @@
+# KOS-MOS
+
+Ficha del perfilador, aprobada por el usuario [DECISIONS 2026-11-30]. Los tratos marcados como dudosos o «se confirma» quedan con la propuesta y se confirman al llegar a sus escenas. En el original aparece como hablante con los nombres `KOS-MOS` (campo) y `kosmos` (escenas): es el mismo personaje y la ficha vale para los dos. Sus líneas son solo suyas: en el campo, las variantes de la misma réplica que dicen otros personajes tienen clave propia (small/scene/ST2110), así que sus líneas pueden concordar en femenino.
+
+- **Género:** femenino. Lo marca el juego: los demás hablan de ella con *she/her* (small/scene/ST0570:0483, ST0610:0503; mpeg2/scene/SCE03002:2282) y la llaman *sweetheart* (vda/scene/SCE01041:1412). En sus propias líneas casi nunca se marca el género; cuando haga falta (*lista*, *preparada*), va en femenino.
+- **Trato (propuesta, E-30):** sale de la versión de apoyo (E-1): habla con *です/ます* a todos, sin excepción, también a Shion, que la creó y le habla en confianza. Se propone usted con todos, para que se note su formalidad de máquina. Los honoríficos que trae la versión de apoyo (*スコットクン*) no se conservan (E-31).
+  - **Usted:**
+    - Shion (*どうしました、シオン？*, *シオン、すでに理解していると思いますが*; small/scene/ST0570, ST0571; vda/scene/SCE01001). La llama por el nombre a secas, sin título. Shion le habla de tú (ficha de Shion), así que el trato entre las dos es asimétrico. **Decidido: usted** [DECISIONS 2026-11-30], también con ella: suena más a máquina.
+    - MOMO (small/scene/ST0610, ST0611, ST0616). Le contesta sin dirigirse a ella por el nombre; en la versión de apoyo, *です/ます*.
+    - El Profesor y el ayudante Scott (small/scene/ST2110). Al Profesor lo llama *Professor* (*ハカセ*) y a Scott le pregunta el nombre con *あなた* (ST2110:2425). Dos líneas van en forma llana y cortada (*見られるが……*, ST2110:3241; *持参したのだが……*, ST2110:3276): son frases a medias de informe, no un cambio de trato.
+    - El capitán Matthews y la tripulación del Elsa (vda/scene/SCE01041). Habla con *です/ます* y fórmulas corteses (*ご心配なく*, *していただければ*) aunque amenace.
+    - Chaos, Jr., Ziggy, Allen y el comandante Cherenkov: en la muestra no les habla directamente (las líneas del grupo son informes al equipo o hablan de ellos en tercera persona: *Commander Cherenkov*, *アンドリュー中佐*, small/scene/ST0570:0558). Se propone usted por coherencia; se confirma al llegar a sus escenas.
+  - **Plural:** siempre *ustedes* (E-11). Al grupo le propone en primera persona del plural (*I suggest we return*, small/scene/ST2711:0444).
+- **Registro:** formal, preciso y sin emoción aparente; habla como un sistema de combate que informa. En inglés casi no usa contracciones (*I do not*, *It is not*, *There is no*, *That will not be necessary*); las dos que aparecen son excepciones (small/scene/ST0690:0501, ST0230:0556). En español, frases completas y correctas, sin coloquialismos ni diminutivos, pero naturales (E-21): formal no es acartonado.
+  - Lenguaje de informe militar y técnico: *Affirmative.*, *Understood.*, *Target input complete.*, *Shifting to primary objective*, *commence*, *readings*, *priority*. Frases nominales sin verbo: *An outdated facility.* (small/scene/ST2110:2370), *Frequency, 2020.* (vda/scene/SCE01041:1185).
+  - Cifras exactas con decimales: *2143.15 seconds* (small/scene/ST0681:0538), *an 82.256% chance* (small/scene/ST2110:3256), *one minute, 45 seconds* (vda/scene/SCE01041:1497), *22%* (vda/scene/SCE01001:1763). Van con E-57 y E-62; no se redondean.
+  - Corrige y aconseja en forma de pregunta cortés (*思いますが？*, *べきなのでは？*): *shouldn't you go to the catapult deck at the bow?* (small/scene/ST0570:0488), *perhaps we should commence a search for her?* (small/scene/ST1760:0374).
+  - Toma lo humano al pie de la letra y lo declara ilógico: *Being well is not a phrase that is applicable to me.* (small/scene/ST0570:0507), *this is an illogical human notion* (small/scene/ST2110:2511), *illogical human thought* (vda/scene/SCE01001:2566).
+  - Humor seco involuntario, que sale de la literalidad: *Dish washing requires a rather fine adjustment of one's power output.* (small/scene/ST0610:0452), *something on the order of "curiosity" in human terms* (small/scene/ST2110:3175). No se le agrega gracia ni se le quita: el efecto está en decirlo sin inmutarse.
+  - Amenaza con la misma cortesía y calma con que informa: *Failure to comply will result in the destruction of this window.* (vda/scene/SCE01041:1183), *If you do so, I will destroy the engine, and the entire ship with it.* (vda/scene/SCE01041:1206).
+- **Muletillas y tics:**
+  - Respuestas de una palabra o de fórmula: *Affirmative.* (*了解しました*; small/scene/ST0570:0466, vda/scene/SCE01001:1756), *Understood.* (small/scene/ST2110:3258), *Very well then.* (*承知しました*; ST2110:3260), *I see.* (*そうですか*; vda/scene/SCE01001:1989), *Fine.* / *There are no problems.* (mpeg2/scene/SCE03009A). Conviene fijar una traducción para cada fórmula y repetirla.
+  - Peticiones con *Please*: *Please open your communications line.*, *Please open the cargo bay.* (vda/scene/SCE01041), *Shion, please select...* (small/scene/ST0210:0323).
+  - Habla de sí misma en términos de sistema: *All systems are normal.*, *my emotion module*, *The algorithms I have been programmed with* (vda/scene/SCE01001), *I was built to carry out my missions faithfully.* (small/scene/ST2110:2749).
+  - Una vez nombra a MOMO por su designación de modelo en lugar del nombre (small/scene/ST2160:0766).
+  - En la versión de apoyo muchas líneas empiezan con *……* (pausa de procesamiento); en inglés casi no se ven. Se siguen los puntos suspensivos del inglés (E-1), sin agregarlos.
+  - Errores de tipeo del original que no son tics y no se imitan: *If you are to going to* (small/scene/ST0570:0488, ST0571:0343), *I believe she no longer at this location* (small/scene/ST2160:0757). Tampoco *please determine battle party* sin artículo (small/scene/ST0690:0501): parece descuido, no estilo.
+- **Groserías:** ninguna en sus 139 líneas. No se le agregan (E-22). Ni siquiera cuando amenaza sube el tono: la dureza está en el contenido, no en las palabras.
+- **Ejemplos:**
+  - small/scene/ST0570:0535: trato con Shion, corrección cortés: *Shion, I believe you already realize this, but this is not the catapult.*
+  - small/scene/ST0570:0507: literalidad y registro de sistema: *My systems are simply functioning within their specified parameters. Being well is not a phrase that is applicable to me.*
+  - small/scene/ST2110:3256: cifras exactas y tono de informe con el Profesor: *Under the circumstances, there is an 82.256% chance that the professor is at fault.*
+  - vda/scene/SCE01041:1187 y 1497: cortesía fría con la tripulación del Elsa: *Had you accommodated me from the outset, we would have saved one minute, 45 seconds.*
+- **Dudas para el usuario:**
+  - small/scene/ST0230:0534 (*I'd like to help out today, Shion. I'm ready.*): no suena a ella (dos contracciones, tono casual, *help out*) y parece una réplica de MOMO. Durante la lectura, la versión de apoyo emparejaba esta clave con una línea de MOMO (*今日はモモも手伝うね。シオンさん、よろしく。*); luego se actualizó `support.jsonl` y ahora no tiene japonés. Se deja pendiente quién la dice; no se usó para la ficha.
+  - small/scene/ST1805:0733 (*The search for MOMO takes priority...*): en la versión de apoyo va entre comillas y con *か……* (*『モモの探索が、優先事項』か……*), como si alguien citara la frase. Se traduce como suya mientras el original la atribuya a ella; se señala por si es una cita.
+  - small/scene/ST1770:0499 (*I concur with your opinion.*): las líneas de alrededor son de Allen, pero en la versión de apoyo dice que coincide con la opinión de Shion (*私もシオンの意見に同感です*). Se le habla a Shion.
+  - Versión de apoyo emparejada con otra línea (no se usó para esas líneas): small/scene/ST0210:0286 y 0311, ST2110:3299; vda/scene/SCE01001:1752 y 2149 (traen réplicas de Shion).
+- **Fuente:** se leyeron sus 139 líneas, todas, con unas cuatro líneas de contexto antes y después y la versión de apoyo de cada una. Archivos completos: small/scene/ST0230, ST1770, ST1805.
+  - Campo: small/scene/ST0210, ST0230, ST0324, ST0325, ST0570, ST0571, ST0610, ST0611, ST0616, ST0681, ST0690, ST1760, ST1770, ST1800, ST1805, ST1845, ST2110, ST2160, ST2711, ST3140.
+  - Escenas: vda/scene/SCE01001, SCE01041; mpeg2/scene/SCE03002, SCE03009A.

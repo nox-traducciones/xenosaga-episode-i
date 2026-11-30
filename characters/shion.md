@@ -1,0 +1,62 @@
+# Shion
+
+Ficha del perfilador, aprobada por el usuario [DECISIONS 2026-11-30]. Los tratos marcados como dudosos o «se confirma» quedan con la propuesta y se confirman al llegar a sus escenas. En el original aparece como hablante con los nombres `Shion`, `shion`, `シオン`, `shion_h`, `shion2` y `SHION`: es el mismo personaje y la ficha vale para todos.
+
+- **Género:** femenino. Lo marca el juego: la llaman *missy* y *Miss* (small/scene/ST0030:0567, ST0030:0599), *young woman* (vda/scene/SCE02041:1948), *Attagirl* (small/scene/ST0620:0611), y los demás hablan de ella con *she/her* (small/scene/ST2160:0823, vda/scene/SCE01012:0426). En la versión de apoyo usa partículas femeninas (*わ*, *よ*, *かしら*). Sus líneas son solo suyas: las variantes que en algunas escenas dicen otros personajes tienen clave propia, así que sus líneas pueden concordar en femenino.
+- **Trato (propuesta, E-30):** sale de la versión de apoyo (E-1): *です/ます* con unos y habla llana con otros. Los honoríficos (*アレン君*, *モモちゃん*, *ジギーさん*, *ケイオス君*, *Ｊｒ．君*) no se conservan (E-31): el respeto pasa al tú o usted.
+  - **Tú:**
+    - Allen (habla llana y bromas; vda/scene/SCE01012, small/scene/ST0590).
+    - KOS-MOS (vda/scene/SCE01001, small/scene/ST0570).
+    - MOMO (vda/scene/SCE02030, mpeg2/scene/SCE03002).
+    - chaos (vda/scene/SCE02009, small/scene/ST0520).
+    - Jr. (small/scene/ST1712, mpeg2/scene/SCE03029).
+    - Su equipo de Vector: Togashi, Evelyn, Janice, Karol, John Bell, Basil, los operadores (small/scene/ST0010, vda/scene/SCE01007A1).
+    - Hammer (small/scene/ST0510:0781).
+    - El Profesor y el ayudante Scott (small/scene/ST2110). Con el Profesor la primera pregunta es cortés (ST2110:2606) y después habla llano todo el tiempo; se propone tú desde el principio para no cambiar el trato.
+    - Ukun, la IA de la U.M.N. (sed/umn/event01).
+    - Luty y los niños (small/scene/ST1220).
+    - Los Realians a los que atiende (small/scene/ST0060).
+    - Su hermano (vda/scene/SCE01018).
+    - elly (mpeg2/scene/SCE03021: *お願い教えて*). Son pocas líneas; se confirma al llegar a la escena.
+  - **Usted:**
+    - Cherenkov, el comandante (*中佐*; small/scene/ST0110, ST0550, ST0570, ST0590; vda/scene/SCE02013B, SCE02041). Con él usa *です/ます* también cuando lo regaña en broma (ST0550:0548, ST0570:0471).
+    - El capitán de la Woglinde y los oficiales del puente (small/scene/ST0110:0719).
+    - Ziggy (*ジギーさん* y *です/ます* en small/scene/ST0581, ST0630, ST0691). En la muestra no cambia de trato.
+    - Matthews, el capitán del Elsa (*船長さん*; small/scene/ST0530).
+    - Gaignun (*はじめまして、お世話になります*; mpeg2/scene/SCE03003D). Son pocas líneas.
+    - Holgar (*ホルガーさん*; small/scene/ST0140).
+    - El sargento Swaine (*曹長さん*; small/scene/ST0100).
+    - Caspase, el oficial médico (small/scene/ST0060:1439, ST0060:1333).
+    - Los marines y los desconocidos de la Woglinde (small/scene/ST0070).
+    - Los funcionarios del gobierno en un trámite formal (mpeg2/scene/SCE03029:1932).
+  - **Tony: usted** [DECISIONS 2026-11-30]. En la versión de apoyo le habla con *です/ます* (small/scene/ST0620:0720, ST0620:0598; ST0510:0786, ST0510:0776), aunque él le habla en confianza.
+  - **Plural:** siempre *ustedes* (E-11).
+- **Registro:** casual, cálido y expresivo, con bastante humor; se vuelve técnico y preciso cuando explica algo de su trabajo (jerga de ingeniería y de psicología: *Encephalon*, *Hilbert Effect*, *identity diffusion*, *self-preservation*). Varía según con quién habla:
+  - Con KOS-MOS, MOMO, los Realians y los niños es maternal y de hermana mayor: *Leave it to me!* (small/scene/ST1220:0948, *お姉さんに任せなさい*), *Really, why can't you understand my parental concerns for you?* (small/scene/ST0570:0516).
+  - Con Allen es mandona y burlona: *it's not very manly of you* (small/scene/ST0590:0788), *Girls won't like you if you're so annoying!* (small/scene/ST0590:0715).
+  - Con superiores y desconocidos es cortés y a veces se pone nerviosa. Con los marines pesados de la Woglinde se le nota la incomodidad (small/scene/ST0070:0640, ST0070:0677).
+  - En la U.M.N. es explicativa, con frases largas de tutorial, y le contesta con ironía a Ukun: *Yeah, yeah. That's what you REALLY wanted to tell me, isn't it.* (sed/umn/event01:31).
+- **Muletillas y tics:**
+  - Empieza muchas frases con *Oh,* (cerca de 100 de sus líneas), *Hmm...* y *Umm...*/*Uh...* (dudas). En japonés: *あ*, *うーん*, *えーと*.
+  - *Sheesh* y *Really,* o *Oh,* para la exasperación cariñosa (japonés *もう！*, *まったく*): small/scene/ST0550:0548, ST0590:0738.
+  - Muletillas al final: *you know*, *okay?*. Despedidas cortas: *See ya!*, *Bye!* (vda/scene/SCE01012:0500, vda/scene/SCE02009:2011).
+  - *Yeah, yeah* / *Yes, yes, all right* (*ハイハイ*) cuando le dan la razón a alguien a regañadientes (sed/umn/event01:31, small/scene/ST2110:3320).
+  - Frase hecha de confianza en sí misma: *should be a piece of cake* / *it's a piece of cake!* (*ちょちょいのちょい*; small/scene/ST0510:0835, ST0520:0975).
+  - Separa en sílabas lo que quiere enseñar: *Go-od mor-ning.* (small/scene/ST0550:0509).
+  - Tartamudea cuando se pone nerviosa: *W-well, i-it was good.* (small/scene/ST0010:1037), *T-thank you very much.* (small/scene/ST0140:0814). Va con E-55.
+  - Muchos puntos suspensivos y frases cortadas en las escenas serias.
+  - Piensa en voz alta entre paréntesis: *(Is something going on here?)* (small/scene/ST0010:0813), *(Boy, he's really gone off the deep end...)* (small/scene/ST0140:0646).
+  - Malentendidos cómicos tomados al pie de la letra (small/scene/ST0070:0687, ST0070:0609: *stinks* / *pulling strings*). Son juegos de palabras: van con E-20 y E-23.
+- **Groserías:** casi ninguna, de intensidad muy baja. Solo *Sheesh* (7 veces), *Oh, god* (small/scene/ST0060:1481), *stupid* (a su hermano, vda/scene/SCE01018:0487) y *playing dumb* (small/scene/ST2110:2292). No se le agregan groserías ni se suben de tono (E-22).
+- **Ejemplos:**
+  - small/scene/ST0590:0712: trato con Allen, mandona y en confianza: *Oh, give it up! It'll be okay! Trust me!*
+  - small/scene/ST0550:0502: cortés con Cherenkov aunque lo regañe: *Don't you think even a soldier could give a decent morning greeting?*
+  - small/scene/ST0581:0366: cortés con Ziggy: *But in the event something did happen, I would feel more secure if you were with me.*
+  - vda/scene/SCE01001:2188: tono cálido con KOS-MOS: *Well...I hope you'll be able to... understand someday.*
+  - small/scene/ST0510:0835: humor y confianza: *I may not look it, but I did develop KOS-MOS after all!*
+- **Fuente:** se leyeron completos, con el contexto de todo el archivo y la versión de apoyo en las líneas de Shion:
+  - Campo, archivos completos: small/scene/ST0010, ST0030, ST0110.
+  - Campo, sus líneas con el contexto de alrededor: small/scene/ST0060 (muestra), ST0070, ST0100, ST0140, ST0381, ST0400, ST0510, ST0516, ST0520, ST0530, ST0550, ST0570, ST0581, ST0590, ST0620, ST0630, ST0691, ST1220, ST1712, ST1751, ST1805, ST2020, ST2110, ST2160, ST3080, ST3090, ST3140.
+  - Escenas: vda/scene/SCE01001, SCE01004, SCE01007A1, SCE01012, SCE01018, SCE02009, SCE02013B, SCE02030, SCE02041; mpeg2/scene/SCE03002, SCE03003D, SCE03021, SCE03024, SCE03029, SCE03047A (muestra).
+  - U.M.N.: sed/umn/event01, event07.
+  - En total, unas 600 de sus 1178 líneas.

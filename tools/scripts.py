@@ -83,7 +83,8 @@ def class_texts(jc, japanese=False, groups=False):
     japanese: también las cadenas con kana o kanji (para leer la versión
     japonesa, la de apoyo; en la USA son depuración).
     groups: agrega a cada una su conversación (método y número de arreglo o
-    llamada dentro de él), para emparejar las dos versiones (support.py).
+    llamada dentro de él) y devuelve también las repetidas (una cadena que el
+    guion usa dos veces), para emparejar las dos versiones (support.py).
 
     tipo: 'label' (nombre de la ventana), 'menu' (opciones, una por renglón),
     'msg' (subtítulo de escena) o 'text'.
@@ -91,8 +92,10 @@ def class_texts(jc, japanese=False, groups=False):
     out = {}
     order = []
     group = None
+    seen = []           # cada aparición (índice, conversación), con las repetidas
 
     def add(idx, speaker, kind):
+        seen.append((idx, group))
         if idx not in out:
             out[idx] = [speaker, kind, group]
             order.append(idx)
@@ -144,7 +147,7 @@ def class_texts(jc, japanese=False, groups=False):
                     group = (m, mname, group[2] + 1)
 
     res = []
-    for idx in order:
+    for idx, grp in (seen if groups else [(i, None) for i in order]):
         raw = jc.text(idx)
         try:
             s = decode(raw)
@@ -152,7 +155,8 @@ def class_texts(jc, japanese=False, groups=False):
             continue
         if DEBUG.search(s) and not japanese:
             continue
-        speaker, kind, grp = out[idx]
+        speaker, kind, first = out[idx]
+        grp = grp or first
         lab = LABEL.fullmatch(s)
         if lab:
             if lab.group(1):
