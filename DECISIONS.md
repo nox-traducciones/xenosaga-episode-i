@@ -9,3 +9,4 @@ Lo que el usuario decidió, con fecha, para no volver a discutirlo. Una regla de
 - **2026-11-27** Variante: español neutro (*tú*/*ustedes*).
 - **2026-11-27** Pruebas en PCSX2. Entrega: parche xdelta sobre la ISO USA.
 - **2026-11-27** STYLE.md: se deja la base completa.
+- **2026-11-30** Fuentes del combate y de los títulos de los menús: se les agregan las letras españolas (no se escriben esos rótulos sin tilde). Hecho con `tools/battlefont.py` y `tools/tagfont.py` (TECH.md).

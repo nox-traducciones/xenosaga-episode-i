@@ -33,6 +33,8 @@ import fixed            # noqa: E402
 import mapex            # noqa: E402
 import card             # noqa: E402
 import think            # noqa: E402
+import font             # noqa: E402
+import tagfont          # noqa: E402
 
 LOCAL = (ROOT / '../local/xenosaga-episode-i').resolve()
 ORIGINAL = LOCAL / 'original.iso'
@@ -105,6 +107,11 @@ def read_translation():
     return corpus.translations()
 
 
+# subtítulos de las escenas: hasta 3 renglones de unos 40 caracteres (prueba-4)
+SUBTITLES = ('vda/scene/', 'mpeg2/scene/')
+SUBTITLE_WIDTH = 40
+
+
 def pseudo(lines, skip=()):
     """Pseudolocalización: cada texto termina con todas las letras españolas.
 
@@ -125,7 +132,10 @@ def pseudo(lines, skip=()):
         parts = re.split(r'(/\[[^\]]*\]|\{[0-9A-F]{2}(?::[0-9A-F]+)?\}|\n)', s)
         for i in range(0, len(parts), 2):
             if re.search('[A-Za-z]', parts[i]):
-                parts[i] += sample[:max(3, round(len(parts[i]) * 0.4))]
+                n = max(3, round(len(parts[i]) * 0.4))
+                if x['key'].startswith(SUBTITLES):
+                    n = min(n, SUBTITLE_WIDTH - len(parts[i]))     # sin pasar el renglón (TECH.md)
+                parts[i] += sample[:max(0, n)]
         es = ''.join(parts)
         if 'max' in x and len(encode(es)) > x['max']:
             # no se puede mover: solo las vocales con tilde, si caben
@@ -136,7 +146,10 @@ def pseudo(lines, skip=()):
     return out
 
 
-def build(tr, out):
+def build(tr, out, fix_font=True):
+    """fix_font: ordenar como font1 las vocales con tilde de font0 (font.py) y dar las letras
+    españolas a las fuentes del combate y de los títulos (battlefont.py, tagfont.py);
+    no en la ida y vuelta."""
     iso = isomod.Iso(ORIGINAL)
     changes = {}
     moved = 0
@@ -155,6 +168,11 @@ def build(tr, out):
             umls[int(path[-8:-4])] = new
             if new != data:
                 files[path] = new
+        if fix_font and font.PATH in g.by_path:
+            files[font.PATH] = font.patch(g.file(font.PATH))
+        for path in tagfont.TEXTURES if fix_font else ():
+            if path in g.by_path:
+                files[path] = tagfont.patch_texture(g.file(path))
         for path, mod in data_paths(g):
             data = g.file(path)
             new = mod.import_file(path, data, tr, encode)
@@ -171,7 +189,7 @@ def build(tr, out):
             moved += sum(len(c.tail) for c in ch.values())
             changes.update(ch)
     files = {n: iso.read(n) for n in exe.FILES}
-    built = exe.build(files, tr, encode)
+    built = exe.build(files, tr, encode, fix_font)
     g0 = xsarc.Group(iso, '0')
     _, starts = mapex.build(mapex.PATH, g0.file(mapex.PATH), tr, encode)
     built['SLUS_204.69'] = mapex.patch_slus(built['SLUS_204.69'], exe.Elf(files['SLUS_204.69']), starts)
@@ -196,7 +214,7 @@ def roundtrip():
     lines = export_lines(iso)
     tr = {x['key']: x['en'] for x in lines}
     out = BUILD / 'roundtrip.iso'
-    build(tr, out)
+    build(tr, out, fix_font=False)
     a, b = sha1(ORIGINAL), sha1(out)
     print('original ', a)
     print('ida/vuelta', b)

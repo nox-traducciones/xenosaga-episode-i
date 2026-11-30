@@ -6,6 +6,13 @@ el archivo de su nombre y de su efecto (cadenas EUC-JP terminadas en NUL, en
 un bloque al final del archivo). Al importar se rehace ese bloque y se
 corrigen las posiciones. CardDataLoad (OV10) carga el archivo en 0x1000000 y
 lo que sigue va en 0x100C000: el archivo puede crecer hasta 0xC000 bytes.
+
+El texto de las cartas no usa la coma, el apóstrofo ni el salto de línea:
+escribe «@» por la coma, «#» por el apóstrofo y «$» donde fuerza un renglón (por confirmar en el juego)
+(«battlefield@ you», «enemy#s deck», «junk pile$from»; el original no tiene
+ninguna coma ni apóstrofo). Se exportan como «,», «'» y «\\n», y al importar
+se vuelven a cambiar. «\\» y lo que sigue son signos especiales («D\\%mmerung»):
+quedan igual (T-1).
 """
 import struct
 
@@ -25,6 +32,19 @@ def _cards(data):
         yield i, r, struct.unpack_from('<II', data, r + 8)
 
 
+# signo del texto de las cartas -> signo en el formato común
+CARD_CHARS = {'@': ',', '#': "'", '$': '\n'}
+
+
+def _to_common(s):
+    return ''.join(CARD_CHARS.get(c, c) for c in s)
+
+
+def _to_card(s):
+    back = {v: k for k, v in CARD_CHARS.items()}
+    return ''.join(back.get(c, c) for c in s)
+
+
 def _str(data, off):
     return data[off:data.index(b'\0', off)]
 
@@ -33,9 +53,9 @@ def export_file(path, data):
     base = path.rsplit('.', 1)[0]
     out = []
     for i, r, (a, b) in _cards(data):
-        out.append({'key': f'{base}#{i:03d}.nombre', 'en': _str(data, a).decode('euc-jp'),
+        out.append({'key': f'{base}#{i:03d}.nombre', 'en': _to_common(_str(data, a).decode('euc-jp')),
                     'note': 'nombre de una carta'})
-        out.append({'key': f'{base}#{i:03d}.efecto', 'en': _str(data, b).decode('euc-jp'),
+        out.append({'key': f'{base}#{i:03d}.efecto', 'en': _to_common(_str(data, b).decode('euc-jp')),
                     'note': 'efecto de una carta'})
     return out
 
@@ -52,8 +72,8 @@ def import_file(path, data, tr, enc):
         for field, off in zip(('nombre', 'efecto'), offs):
             t = _str(data, off)
             es = tr.get(f'{base}#{i:03d}.{field}')
-            if es is not None and es != t.decode('euc-jp'):
-                t = enc(es)
+            if es is not None and _to_card(es) != t.decode('euc-jp'):
+                t = enc(_to_card(es))
                 changed = True
             if t not in pool:
                 pool[t] = len(out)

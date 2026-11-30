@@ -11,11 +11,19 @@ la versión USA no muestra.
 Una cadena que es solo «/[label(Nombre)]» se exporta como el nombre (lo que se
 ve en la ventana); al importar se vuelve a envolver en el código.
 
+Quién habla (`speaker`): el nombre de la ventana (/[label(Nombre)]) en los
+diálogos de campo; en las escenas, el primer String de msg_print, MSG o _MSG
+(un nombre, a veces en japonés: 【シオン】) o, en los MSG que reciben el
+personaje (xeno/Chr), el nombre del campo que lo guarda (shion, jr_h, com_0).
+El tipo de ese campo (Human, Characters, FaceChr...) no es quién habla, y
+Window.print, MSGW y Menu.addItem no lo reciben: esas líneas van sin hablante.
+
 Clave: «ruta/ARCHIVO#Clase:NNNN», con NNNN el índice de la cadena UTF8 en el
 constant pool de la clase (no cambia al traducir).
 """
 import re
 import struct
+import unicodedata
 
 from fl00 import FL00, JavaClass, _LEN
 
@@ -61,25 +69,40 @@ def _walk(code):
             pc += _LEN[op]
 
 
-def class_texts(jc):
+def _speaker(s):
+    """Nombre de quien habla tal como lo da el guion: sin 【】 ni [OFF], y con
+    las letras de ancho completo pasadas a normales (Ｊｒ． -> Jr.), sin la marca de voz en off (OFF)."""
+    s = unicodedata.normalize('NFKC', s).replace('−', '-')
+    s = re.sub(r'[\[(]?OFF[\])]?$', '', s)
+    return s.strip('【】 ') or None
+
+
+def class_texts(jc, japanese=False, groups=False):
     """[(índice UTF8, texto, quién habla, tipo)] en el orden del código, sin repetir.
+
+    japanese: también las cadenas con kana o kanji (para leer la versión
+    japonesa, la de apoyo; en la USA son depuración).
+    groups: agrega a cada una su conversación (método y número de arreglo o
+    llamada dentro de él), para emparejar las dos versiones (support.py).
 
     tipo: 'label' (nombre de la ventana), 'menu' (opciones, una por renglón),
     'msg' (subtítulo de escena) o 'text'.
     """
     out = {}
     order = []
+    group = None
 
     def add(idx, speaker, kind):
         if idx not in out:
-            out[idx] = [speaker, kind]
+            out[idx] = [speaker, kind, group]
             order.append(idx)
         elif speaker and not out[idx][0]:
             out[idx][0] = speaker
 
-    for _, code in jc.methods():
+    for m, (mname, code) in enumerate(jc.methods()):
+        group = (m, mname, 0)
         pend = []           # [(índice UTF8)]
-        chr_field = None    # último campo de tipo personaje leído
+        chr_field = None    # nombre del último campo de tipo personaje leído
         label = None
         for pc, op in _walk(code):
             if op in (0x12, 0x13, 0x14):
@@ -88,9 +111,10 @@ def class_texts(jc):
                     pend.append(jc.pool[i][2])
             elif op in (0xb2, 0xb4):
                 cls, name, desc = _ref(jc, struct.unpack_from('>H', code, pc + 1)[0])
-                m = re.fullmatch(r'L\w+\$(\w+);', desc)
-                if m:
-                    chr_field = m.group(1)
+                if re.fullmatch(r'L\w+\$\w+;', desc):
+                    chr_field = name
+            elif op == 0xbd:               # anewarray: empieza otro arreglo
+                group = (m, mname, group[2] + 1)
             elif op == 0x53 and pend:      # aastore: un elemento de un arreglo de diálogo
                 for idx in pend:
                     s = decode(jc.text(idx))
@@ -105,9 +129,9 @@ def class_texts(jc):
                 cls, name, desc = _ref(jc, struct.unpack_from('>H', code, pc + 1)[0])
                 if name in TEXT_METHODS:
                     nstr = desc.split(')')[0].count('Ljava/lang/String;')
-                    speaker = chr_field
+                    speaker = chr_field if 'Lxeno/Chr;' in desc else None
                     if name in SPEAKER_FIRST and nstr >= 2 and len(pend) >= 2:
-                        speaker = decode(jc.text(pend[-2])).strip('【】') or speaker
+                        speaker = _speaker(decode(jc.text(pend[-2]))) or speaker
                     kind = 'menu' if name == 'addItem' else 'msg' if 'MSG' in name or name == 'msg_print' else 'text'
                     add(pend[-1], speaker, kind)
                 elif name == 'append':
@@ -116,6 +140,8 @@ def class_texts(jc):
                             add(idx, None, 'text')
                 pend = []
                 chr_field = None if name in TEXT_METHODS else chr_field
+                if name in TEXT_METHODS:
+                    group = (m, mname, group[2] + 1)
 
     res = []
     for idx in order:
@@ -124,18 +150,18 @@ def class_texts(jc):
             s = decode(raw)
         except UnicodeDecodeError:
             continue
-        if DEBUG.search(s):
+        if DEBUG.search(s) and not japanese:
             continue
-        speaker, kind = out[idx]
+        speaker, kind, grp = out[idx]
         lab = LABEL.fullmatch(s)
         if lab:
             if lab.group(1):
-                res.append((idx, lab.group(1), None, 'label'))
+                res.append((idx, lab.group(1), None, 'label', grp))
             continue
         if not CODE.sub('', s).strip():
             continue
-        res.append((idx, s, speaker, kind))
-    return res
+        res.append((idx, s, speaker, kind, grp))
+    return res if groups else [x[:4] for x in res]
 
 
 NOTES = {

@@ -26,6 +26,8 @@ import bisect
 import re
 import struct
 
+import battlefont
+import tagfont
 from elfstr import Elf, TEXT
 
 GP = 0x4DFB70
@@ -337,8 +339,11 @@ def _add_segment(slus, vaddr, blob):
     return bytes(out)
 
 
-def build(files, tr, encode):
-    """Archivos nuevos ({nombre: bytes}) con las traducciones de tr aplicadas."""
+def build(files, tr, encode, fix_font=True):
+    """Archivos nuevos ({nombre: bytes}) con las traducciones de tr aplicadas.
+
+    fix_font: las letras españolas de la fuente del combate (battlefont.py) y de
+    los títulos (tagfont.py), en la zona nueva; no en la ida y vuelta."""
     prog = Program(files)
     data = prog.data
     blob = bytearray()
@@ -364,6 +369,16 @@ def build(files, tr, encode):
                 _patch_ref(data, ref, addr)
         else:
             errors.append(f'{k}: {len(new)} bytes, caben {prog.slot(key)}')
+    if fix_font:
+        addr = RELOC + len(blob)
+        blob += battlefont.table(files['OV01.OVL'], prog.elf['OV01.OVL'])
+        blob += bytes(-len(blob) % 4)
+        battlefont.patch(data['OV01.OVL'], prog.elf['OV01.OVL'], addr)
+        slus = prog.elf['SLUS_204.69']
+        more, patches = tagfont.build(RELOC + len(blob), files['SLUS_204.69'], slus)
+        blob += more + bytes(-len(more) % 4)
+        for at, word in patches:
+            struct.pack_into('<I', data['SLUS_204.69'], slus.off(at), word)
     if RELOC + len(blob) > RELOC_END:
         errors.append(f'la zona nueva se pasa: {len(blob)} bytes')
     if errors:
