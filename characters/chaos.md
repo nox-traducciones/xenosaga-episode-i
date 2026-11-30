@@ -1,0 +1,52 @@
+# chaos
+
+Ficha del perfilador, aprobada por el usuario [DECISIONS 2026-11-30]. Los tratos marcados como dudosos o «se confirma» quedan con la propuesta y se confirman al llegar a sus escenas. En el original aparece como hablante con los nombres `chaos` (campo y escenas), `ケイオス` (escenas) y `chaos_m` (una línea, mpeg2/scene/SCE03051:2075): es el mismo personaje y la ficha vale para todos. Su nombre va siempre en minúscula (GLOSSARY.md). Sus líneas son solo suyas: en el campo, las variantes de la misma réplica que dicen otros personajes tienen clave propia (small/scene/ST0541:0724, ST2110), así que sus líneas pueden concordar en masculino.
+
+- **Género:** masculino. Lo marca el juego: la galería lo describe como *a slender young boy* y habla de él con *his* (exe/OV11#a0d7e4, exe/OV11#a0d8b4). En la versión de apoyo dice *僕*/*ボク* (small/scene/ST0540:0746, ST1710:0779; mpeg2/scene/SCE03024:2213) y Shion lo llama *ケイオス君*. En sus propias líneas casi nunca se marca el género; cuando haga falta, va en masculino.
+- **Trato (propuesta, E-30):** sale de la versión de apoyo (E-1): habla llano con casi todos, también con gente que acaba de conocer, y pasa a *です/ます* con el Profesor y su ayudante. Los honoríficos que usa (*モモちゃん*, *ジギーさん*, *アレンさん*) no se conservan (E-31): con él, *さん* no implica usted (a Allen le dice *アレンさん* y le habla llano).
+  - **Tú:**
+    - Shion (*どうだった、何か異常はあった？*, *シオンってばぁ……もしかして、わざとやってない？*; small/scene/ST0520:0891, ST0520:0838; vda/scene/SCE02009, SCE02030:2190). Shion también le habla de tú (ficha de Shion): trato simétrico.
+    - MOMO (*モモちゃん ジギーさんを知らないかな？*, *ぜんぜん、迷惑じゃないよ*; small/scene/ST0590:0702, ST0590:0707).
+    - Allen (*そうだね*; vda/scene/SCE02009:2204). Coincide con la ficha de Allen: tú entre los dos.
+    - Jr. (*災難だったね*, *君一人で行くなんて無茶だ*, *そうだね*; mpeg2/scene/SCE02064:2110, SCE03047A:1906, SCE03051:2063). Jr. le habla llano (*なぁケイオス*).
+    - KOS-MOS (*キミ*, final *んだい*; vda/scene/SCE02011:1629). La ficha de KOS-MOS propone que ella le hable de usted (sin confirmar): el trato quedaría asimétrico, como con Shion.
+    - El capitán Matthews (*ね　船長*; vda/scene/SCE02030:2322). Lo llama *Captain*, pero en llano. Con Tony y Hammer no tiene líneas directas en la muestra; habla de ellos con confianza (*船長やトニーが無茶な使い方するからさ*, small/scene/ST0510:0920). Se propone tú con toda la tripulación del Elsa, por ser su gente; se confirma al llegar a sus escenas.
+    - elly (*解っている―――　でも*; mpeg2/scene/SCE03021:1968). Son pocas líneas.
+  - **Usted:**
+    - El Profesor (*すいません、ここは一体何をする所ですか？*, *何があったのか教えて下さい*, *約束ですよね、『すぺしゃるな褒美』を頂けるんでしょう？*; small/scene/ST2110:2605, ST2110:2410, ST2110:3338). Habla con *です/ます* en todas sus líneas con él, también cuando le reclama (ST2110:2414) o le reprocha (ST2110:2315). Ojo: Shion le habla de tú al Profesor (ficha de Shion); aquí cada uno lleva el suyo.
+    - El ayudante Scott (*そういう事にしておいて下さい*, *なんて呼べばいいでしょう？*; small/scene/ST2110:2320, ST2110:3160).
+  - **Dudoso:** Ziggy. No le habla a solas en la muestra; habla de él con *ジギーさん* (small/scene/ST0520:0926, ST0590:0702), pero eso no decide nada (ver arriba). Cuando lo conoce, le habla llano junto con MOMO (*ねえ　ところで行き先はどこ*, *送ってあげられるかもしれないよ*; vda/scene/SCE02030:1967, SCE02030:2409), aunque ahí es plural (*ustedes*). Se propone tú, por ese tono; la alternativa es usted, como Shion (ficha de Shion). Lo decide el usuario.
+  - **Sin líneas directas en la muestra:** Cherenkov (habla de él como *中佐*, *the Commander*; small/scene/ST0580:0543), Gaignun, los desconocidos fuera de la fábrica del Profesor. Se confirma al llegar a sus escenas; con el Profesor, el único desconocido mayor con el que habla, usa usted.
+  - **Plural:** siempre *ustedes* (E-11): *Both of you, calm down. Please tell us what happened!!* (*二人とも落ち着いて。何があったのか教えて下さい*; small/scene/ST2110:2410).
+- **Registro:** tranquilo, amable y considerado; es el que calma, anima y piensa en los demás. Habla poco y en frases cortas, sin coloquialismos fuertes (no usa *gonna*, *heck* ni nada parecido). Varía según la situación:
+  - En confianza (con Shion, MOMO, el Elsa) es cálido y elogia con naturalidad: *I think it's great. I like that about you.* (small/scene/ST0540:0746), *You really are amazing, MOMO.* (small/scene/ST0590:0771), *But she was quite beautiful, even asleep.* (small/scene/ST0580:0530).
+  - Bromea con suavidad, con un toque de ironía amable: *Taking care of a problem or two is a piece of cake for you! Right?* (small/scene/ST0520:0929), después de que Shion presuma con esa frase; ella entiende que se burla.
+  - Atento a los sentimientos ajenos: *Make sure we don't say something inadvertently that could hurt her.* (small/scene/ST1710:0779), *They have foul mouths, but they aren't as bad as they look. Don't let them bother you.* (small/scene/ST0530:0796).
+  - Práctico cuando hay que actuar o guiar: da indicaciones y propone el siguiente paso (*Just go up the elevator on the left, in the hangar up ahead.*, small/scene/ST0580:0550; *So about three people would be ideal.*, small/scene/ST0690:0581).
+  - Con el Profesor, cortés y paciente, algo desconcertado, sin la exasperación de Shion ni la rudeza de Jr.: *I'll decline.* (*遠慮しておきます*; small/scene/ST2110:2752), *I-I see.* (small/scene/ST2110:2759).
+  - En algunas escenas habla de forma reflexiva y algo poética, con frases largas y abstractas que el subtítulo parte en varias claves (mpeg2/scene/SCE03024:1952 a 2213; small/scene/ST3140:0497). En español, frases claras y con ritmo, sin volverlas solemnes ni acartonadas (E-21).
+- **Muletillas y tics:**
+  - *I wonder...* (*かな*, *だろう*) para pensar en voz alta: *I wonder where she went?* (small/scene/ST1760:0332), *I wonder if she's okay on her own?* (small/scene/ST1805:0643), *I wonder if perhaps* (mpeg2/scene/SCE03024:1857).
+  - Coletillas suaves: *right?* (small/scene/ST0520:0926), *you know* (small/scene/ST2711:0468), *Hmm* (*ふーん*, *う〜ん*; small/scene/ST0540:0717, ST2110:2713).
+  - Empieza con *Oh,* o *Well,* (*あ*, *まぁ*): *Oh, Shion, how was it?* (small/scene/ST0520:0891), *Well, I guess that's about right.* (small/scene/ST1220:1091).
+  - Réplicas de una palabra o solo un signo, con puntos suspensivos, en los momentos serios: *...* (small/scene/ST2711:0426), *?* (ST2711:0435, ST2110:2342), *MOMO...* (ST1805:0669), *Shion...* (mpeg2/scene/SCE03047A:2020), *Jr...* (mpeg2/scene/SCE03051:1924).
+  - Piensa en voz alta entre paréntesis, como los demás en la fábrica del Profesor: *(Hmm, he's sort of pushy.)*, *(Why is he playing dumb?)*, *(He's awfully rude...)*, *(...)* (small/scene/ST2110:2268, 2299, 2265, 2261).
+  - En la versión de apoyo se ríe a menudo (*あはは*; small/scene/ST0510:0936, ST0540:0719); el inglés no lo dice (*Well, no worries then.*, *I suppose you're right.*). Se sigue el inglés (E-1, E-3): no se agrega la risa.
+  - Pocas exclamaciones; cuando las hay, a veces dobles (*We have to do something quickly!!*, small/scene/ST0681:0564; *We have to get our equipment back first!!*, small/scene/ST1751:0561). Van con E-53.
+  - Un tartamudeo: *I-I see.* (small/scene/ST2110:2759). Va con E-55.
+- **Groserías:** ninguna en sus líneas. Lo más fuerte es *Come on!!* (small/scene/ST2110:2488) y *(He's awfully rude...)*. No se le agregan (E-22).
+- **Ejemplos:**
+  - small/scene/ST0520:0838: tú con Shion, en confianza y con broma: *Come on, Shion. Wait, are you doing this on purpose?*
+  - small/scene/ST0540:0746: calidez y elogio directo: *No, not at all. I think it's great. I like that about you.*
+  - small/scene/ST2110:2410: usted con el Profesor y su ayudante (plural *ustedes*): *Both of you, calm down. Please tell us what happened!!*
+  - small/scene/ST1710:0779: considerado con los demás: *We better be careful too. Make sure we don't say something inadvertently that could hurt her.*
+- **Dudas para el usuario:**
+  - small/scene/ST0541:0672 (*No, I'll be fine. I may not look it, but I did develop KOS-MOS after all!...*): figura como de chaos, pero es la réplica de Shion (igual a small/scene/ST0540:0745 y sin versión de apoyo). Es el caso de TECH.md: el nombre de la ventana quedó del hablante anterior. Va con la voz de Shion y en femenino; no se usó para la ficha.
+  - small/scene/ST0682:0415 (*There is an electromagnetic floor beyond this point.*): en la versión de apoyo lleva *（仮）* («provisional»), como un texto de relleno. El inglés lo dice como una frase normal; se traduce como suya mientras el original la atribuya a él.
+  - Líneas de chaos que no están en build/work/profiles/chaos.txt porque no tienen `speaker` (siguen a una línea suya en la escena): vda/scene/SCE02009:2333 (*Oh...*), vda/scene/SCE02030:2409 y SCE02030:2322 (*Right, Captain?*). Se leyeron con las demás.
+  - Versión de apoyo que no corresponde del todo al inglés (no se usó para el detalle): small/scene/ST0521:0847 (el inglés nombra a Hammer; el japonés, a Tony, *トニーや船長*). No afecta al trato.
+  - La versión de apoyo está partida en otro lugar que el inglés en mpeg2/scene/SCE03024 (1952 a 2447) y en small/scene/ST3140:0497 y 0488 (el japonés va corrido). No afecta al trato.
+- **Fuente:** se leyeron sus 178 líneas, todas, con unas cuatro líneas de contexto antes y después y la versión de apoyo de cada una, más las tres continuaciones sin `speaker` de las escenas. En los archivos repetidos del campo (ST0516, ST0521, ST0531, ST0536, ST0541, ST0581, ST0596, ST1845) sus líneas tienen el mismo texto en inglés que el archivo principal; se leyeron igual. También se leyeron todas las líneas de otros personajes que lo nombran (en inglés o con *ケイオス* en la versión de apoyo), para el género y el trato que recibe.
+  - Campo: small/scene/ST0510, ST0516, ST0520, ST0521, ST0530, ST0531, ST0536, ST0540, ST0541, ST0580, ST0581, ST0590, ST0596, ST0681, ST0682, ST0690, ST1220, ST1710, ST1751, ST1760, ST1800, ST1801, ST1805, ST1845, ST2110, ST2160, ST2711, ST3070, ST3080, ST3140.
+  - Escenas: vda/scene/SCE02009, SCE02011, SCE02030; mpeg2/scene/SCE02064, SCE03021, SCE03024, SCE03047A, SCE03051.
+  - Galería: exe/OV11#a0d7e4, exe/OV11#a0d8b4 (género).

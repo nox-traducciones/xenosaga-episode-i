@@ -1,7 +1,7 @@
 {
  "updated": "2026-11-30",
  "status": "preparation",
- "stage": "Glosario y fichas",
+ "stage": "Set de oro",
  "version": null,
  "lines": 15466,
  "done": 0,
@@ -65,7 +65,7 @@
   {
    "n": 3,
    "name": "Glosario y fichas",
-   "state": "pending",
+   "state": "done",
    "note": null
   },
   {

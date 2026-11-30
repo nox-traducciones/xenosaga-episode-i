@@ -55,9 +55,9 @@ Sin contar el glosario, las fichas ni las líneas delicadas.
 
 ### Fase 3. Glosario y fichas
 
-- [ ] Glosario: el terminólogo propone las filas.
-- [ ] Fichas de personajes: el perfilador, antes de cada sección.
-- [ ] DECISIONS.md y PENDING.md al día.
+- [x] Glosario: el terminólogo propone las filas.
+- [x] Fichas de personajes: el perfilador, antes de cada sección.
+- [x] DECISIONS.md y PENDING.md al día.
 
 ### Fase 4. Set de oro
 

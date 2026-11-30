@@ -84,7 +84,11 @@ def _score(fa, fb, ratio):
     return s
 
 
-def align(a, b, ratio=2.3, gap=-1.0):
+RATIO = 2.3
+MIN_SCORE = 0.0
+
+
+def align(a, b, ratio=RATIO, gap=-1.0):
     """Alineamiento de secuencias (Needleman-Wunsch) de las conversaciones de un
     método, cuando una versión tiene alguna de más: compara el largo (el inglés
     mide unas `ratio` veces el japonés) y si llevan ¿?, ¡! o son solo puntos
@@ -127,13 +131,11 @@ def script_pairs(path, us, ja, stats):
             n_keep = sum(t[0] in keep for c in a for t in c)
             if not n_keep:
                 continue
-            if len(a) == len(b):
-                matched = list(zip(a, b))
-            else:
-                matched = [(a[i], b[j]) for i, j in align(a, b)]
-                stats['métodos alineados'] += 1
-                got = {t[0] for ca, _ in matched for t in ca}
-                stats['líneas sin apoyo'] += sum(t[0] in keep and t[0] not in got for c in a for t in c)
+            # siempre se alinea: con la misma cantidad, las conversaciones pueden ir corridas
+            # (una juntada y otra partida); las parejas que no se parecen quedan sin apoyo
+            matched = [(a[i], b[j]) for i, j in align(a, b) if _score(_features(a[i]), _features(b[j]), RATIO) > MIN_SCORE]
+            got = {t[0] for ca, _ in matched for t in ca}
+            stats['líneas sin apoyo'] += sum(t[0] in keep and t[0] not in got for c in a for t in c)
             for ca, cb in matched:
                 ua, ub = units(ca), units(cb)
                 if len(ua) == len(ub) and all(x[0] == y[0] for x, y in zip(ua, ub)):
@@ -161,14 +163,15 @@ def evtxt_pairs(path, us, ja, stats):
 
 def build():
     us_iso, ja_iso = isomod.Iso(USA), isomod.Iso(JA)
-    stats = {'métodos alineados': 0, 'líneas sin apoyo': 0, 'líneas con la conversación entera': 0}
+    stats = {'líneas sin apoyo': 0, 'líneas con la conversación entera': 0}
     out = {}
     for n in GROUPS:
         gu, gj = xsarc.Group(us_iso, n), xsarc.Group(ja_iso, n)
         for path in scripts_paths(gu):
             if path not in gj.by_path:
                 continue
-            out.update(script_pairs(path, gu.file(path), gj.file(path), stats))
+            for k, v in script_pairs(path, gu.file(path), gj.file(path), stats):
+                out.setdefault(k, v)
         for e in gu.entries:
             if EVTXT.search(e[0]) and e[0] in gj.by_path:
                 out.update(evtxt_pairs(e[0], gu.file(e[0]), gj.file(e[0]), stats))

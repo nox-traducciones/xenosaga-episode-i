@@ -1,0 +1,56 @@
+# Allen
+
+Ficha del perfilador, aprobada por el usuario [DECISIONS 2026-11-30]. Los tratos marcados como dudosos o «se confirma» quedan con la propuesta y se confirman al llegar a sus escenas. En el original aparece como hablante con los nombres `Allen` (campo), `allen` y `アレン` (escenas): es el mismo personaje y la ficha vale para todos. Sus líneas son solo suyas: las variantes de la misma réplica en otros archivos del campo (ST0530/ST0531/ST0536, ST0590/ST0591/ST0596, etc.) tienen clave propia y también son de él, así que sus líneas pueden concordar en masculino.
+
+- **Género:** masculino. Lo marca el juego: Shion le dice *technically you are a man* (small/scene/ST0600:0522), *it's not very manly of you* (small/scene/ST0590:0788) y *Girls won't like you* (small/scene/ST0590:0715); los demás hablan de él con *he/him* (small/scene/ST0010:0943, ST0511:0542, ST0520:0887, ST0530:0697). En la versión de apoyo dice *僕*/*ボク*. En sus propias líneas casi nunca se marca el género; cuando haga falta, va en masculino.
+- **Trato (propuesta, E-30):** sale de la versión de apoyo (E-1). Los honoríficos que usa (*モモちゃん*, *ミユキちゃん*, *シェリィさん*, *Ｊｒ．くん*/*Ｊｒ．さん*) no se conservan (E-31).
+  - **Usted:**
+    - Shion. La llama siempre *Chief* (*主任*) y le habla con *です/ます* en todo el juego: al darle indicaciones (small/scene/ST0010:0951, ST0210:0285), al regañarla (*もうこんな無茶なことしないでくださいよぉ*, small/scene/ST0530:0678), al quejarse (*主任が、おおざっぱなだけなんですよぉ*, small/scene/ST0590:0780) y hasta en lo que piensa para sí (*主任を待っていたんです！*, small/scene/ST0600:0481). Se le escapan algunos finales llanos (*一助にはなるでしょ*, vda/scene/SCE01007A1:1790; *服務規定違反なんだから*, vda/scene/SCE01012:0506; *単なる偶然でしょ*, mpeg2/scene/SCE03002:2131), pero no cambian el trato. Shion le habla de tú (ficha de Shion), así que el trato entre los dos es asimétrico, como el de un subordinado con su jefa. **Decidido: usted** [DECISIONS 2026-11-30]. Se nota su deferencia y su timidez; el registro sigue siendo casual: usted no es acartonado (E-21).
+    - Ziggy (*いえ　まだ戻っていないんですか*; mpeg2/scene/SCE03038:1700).
+    - Matthews, el capitán del Elsa. Solo le habla una vez (mpeg2/scene/SCE02064:1953) y ahí la versión de apoyo no corresponde al inglés (ver *Dudas*). Se propone usted por coherencia con Shion (que también le habla de usted) y porque Allen le tiene miedo y desconfianza.
+    - Mary, Shelley y los residentes de la Fundación Kukai (*いいですか？みなさんも絶対無茶はしないでくださいよ！*; small/scene/ST1712:0764, ST1712:0751). Es plural (*ustedes*), pero a cualquiera de ellos por separado le habla con *です/ます* (*シェリィさん*, small/scene/ST1760:0373).
+    - Desconocidos: por la radio, *すみません、だれかいませんか* (vda/scene/SCE01042:0323).
+  - **Tú:**
+    - Su equipo de Vector: los operadores y el novato (vda/scene/SCE01003:0463, SCE01003:0389, SCE01003B1:0464; *わざわざ　お姫様を起こす必要はないよ*, vda/scene/SCE01007A1:1592). Con ellos habla como su superior, en llano y en tono masculino (*だといいがな*, *フェーズ３もなかろう*).
+    - chaos (*じゃ　僕たちは部屋に戻るとしようか*, *何か忘れ物*; vda/scene/SCE02009:2433, SCE02009:2126). chaos le contesta también en llano (*そうだね*), aunque lo llame *アレンさん* (mpeg2/scene/SCE03024:2213). Una réplica a chaos va con *です/ます* (*でも僕にはこんな場所記憶にありませんよ*, mpeg2/scene/SCE03024:1710), pero parece dirigida a todo el grupo, con Shion presente.
+  - **Sin líneas directas en la muestra (propuesta para confirmar al llegar a sus escenas):**
+    - KOS-MOS: se propone tú. Habla de ella como *our little princess* (*お姫様*, vda/scene/SCE01007A1:1592) y la trata como la máquina que mantiene. KOS-MOS le habla de usted (ficha de KOS-MOS), así que sería asimétrico. Puede que small/scene/ST0516:0794 sea para ella (ver *Dudas*).
+    - MOMO: se propone tú (*モモちゃん*; small/scene/ST0511:0564).
+    - Jr.: dudoso. En la versión de apoyo lo nombra *Ｊｒ．くん* (small/scene/ST1800:0739) y *Ｊｒ．さん* (small/scene/ST1802:0744), siempre hablando de él con Shion. Se propone tú por su aspecto de niño; la alternativa es usted, porque es el jefe de la Fundación. Lo decide el usuario.
+    - Hammer, Tony, el comandante Cherenkov y los oficiales de la Woglinde: no les habla. Con Cherenkov y los oficiales se propone usted (superiores militares; de Cherenkov habla con *中佐* y le tiene recelo, small/scene/ST0010:0854).
+  - **Plural:** siempre *ustedes* (E-11).
+- **Registro:** casual y nervioso, de ingeniero joven y aprensivo. Es el que se preocupa por todo y el que sigue las reglas: repite *bad idea*, *reckless*, *dangerous*, *proper procedures* (small/scene/ST0590:0661, ST0590:0662, ST0510:0777). Varía según la situación:
+  - Con Shion es servicial, quejoso y un poco suplicante; le habla con cariño mal disimulado y casi nunca termina una frase cuando ella tiene prisa (small/scene/ST0520, ST0600).
+  - En las pruebas y los tutoriales es técnico y claro: *Placing target drones in the Encephalon.* (vda/scene/SCE01001:2101), *The next target responds only to sound.* (small/scene/ST0250:0294), *non-contact types* (mpeg2/scene/SCE03024:1995). Usa los nombres de los botones del control (*○ Button*, *R2 Button*, *× Button*; small/scene/ST0251:0280, ST0251:0288, ST0322:0431).
+  - Con los operadores, en el centro de control, es seco y de mando: *Status check.* (vda/scene/SCE01003:0463), *What's going on?!* (vda/scene/SCE01003B1:0464), *...I sure hope so.* (vda/scene/SCE01003:0389).
+  - Con la tripulación del Elsa es desconfiado y prejuicioso: *junky ship*, *these guys*, *That Captain has definitely killed people before.* (small/scene/ST0590:0679, vda/scene/SCE02009:2386, small/scene/ST0590:0666).
+  - Se entusiasma fácil con lo cómodo y lo lujoso: *They all have jacuzzis and minibars* (mpeg2/scene/SCE03002:2409), *You could enjoy a leisurely voyage in this!* (small/scene/ST1770:0589).
+  - Coloquialismos sueltos: *gonna* (mpeg2/scene/SCE03002:2684), *split* por «escaparse» (small/scene/ST0511:0545), *Duh!* (vda/scene/SCE01012:0426).
+- **Muletillas y tics:**
+  - *Chief* (*主任*) en casi todas sus líneas con Shion, al principio o solo: *Chief...* (small/scene/ST2020:0476, vda/scene/SCE01012:0441). A veces alargado o cortado cuando gime: *Chi-ef...* (*しゅに…ん…*, small/scene/ST0530:0679); en japonés también *しゅにーん！* (small/scene/ST0590:0660). *Chief* es «jefa» (GLOSSARY.md).
+  - Empieza con *Oh,* y *Uh, um,* (*あ、あの*) y tartamudea cuando se pone nervioso con Shion: *O-oh, no, that's not it.* (small/scene/ST0520:0884), *C-C-Chief* (small/scene/ST0600:0595), *W-what are you talking about?* (small/scene/ST0590:0780). Va con E-55.
+  - Frases que quedan a medias con *...* porque lo interrumpen o no se atreve: *Uh, um, Chief...the thing is, I...* (small/scene/ST0600:0594), *If something were to happen to you, I'd...I'd...* (small/scene/ST0530:0694).
+  - Ruegos con *please* y coletillas *okay?*, *all right?*, *Promise me!*, *You have to!* (*いいですね、絶対ですよ！*; small/scene/ST0511:0564, ST1712:0751, ST0010:0910). En japonés muchos finales suplicantes en *よぉ* (*くださいよぉ*); en inglés no se marcan y no se agregan (E-3).
+  - Repite la palabra clave para insistir: *we'd all be fired! Fired!* (*クビですよ、クビ*; small/scene/ST0510:0932).
+  - Exasperación con *Sheesh* (*ったく*, *まったく*; small/scene/ST0590:0739, ST0610:0507) y *Really Chief.* (*まったくもう*; small/scene/ST0322:0411). Se queja de su suerte: *How did I get stuck with dish duty?* (small/scene/ST0610:0507).
+  - Frase hecha que repite: *no amount of lives are going to help us* / *I don't trust my life to...* (*命がいくつあっても足りない*; small/scene/ST0590:0739, ST0590:0679).
+  - Piensa en voz alta entre paréntesis y se da ánimos en tercera persona: *(Go, Allen! Go!!)* (*ＧＯ！アレンＧＯ！！*; small/scene/ST0600:0478), *(I was waiting for you, Chief!)* (small/scene/ST0600:0481).
+  - *Roger.* (*了解*) en las operaciones (vda/scene/SCE01001:2107, mpeg2/scene/SCE03016:1632).
+  - Habla con la boca llena en small/scene/ST0530 y ST0536: cada réplica va en dos claves, la deformada y su «traducción» entre paréntesis (*Pwease weave me awone.* / *(Please leave me alone.)*, ST0530:0728 y ST0530:0653; *Oo* / *(You)*, ST0530:0726 y ST0530:0655). Es un juego de palabras: va con E-20 y E-23, y la versión deformada tiene que seguir siendo reconocible frente a la del paréntesis.
+- **Groserías:** ninguna. Lo más fuerte es *Sheesh*, *Duh!* y *Ahh...get a grip.* (a sí mismo; mpeg2/scene/SCE03016:1643). En japonés usa *ヤバイ* (small/scene/ST0590:0777), pero el inglés lo deja en *This still isn't a good idea.*; se sigue el inglés (E-1). No se le agregan groserías (E-22).
+- **Ejemplos:**
+  - small/scene/ST0510:0777 y 0932: trato con Shion, suplicante y repetitivo: *Chief, please don't do anything reckless.* / *If something were to happen, we'd all be fired! Fired!*
+  - small/scene/ST0590:0780: se defiende de Shion, nervioso pero con *です/ます*: *W-what are you talking about? It's more like you're not detail oriented.*
+  - vda/scene/SCE01007A1:1752 y 1592: tú con su equipo, tono de superior: *Phase 3 in a simulated-battle config?* / *Come on. We're not about to wake our little princess for that.*
+  - small/scene/ST0600:0478 y 0481: monólogo entre paréntesis: *(Go, Allen! Go!!)* / *(I was waiting for you, Chief!)*
+  - small/scene/ST0251:0280: tono de tutorial, técnico: *Chief, I've changed the settings on the target drones.*
+- **Dudas para el usuario:**
+  - small/scene/ST0516:0794 (*I'm counting on you to protect the Chief.*): habla llano (*頼むよ、ちゃんと主任を守ってくれよ*) y no queda claro a quién. Es una variante de campo del Elsa; puede ser para chaos o para KOS-MOS. En cualquiera de los dos casos va de tú.
+  - Versión de apoyo que no corresponde al inglés (no se usó para esas líneas):
+    - mpeg2/scene/SCE02064:1953: el inglés dice *Hey, is that Little Master?*; el japonés, *知り合いなんですか* («¿Lo conocen?»).
+    - small/scene/ST0322:0409: el japonés es un murmullo entre comillas (*『……ったく、気をつけて下さいよぉ主任だけの主任じゃないんですから……。』*) con otro sentido; el inglés no lo marca como aparte. La línea siguiente de Shion (*What?! Did you say something?!*) indica que lo dice entre dientes.
+    - small/scene/ST0249:0608: el japonés dice que no abre sin la llave (*ミッションキーが無いと開きませんよ*); el inglés, dónde meterla.
+  - La versión de apoyo está partida en otro lugar que el inglés (dos claves con un japonés corrido o desplazado) en vda/scene/SCE01012:0428 y 0501, SCE01003B1:0475 y 0476; mpeg2/scene/SCE03016:1735 y 1795. No afecta al trato.
+- **Fuente:** se leyeron sus 365 líneas, todas, con unas cuatro líneas de contexto antes y después y la versión de apoyo de cada una. En los archivos repetidos del campo (ST0531, ST0591, ST0601, ST0606, ST0611, ST0616, ST0561) sus líneas tienen el mismo texto en inglés que el archivo principal; se comprobó y se leyeron una vez. Contexto ampliado: small/scene/ST0516 y vda/scene/SCE02009, y las líneas de otros personajes que lo nombran.
+  - Campo: small/scene/ST0010, ST0210, ST0240, ST0241, ST0249, ST0250, ST0251, ST0259, ST0322, ST0510, ST0511, ST0516, ST0520, ST0521, ST0530, ST0531, ST0536, ST0560, ST0561, ST0590, ST0591, ST0596, ST0600, ST0601, ST0606, ST0610, ST0611, ST0616, ST1712, ST1750, ST1760, ST1770, ST1800, ST1802, ST2020, ST2040.
+  - Escenas: vda/scene/SCE01001, SCE01003, SCE01003B1, SCE01004, SCE01007A1, SCE01007A3, SCE01012, SCE01042, SCE02009; mpeg2/scene/SCE02064, SCE03002, SCE03005, SCE03009A, SCE03016, SCE03019, SCE03021, SCE03024, SCE03038.
