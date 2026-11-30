@@ -36,8 +36,22 @@ Antes de esto no se decide nada más.
 
 ### Fase 2. Inventario y costo
 
-- [ ] Volumen por sección (`loc.py progress`).
-- [ ] Costo estimado por sección, antes de empezarla.
+- [x] Volumen por sección (`loc.py progress`).
+- [x] Costo estimado por sección, antes de empezarla.
+
+Estimación (METHOD.md, «Uso»: unos 43.000 tokens por agente cada 250 líneas; traductor, revisor y corrector, unos 130.000 por lote de 250). El correo de la U.M.N. tiene párrafos largos (16 palabras por línea, contra 9 de media): cuenta como 1,7 veces.
+
+| Sección | Líneas | Palabras | Lotes | Tokens (aprox.) |
+|---|---:|---:|---:|---:|
+| Campo | 7.846 | 77.396 | 32 | 4,2 M |
+| Escenas | 2.354 | 14.781 | 10 | 1,3 M |
+| U.M.N. | 1.873 | 29.171 | 8 | 1,8 M |
+| Interfaz | 2.156 | 10.921 | 9 | 1,2 M |
+| Combate | 941 | 4.658 | 4 | 0,5 M |
+| Cartas | 296 | 3.116 | 2 | 0,2 M |
+| **Total** | **15.466** | **140.043** | **65** | **9,2 M** |
+
+Sin contar el glosario, las fichas ni las líneas delicadas.
 
 ### Fase 3. Glosario y fichas
 

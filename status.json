@@ -1,7 +1,7 @@
 {
  "updated": "2026-11-30",
  "status": "preparation",
- "stage": "Inventario y costo",
+ "stage": "Glosario y fichas",
  "version": null,
  "lines": 15466,
  "done": 0,
@@ -59,7 +59,7 @@
   {
    "n": 2,
    "name": "Inventario y costo",
-   "state": "pending",
+   "state": "done",
    "note": "15.466 líneas"
   },
   {
