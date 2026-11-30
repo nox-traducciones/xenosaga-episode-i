@@ -7,18 +7,73 @@
   "work": "build/work/batches",
   "sections": [
     {
+      "name": "Campo",
+      "prefixes": [
+        "small/scene/"
+      ]
+    },
+    {
+      "name": "Escenas",
+      "prefixes": [
+        "vda/scene/",
+        "mpeg2/scene/"
+      ]
+    },
+    {
+      "name": "U.M.N.",
+      "prefixes": [
+        "sed/umn/",
+        "tec/umn/"
+      ]
+    },
+    {
+      "name": "Combate",
+      "prefixes": [
+        "think/"
+      ]
+    },
+    {
+      "name": "Cartas",
+      "prefixes": [
+        "enemy/carddata/"
+      ]
+    },
+    {
       "name": "Interfaz",
-      "prefixes": []
+      "prefixes": [
+        "exe/",
+        "endou/",
+        "enemy/robo/",
+        "muobj/"
+      ]
     }
   ],
-  "excluded": [],
+  "excluded": [
+    "sed/umn/event00#",
+    "sed/umn/0062#",
+    "sed/umn/0073#",
+    "small/scene/ST0160#ST0160:1224",
+    "small/scene/ST0160#ST0160:1546",
+    "small/scene/ST0210#ST0210:0280",
+    "small/scene/ST0210#ST0210:0324",
+    "small/scene/ST0230#ST0230:0568",
+    "small/scene/ST2120#ST2120:0509",
+    "exe/OV12#a573f8"
+  ],
   "codes": [
-    "\\{[^{}]*\\}",
-    "%[-+0-9.]*[sdifxXu]"
+    "\\{[0-9A-F]{2}(?::[0-9A-F]+)?\\}",
+    "/\\[[^\\]]*\\]",
+    "%[-+0-9.]*[sdifxXu]",
+    "\\\\(?:\\d+|\\\\*\\D)",
+    "#[0-9A-Fa-f]{2}",
+    "@[*()<>@]"
   ],
   "fixed_break": null,
   "encoding": "utf-8",
   "spanish_checks": true,
-  "hooks": null,
-  "support": null
+  "hooks": "tools/hooks.py",
+  "support": {
+    "file": "../local/xenosaga-episode-i/support.jsonl",
+    "field": "ja"
+  }
 }

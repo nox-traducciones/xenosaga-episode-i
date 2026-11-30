@@ -10,11 +10,20 @@ códigos EUC con primer byte >= 0xD0 a esa fuente:
     fila = (~(idx >> 5)) & 7, con 0 y 1 intercambiados;  columna = idx & 31
 Así que cada signo de la fuente proporcional tiene un código EUC propio (T-5).
 
+check: los límites de espacio que midió la prueba técnica (T-3, TECH.md):
+- subtítulos de las escenas (vda/ y mpeg2/): hasta 3 renglones de 40 caracteres
+  (o el renglón más largo del original, si pasa de 40);
+- párrafos de la U.M.N.: ningún renglón más ancho que el más ancho del correo
+  (max_width; el límite de la ventana no se midió, así que es solo un aviso);
+- opciones de un menú de los guiones: una por renglón, tantas como el original.
+
 Las posiciones son las de font1.tex, la fuente que usan el diálogo y los menús
 (prueba en PCSX2). font0.tex trae los mismos signos, pero con las agudas y las
 graves de e, i, o, u intercambiadas: si aparece en algún lado, hay que
 reordenar sus glifos.
 """
+
+import re
 
 ENC = 'euc-jp'
 
@@ -70,3 +79,40 @@ def missing_chars(key, es):
         except UnicodeEncodeError:
             bad.append(ch)
     return sorted(set(bad))
+
+
+# T-3: lo medido en PCSX2 (TECH.md, prueba-4 y prueba-5)
+SUBTITLES = ('vda/scene/', 'mpeg2/scene/')
+SUBTITLE_WIDTH = 40
+SUBTITLE_ROWS = 3
+SCRIPT_CODE = re.compile(r'/\[[^\]]*\]')
+UML_CODE = re.compile(r'\{[0-9A-F]{2}(?::[0-9A-F]+)?\}')
+
+
+def uml_width(line):
+    """Columnas de un renglón de la U.M.N., como uml.width: un signo de 2 bytes
+    ocupa 2, salvo las letras españolas, que la fuente proporcional dibuja como
+    las ASCII (por confirmar en el juego)."""
+    line = UML_CODE.sub('', line)
+    return sum(1 if ord(c) < 0x80 or c in SPANISH else 2 for c in line)
+
+
+def check(key, item, es):
+    out = []
+    en = item['src']
+    if key.startswith(SUBTITLES):
+        rows = SCRIPT_CODE.sub('', es).split('\n')
+        if len(rows) > SUBTITLE_ROWS:
+            out.append(('renglones', 'T-3', f'{len(rows)} renglones; el subtítulo admite {SUBTITLE_ROWS}'))
+        # unos pocos renglones del original pasan de 40 y se ven: ese es su límite
+        limit = max(SUBTITLE_WIDTH, *(len(r) for r in SCRIPT_CODE.sub('', en).split('\n')))
+        long = [len(r) for r in rows if len(r) > limit]
+        if long:
+            out.append(('ancho', 'T-3', f'renglón de {max(long)} caracteres; el subtítulo admite {limit}'))
+    elif item.get('max_width'):
+        w = max(uml_width(r) for r in es.split('\n'))
+        if w > item['max_width']:
+            out.append(('ancho', 'T-3', f'renglón de {w} columnas; el correo llega a {item["max_width"]}'))
+    if (item.get('note') or '').startswith('opciones de un menú') and es.count('\n') != en.count('\n'):
+        out.append(('opciones', 'T-3', f'{es.count(chr(10)) + 1} opciones; el original tiene {en.count(chr(10)) + 1}'))
+    return out

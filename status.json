@@ -1,14 +1,44 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-30",
  "status": "preparation",
  "stage": "Prueba técnica",
  "version": null,
- "lines": 15494,
+ "lines": 15466,
  "done": 0,
  "sections": [
   {
-   "name": "Otros",
-   "lines": 15494,
+   "name": "Interfaz",
+   "lines": 2156,
+   "done": 0,
+   "common": true
+  },
+  {
+   "name": "Campo",
+   "lines": 7846,
+   "done": 0,
+   "common": false
+  },
+  {
+   "name": "Escenas",
+   "lines": 2354,
+   "done": 0,
+   "common": false
+  },
+  {
+   "name": "U.M.N.",
+   "lines": 1873,
+   "done": 0,
+   "common": false
+  },
+  {
+   "name": "Combate",
+   "lines": 941,
+   "done": 0,
+   "common": false
+  },
+  {
+   "name": "Cartas",
+   "lines": 296,
    "done": 0,
    "common": false
   }
@@ -30,7 +60,7 @@
    "n": 2,
    "name": "Inventario y costo",
    "state": "pending",
-   "note": "15.494 líneas"
+   "note": "15.466 líneas"
   },
   {
    "n": 3,
