@@ -7,7 +7,7 @@ Se cierran en la fase 0, porque son caras de cambiar después.
 - **Variante:** español neutro (*tú*/*ustedes*, sin regionalismos de ningún país).
 - **Original:** versión USA en inglés (SLUS-20469), imagen `Xenosaga Episode I - Der Wille zur Macht.iso` (DVD de doble capa).
 - **Otra versión de apoyo:** la japonesa (SLPS-29002), solo para género, sujeto omitido y trato (E-1). Va en `support` de `loc.json` con el código `ja`, cuando la exportación la tenga.
-- **Terminología oficial:** no hay traducción oficial al español de la serie. Los nombres propios y términos de la serie quedan como en el inglés oficial (KOS-MOS, Gnosis, E.S., U-TIC...); se traduce el lenguaje común.
+- **Terminología oficial:** no hay traducción oficial al español de Xenosaga. Los nombres propios y términos de la serie quedan como en el inglés oficial (KOS-MOS, Gnosis, E.S., U-TIC...); se traduce el lenguaje común. Fuente oficial parcial: los Xenoblade en español, en los términos que comparten (G-1).
 - **Pruebas:** en PCSX2. Entrega: parche xdelta sobre la ISO USA.
 - **Sin spoilers:** los documentos, los commits y el chat nombran zonas o archivos, nunca hechos de la historia.
 - **Contenido del repo:** solo la traducción y las herramientas propias; nunca archivos del juego.

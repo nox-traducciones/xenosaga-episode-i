@@ -4,7 +4,7 @@ Términos fijos de la traducción. La guía de estilo está en [STYLE.md](STYLE.
 
 ## Reglas
 
-- **G-1** Si la serie tiene una traducción oficial al español (otro juego, el anime, un manual), los términos que comparte con este juego llevan el nombre oficial. Se toma solo el término; el registro es siempre el de esta traducción. Completar en el PLAN cuál es la fuente oficial, o borrar esta regla si no hay. [IVA]
+- **G-1** Si la serie tiene una traducción oficial al español (otro juego, el anime, un manual), los términos que comparte con este juego llevan el nombre oficial. Se toma solo el término; el registro es siempre el de esta traducción. Fuente: los Xenoblade (1 DE, 2, 3 y X DE), en los términos que comparten con este juego [DECISIONS 2026-11-30]. [IVA]
 - **G-2** Lo propio de este juego se decide aquí. Hasta que esté decidido, el término va a [PENDING.md](PENDING.md) con una propuesta. [IVA]
 - **G-3** Un término de esta tabla se usa igual en todo el juego. `loc.py check` avisa cuando el original lo tiene y la traducción no (`glosario`). [Encargo §6]
 
@@ -80,7 +80,7 @@ Por sección. *Oficial* (G-1) o *decidido* por el usuario (G-2), con fecha. La p
 | Durandal | Durandal | DECISIONS 2026-11-27 | Nave de la Kukai Foundation. Artículo: «el Durandal» [DECISIONS 2026-11-30]. |
 | Dämmerung | Dämmerung | DECISIONS 2026-11-27 | Sede de Vector. En el original se escribe `D#23mmerung` (`#23` = ä, TECH.md); el código queda. No estaba en la lista del script (19 veces). Artículo: «la Dämmerung» [DECISIONS 2026-11-30]. |
 | Proto Merkabah | Proto Merkabah | DECISIONS 2026-11-27 | Nombre propio de un lugar. |
-| Encephalon | Encephalon | DECISIONS 2026-11-27 | Espacio virtual de Vector al que se entra por inmersión («Encephalon dive»); también rótulo de lugar en los mapas. |
+| Encephalon | Encéfalo | DECISIONS 2026-11-30 | Espacio virtual de Vector al que se entra por inmersión («Encephalon dive» → «inmersión en el Encéfalo»); también rótulo de lugar en los mapas. Oficial en Xenoblade 2 («Encéfalo»). |
 | Miltia | Miltia | DECISIONS 2026-11-27 | Planeta. Compuestos («Second Miltia», «Old Miltia», «Miltian Conflict»): ver PENDING. |
 | Ariadne | Ariadne | DECISIONS 2026-11-27 | Planeta. |
 | Pleroma | Pleroma | DECISIONS 2026-11-27 | Asteroide («Asteroid Pleroma»: ver PENDING). |
@@ -126,7 +126,7 @@ Por sección. *Oficial* (G-1) o *decidido* por el usuario (G-2), con fecha. La p
 |---|---|---|---|
 | EVS | EVS | DECISIONS 2026-11-27 | Sigla del simulador de entornos (complemento de la U.M.N., puntos de los minijuegos). La forma larga «Environmental Simulator» se traduce (PENDING). Artículo: «el EVS (simulador)» [DECISIONS 2026-11-30]. |
 | Xeno Card | Xeno Card | DECISIONS 2026-11-27 | Nombre del juego de cartas (menú, ayuda y salida). Sus términos internos se traducen (PENDING). |
-| Erde Kaiser | Erde Kaiser | DECISIONS 2026-11-27 | Nombre propio de un robot gigante; es un éter de Shion y aparece en diálogos, salas de los segmentos y menú. |
+| Erde Kaiser | Erde Káiser | DECISIONS 2026-11-30 | Nombre propio de un robot gigante; es un éter de Shion y aparece en diálogos, salas de los segmentos y menú. Oficial en Xenoblade 2 («Erde Káiser»). |
 | Seraphim Bird | Seraphim Bird | DECISIONS 2026-11-27 | Nombre propio de una de las piezas del robot gigante; invocación en combate, diálogos y salas de los segmentos. |
 | Throni Blade | Throni Blade | DECISIONS 2026-11-27 | Nombre propio de una de las piezas del robot gigante; invocación en combate, diálogos y salas de los segmentos. |
 | Dominion Tank | Dominion Tank | DECISIONS 2026-11-27 | Nombre propio de una de las piezas del robot gigante; invocación en combate, diálogos y salas de los segmentos. |
@@ -256,7 +256,7 @@ Las propuestas del terminólogo, aprobadas en bloque [DECISIONS 2026-11-30].
 
 | Inglés | Español | Fuente | Nota |
 |---|---|---|---|
-| Ether | Éter | DECISIONS 2026-11-30 | término de la serie (las habilidades), pero es una palabra común con traducción directa; la regla traduce el lenguaje común. |
+| Ether | Éter | DECISIONS 2026-11-30 | Término de la serie (las habilidades), pero es una palabra común con traducción directa; la regla traduce el lenguaje común. En los compuestos va el adjetivo «etérico», como en los Xenoblade («Ether Def» → «Def. etérica»). |
 | A.I. | IA | DECISIONS 2026-11-30 | Grupo «A.I.». lenguaje común; en español la sigla es «IA». |
 | AI | IA | DECISIONS 2026-11-30 | Grupo «A.I.». |
 | Unus Mundus Network | Unus Mundus Network | DECISIONS 2026-11-30 | es la forma larga de U.M.N.; si se traduce «Network», la sigla deja de cuadrar. |
@@ -315,10 +315,10 @@ Las propuestas del terminólogo, aprobadas en bloque [DECISIONS 2026-11-30].
 
 | Inglés | Español | Fuente | Nota |
 |---|---|---|---|
-| Phys Atk | Atq. Fís. | DECISIONS 2026-11-30 | Grupo «Estadísticas». se repiten en cientos de descripciones de objetos, estados y habilidades; las abreviaturas deben ser siempre las mismas. «Ether Attack / Ether Defense» (pantalla de estado) → «Ataque de Éter / Defensa de Éter». |
+| Phys Atk | Atq. Fís. | DECISIONS 2026-11-30 | Grupo «Estadísticas». se repiten en cientos de descripciones de objetos, estados y habilidades; las abreviaturas deben ser siempre las mismas. «Ether Attack / Ether Defense» (pantalla de estado) → «Ataque etérico / Defensa etérica». |
 | Phys Def | Def. Fís. | DECISIONS 2026-11-30 | Grupo «Estadísticas». |
-| Ether Atk | Atq. Éter | DECISIONS 2026-11-30 | Grupo «Estadísticas». |
-| Ether Def | Def. Éter | DECISIONS 2026-11-30 | Grupo «Estadísticas». |
+| Ether Atk | Atq. etérico | DECISIONS 2026-11-30 | Grupo «Estadísticas». |
+| Ether Def | Def. etérica | DECISIONS 2026-11-30 | Grupo «Estadísticas». |
 | Evade | Evasión | DECISIONS 2026-11-30 | Grupo «Estadísticas». |
 | Evasion | Evasión | DECISIONS 2026-11-30 | Grupo «Estadísticas». |
 | Str | Fue. | DECISIONS 2026-11-30 | Grupo «Estadísticas». |
@@ -346,15 +346,15 @@ Las propuestas del terminólogo, aprobadas en bloque [DECISIONS 2026-11-30].
 |---|---|---|---|
 | Attack Disabled | Ataque anulado | DECISIONS 2026-11-30 | Grupo «Estados alterados». |
 | Attack Poison | Veneno de ataque | DECISIONS 2026-11-30 | Grupo «Estados alterados». |
-| Ether Poison | Veneno de Éter | DECISIONS 2026-11-30 | Grupo «Estados alterados». |
+| Ether Poison | Veneno etérico | DECISIONS 2026-11-30 | Grupo «Estados alterados». |
 | EP Overconsumption | Sobreconsumo de EP | DECISIONS 2026-11-30 | Grupo «Estados alterados». |
 | HP Half | HP a la mitad | DECISIONS 2026-11-30 | Grupo «Estados alterados». |
 | AP Half | AP a la mitad | DECISIONS 2026-11-30 | Grupo «Estados alterados». |
 | Block Boost | Impulso bloqueado | DECISIONS 2026-11-30 | Grupo «Estados alterados». |
-| Ether Bomb | Bomba de Éter | DECISIONS 2026-11-30 | Grupo «Estados alterados». |
+| Ether Bomb | Bomba etérica | DECISIONS 2026-11-30 | Grupo «Estados alterados». |
 | Phys Atk Down | Atq. Fís. bajo | DECISIONS 2026-11-30 | Grupo «Estados de subida y bajada». estados y accesorios que los previenen; el adjetivo concuerda con la estadística. |
 | Phys Def Down | Def. Fís. baja | DECISIONS 2026-11-30 | Grupo «Estados de subida y bajada». |
-| Ether Atk Down | Atq. Éter bajo | DECISIONS 2026-11-30 | Grupo «Estados de subida y bajada». |
+| Ether Atk Down | Atq. etérico bajo | DECISIONS 2026-11-30 | Grupo «Estados de subida y bajada». |
 | Evade Down | Evasión baja | DECISIONS 2026-11-30 | Grupo «Estados de subida y bajada». |
 | Dexterity Down | Destreza baja | DECISIONS 2026-11-30 | Grupo «Estados de subida y bajada». |
 | Phys Atk Up | Atq. Fís. alto | DECISIONS 2026-11-30 | Grupo «Estados de subida y bajada». |
@@ -363,19 +363,19 @@ Las propuestas del terminólogo, aprobadas en bloque [DECISIONS 2026-11-30].
 | Dexterity Up | Destreza alta | DECISIONS 2026-11-30 | Grupo «Estados de subida y bajada». |
 | Focus Phys Atk | Foco en Atq. Fís. | DECISIONS 2026-11-30 | Grupo «Estados de apoyo». estados del combate repetidos en descripciones («"Veil" support effect»). «ST» (estado) → «estado» en las descripciones. «AP MAX» está en `CAPS_UI`. |
 | Focus Phys Def | Foco en Def. Fís. | DECISIONS 2026-11-30 | Grupo «Estados de apoyo». |
-| Focus Ether Atk | Foco en Atq. Éter | DECISIONS 2026-11-30 | Grupo «Estados de apoyo». |
-| Focus Ether Def | Foco en Def. Éter | DECISIONS 2026-11-30 | Grupo «Estados de apoyo». |
+| Focus Ether Atk | Foco en Atq. etérico | DECISIONS 2026-11-30 | Grupo «Estados de apoyo». |
+| Focus Ether Def | Foco en Def. etérica | DECISIONS 2026-11-30 | Grupo «Estados de apoyo». |
 | Speed 25 | Velocidad 25 | DECISIONS 2026-11-30 | Grupo «Estados de apoyo». |
 | Speed 50 | Velocidad 50 | DECISIONS 2026-11-30 | Grupo «Estados de apoyo». |
 | AP MAX | AP MÁX. | DECISIONS 2026-11-30 | Grupo «Estados de apoyo». |
 | Auto Revive | Revivir auto. | DECISIONS 2026-11-30 | Grupo «Estados de apoyo». |
 | Recovery x2 | Recuperación x2 | DECISIONS 2026-11-30 | Grupo «Estados de apoyo». |
 | ST Lock | Bloqueo de estado | DECISIONS 2026-11-30 | Grupo «Estados de apoyo». |
-| Ether Shield | Escudo de Éter | DECISIONS 2026-11-30 | Grupo «Estados de apoyo». |
+| Ether Shield | Escudo etérico | DECISIONS 2026-11-30 | Grupo «Estados de apoyo». |
 | Anti-Veil | Antivelo | DECISIONS 2026-11-30 | Grupo «Estados de apoyo». |
 | MOMO Guard | Protege a MOMO | DECISIONS 2026-11-30 | Grupo «Estados de apoyo». |
 | CRTC Mark | Marca CRÍT. | DECISIONS 2026-11-30 | Grupo «Estados de apoyo». |
-| Ether Crash | Colapso de Éter | DECISIONS 2026-11-30 | Grupo «Estados del A.G.W.S.». |
+| Ether Crash | Colapso etérico | DECISIONS 2026-11-30 | Grupo «Estados del A.G.W.S.». |
 | Armor Failure | Fallo de blindaje | DECISIONS 2026-11-30 | Grupo «Estados del A.G.W.S.». |
 | Power Loss | Sin energía | DECISIONS 2026-11-30 | Grupo «Estados del A.G.W.S.». |
 | Engine Stop | Motor parado | DECISIONS 2026-11-30 | Grupo «Estados del A.G.W.S.». |
@@ -458,7 +458,7 @@ Las propuestas del terminólogo, aprobadas en bloque [DECISIONS 2026-11-30].
 | Med Kit S | Botiquín S | DECISIONS 2026-11-30 | Grupo «Med Kit». |
 | Med Kit DX | Botiquín DX | DECISIONS 2026-11-30 | Grupo «Med Kit». |
 | Med Kit MAX | Botiquín MAX | DECISIONS 2026-11-30 | Grupo «Med Kit». |
-| Ether Pack | Paquete de Éter | DECISIONS 2026-11-30 | menú, correo y casino. |
+| Ether Pack | Paquete etérico | DECISIONS 2026-11-30 | menú, correo y casino. |
 | Revive DX | Reanimador DX | DECISIONS 2026-11-30 | Grupo «Curativos». |
 | Cure-All | Panacea | DECISIONS 2026-11-30 | Grupo «Curativos». |
 | Rejuvenator | Rejuvenecedor | DECISIONS 2026-11-30 | Grupo «Curativos». |
