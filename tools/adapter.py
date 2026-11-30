@@ -34,6 +34,7 @@ import mapex            # noqa: E402
 import card             # noqa: E402
 import think            # noqa: E402
 import font             # noqa: E402
+import tagfont          # noqa: E402
 
 LOCAL = (ROOT / '../local/xenosaga-episode-i').resolve()
 ORIGINAL = LOCAL / 'original.iso'
@@ -146,7 +147,9 @@ def pseudo(lines, skip=()):
 
 
 def build(tr, out, fix_font=True):
-    """fix_font: ordenar como font1 las vocales con tilde de font0 (font.py); no en la ida y vuelta."""
+    """fix_font: ordenar como font1 las vocales con tilde de font0 (font.py) y dar las letras
+    españolas a las fuentes del combate y de los títulos (battlefont.py, tagfont.py);
+    no en la ida y vuelta."""
     iso = isomod.Iso(ORIGINAL)
     changes = {}
     moved = 0
@@ -167,6 +170,9 @@ def build(tr, out, fix_font=True):
                 files[path] = new
         if fix_font and font.PATH in g.by_path:
             files[font.PATH] = font.patch(g.file(font.PATH))
+        for path in tagfont.TEXTURES if fix_font else ():
+            if path in g.by_path:
+                files[path] = tagfont.patch_texture(g.file(path))
         for path, mod in data_paths(g):
             data = g.file(path)
             new = mod.import_file(path, data, tr, encode)
@@ -183,7 +189,7 @@ def build(tr, out, fix_font=True):
             moved += sum(len(c.tail) for c in ch.values())
             changes.update(ch)
     files = {n: iso.read(n) for n in exe.FILES}
-    built = exe.build(files, tr, encode)
+    built = exe.build(files, tr, encode, fix_font)
     g0 = xsarc.Group(iso, '0')
     _, starts = mapex.build(mapex.PATH, g0.file(mapex.PATH), tr, encode)
     built['SLUS_204.69'] = mapex.patch_slus(built['SLUS_204.69'], exe.Elf(files['SLUS_204.69']), starts)

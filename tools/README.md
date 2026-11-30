@@ -16,6 +16,8 @@ Lo que se programó para este juego: el adaptador del kit y lo propio. Lo que se
 | `card.py` | Cartas del juego de cartas. |
 | `think.py` | Mensajes del combate (bytecode `think`). |
 | `support.py` | Versión de apoyo (la japonesa): `python3 tools/support.py` escribe `support.jsonl` (ver `support` en `loc.json`). |
+| `battlefont.py` | Letras españolas en la fuente del combate (tabla nueva de OV01). Lo aplica `import`. |
+| `tagfont.py` | Letras españolas en la fuente de los títulos de los menús (letras dibujadas y sprites nuevos). Lo aplica `import`. |
 | `hooks.py` | Ganchos del kit: codificación EUC-JP, letras españolas de la fuente y chequeos de espacio (T-3). |
 | `gs.py` | Memoria de la GS, para leer la fuente. Solo para análisis. |
 | `eedis.py`, `mips_base.py` | Desensamblador mínimo del EE. Solo para análisis: `python3 tools/eedis.py ARCHIVO DESDE HASTA`. |
