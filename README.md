@@ -24,7 +24,7 @@ Todavía no hay una versión para descargar.
 | Campo | 7.846 | 292 | 3,7 % |
 | Escenas | 2.354 | 118 | 5,0 % |
 | U.M.N. | 1.873 | 301 | 16,1 % |
-| Combate | 941 | 2 | 0,2 % |
+| Combate | 941 | 197 | 20,9 % |
 | Cartas | 296 | 4 | 1,4 % |
 <!-- /loc:progress -->
 

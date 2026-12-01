@@ -8,6 +8,8 @@ Formato: `- [ ] \`clave\` (rol, motivo): «fragmento» → «propuesta». Por qu
 
 Se deciden al ver la pantalla.
 
+- [ ] `think/think020#0294` y siguientes (traductor, E-42): «saved to memory» → «Guardado en memoria: {1E:XX}», con el icono al final. → ver qué muestra el icono. Por qué: sin verlo no se sabe a qué sustantivo acompaña.
+
 - [ ] `sed/umn/0009`, `sed/umn/0006` (traductor, T-3): recuadros de menú rehechos (el de «Palabras clave», más ancho) y renglones largos, dentro del ancho de cada correo. → ver que se dibujen bien. Por qué: el ancho se comprobó fuera del juego.
 
 - [ ] `vda/scene/SCE01001`, `vda/scene/SCE01002` (traductor, T-3): algunas frases se reparten en dos o más subtítulos, con el corte del original (por ejemplo SCE01001:1752/2477 y SCE01002:0618/0662). → ver cómo se leen en pantalla. Por qué: el orden del español puede no calzar con el corte.
@@ -17,6 +19,8 @@ Se deciden al ver la pantalla.
 - [ ] `enemy/carddata/card` (técnico, fuente): las cartas escriben «@» por la coma y «#» por el apóstrofo (el adaptador ya los cambia), y «$» parece forzar un renglón. No se vio en el juego si su fuente tiene las letras españolas ni si «$» es un salto. → mirarlo en Xeno Card cuando se llegue, con una ISO de prueba. Por qué: si la fuente no tiene tildes, pasa lo mismo que con el combate.
 
 ## De los lotes
+
+- [ ] `think/` (traductor, G-): nombres de ataques y enemigos fuera del glosario, provisionales: «Hyper-rocket Launcher» → «Hipercohetes», «Cerebration» → «Cerebración», «Relief Goods» → «Suministros de emergencia», «Rocket Blaster» → «Cohete explosivo», «Hell Pyre» → «Pira infernal», «Tremors» → «Temblor», y otros del lote combate-001; las etiquetas de daño siguen la propuesta provisional («E/B» → «E/L»). → fijarlos en el glosario o cambiarlos. Por qué: el glosario no los tiene.
 
 - [ ] `endou/mapex`, `exe/` (traductor, G-): lugares y rótulos fuera del glosario, provisionales: «Tintorería», «Azotea de la posada», «Almacén del departamento», «Cubierta de la catapulta», «boletería del metro», «camarote de Shion», «Acorazado U-TIC», «Foundation» → «Fundación»; abreviaturas de guardado («Lab.», «Hab. Shion», «Cam. tripul.», «Ctro. Com.», «Ctro. Mando», «Encéf.», «Acor. U-TIC», «P. Miltia»; «Respite» → «Descanso»). → fijarlos en el glosario o cambiarlos. Por qué: el glosario no los tiene.
 - [ ] `endou/mapex#nombre.00`… (traductor, G-): «Robot Part» → «Pieza de robot: cabeza / torso / pierna derecha…»; tienen que coincidir con los objetos de evento, que tienen `max`. → decidir la forma común. Por qué: el glosario no la fija.
