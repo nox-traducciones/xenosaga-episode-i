@@ -3,7 +3,12 @@
 {"key": "exe/OV01#a477c8", "es": "Dominion Tank"}
 {"key": "exe/OV01#a47818", "es": "Throni Blade"}
 {"key": "exe/OV01#a47860", "es": "Seraphim Bird"}
+{"key": "exe/OV01#a47a98", "es": "Análisis"}
+{"key": "exe/OV01#a47dc8", "es": "Biosfera"}
 {"key": "exe/OV01#a47f90", "es": "Estimulante DX"}
+{"key": "exe/OV01#a47fd0", "es": "Estimulante"}
+{"key": "exe/OV01#a480f0", "es": "Panacea"}
+{"key": "exe/OV01#a48148", "es": "Reanimador DX"}
 {"key": "exe/OV01#a48758", "es": "Impulso +1 al inicio del combate"}
 {"key": "exe/OV01#a48f08", "es": "Consumo de EP 1/2"}
 {"key": "exe/OV01#a49670", "es": "Módulo de Impulso"}
@@ -21,7 +26,20 @@
 {"key": "exe/OV01#a4d2b0", "es": "Simeon"}
 {"key": "exe/OV01#a4d2b8", "es": "Margulis"}
 {"key": "exe/OV01#a4d2d8", "es": "Proto Dora"}
+{"key": "exe/OV01#a4d320", "es": "Gárgola"}
+{"key": "exe/OV01#a4d390", "es": "Gólem"}
+{"key": "exe/OV01#a4d398", "es": "Gremlin"}
+{"key": "exe/OV01#a4d3a0", "es": "Minotauro"}
 {"key": "exe/OV01#a4d620", "es": "Soldado U-TIC"}
+{"key": "exe/OV01#a4d8c8", "es": "Unicornio"}
+{"key": "exe/OV01#a4d8d0", "es": "Hombre lagarto"}
+{"key": "exe/OV01#a4d8e0", "es": "Hidra"}
+{"key": "exe/OV01#a4d900", "es": "Cerbero"}
+{"key": "exe/OV01#a4d930", "es": "Hada"}
+{"key": "exe/OV01#a4d940", "es": "Ogro"}
+{"key": "exe/OV01#a4d948", "es": "Kobold"}
+{"key": "exe/OV01#a4d970", "es": "Goblin"}
+{"key": "exe/OV01#a4da88", "es": "Confusión"}
 {"key": "exe/OV01#a4dc30", "es": "Bunnie"}
 {"key": "exe/OV01#a4dca0", "es": "Virgil"}
 {"key": "exe/OV01#a4dcc8", "es": "Shion"}
