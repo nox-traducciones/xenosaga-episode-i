@@ -15,17 +15,17 @@ Todavía no hay una versión para descargar.
 <!-- loc:progress -->
 | Sección | Líneas | Traducidas | Avance |
 |---|---:|---:|---:|
-| Interfaz | 2.156 | 2 | 0,1 % |
+| Interfaz | 2.156 | 164 | 7,6 % |
 
 **Propio de este juego**
 
 | Sección | Líneas | Traducidas | Avance |
 |---|---:|---:|---:|
-| Campo | 7.846 | 281 | 3,6 % |
+| Campo | 7.846 | 292 | 3,7 % |
 | Escenas | 2.354 | 118 | 5,0 % |
-| U.M.N. | 1.873 | 293 | 15,6 % |
+| U.M.N. | 1.873 | 301 | 16,1 % |
 | Combate | 941 | 2 | 0,2 % |
-| Cartas | 296 | 1 | 0,3 % |
+| Cartas | 296 | 4 | 1,4 % |
 <!-- /loc:progress -->
 
 ## Documentación

@@ -4,18 +4,18 @@
  "stage": "Piloto",
  "version": null,
  "lines": 15466,
- "done": 697,
+ "done": 881,
  "sections": [
   {
    "name": "Interfaz",
    "lines": 2156,
-   "done": 2,
+   "done": 164,
    "common": true
   },
   {
    "name": "Campo",
    "lines": 7846,
-   "done": 281,
+   "done": 292,
    "common": false
   },
   {
@@ -27,7 +27,7 @@
   {
    "name": "U.M.N.",
    "lines": 1873,
-   "done": 293,
+   "done": 301,
    "common": false
   },
   {
@@ -39,7 +39,7 @@
   {
    "name": "Cartas",
    "lines": 296,
-   "done": 1,
+   "done": 4,
    "common": false
   }
  ],
@@ -84,7 +84,7 @@
    "n": 6,
    "name": "Traducción",
    "state": "in_progress",
-   "note": "4,5 %"
+   "note": "5,7 %"
   },
   {
    "n": 7,
