@@ -103,20 +103,22 @@ Aquí no se agrega ninguna regla sin fuente.
   [Encargo §4]
 - **E-41** Si una misma línea la dicen personajes de distinto género, no puede marcar el género de quien habla: *¡Qué cansancio!*, no *Estoy cansado*. [IVA]
 - **E-42** Los nombres que el juego inserta (personaje, objeto, cantidad) van sin artículo ni participios con género, con fórmulas como *Obtienes: X*. [IVA]
+- **E-43** Un plural que nombra a un grupo de personas en general (no a personajes concretos) va en masculino genérico; E-40 es para el género de un personaje [DECISIONS 2026-12-01].
 
 ## Gramática y formato
 
 - **E-50** Gramática, ortografía, puntuación, mayúsculas, tiempos y preposiciones según las convenciones actuales; se evitan las construcciones posibles pero poco naturales. [Encargo §5]
 - **E-51** *y* → *e* ante el sonido /i/ (*e iglesia*, *e hijo*); *o* → *u* ante /o/ (*u otro*), también al inicio de la oración. [THL]
-- **E-52** Signos de apertura obligatorios: `¿` y `¡`. Si la línea continúa una frase de la anterior (empieza en minúscula), el signo de apertura va en la anterior. [THL]
-- **E-53** `?!` del original → `¡¿...?!`. Varios signos de cierre llevan la misma cantidad de apertura: `¡¡FUERA!!`. [THL]
-- **E-54** Puntos suspensivos: tres puntos `...`, sin espacio antes. Sin espacios dobles ni espacio antes de un signo. [THL]
+- **E-52** Signos de apertura obligatorios: `¿` y `¡`. Si la línea continúa una frase de la anterior (empieza en minúscula), el signo de apertura va en la anterior. Una frase repartida en varios subtítulos abre en el primero y cierra en el último [DECISIONS 2026-12-01]. [THL]
+- **E-53** `?!` del original → `¡¿...?!`. Varios signos de cierre llevan la misma cantidad de apertura: `¡¡FUERA!!`, y el `!!` del original se conserva (`¡¡Basta!!`). Una exclamación que lleva dentro una pregunta se separa en dos: *¡Oye! ¿De qué te ríes?*, no *¡Oye, ¿de qué te ríes?!* [DECISIONS 2026-12-01]. [THL]
+- **E-54** Puntos suspensivos: tres puntos `...`, sin espacio antes. A media frase llevan espacio después (*Yo... no sé*, *¿Una... canción?*); al principio de la línea van pegados a lo que sigue (*...Ya veo*) [DECISIONS 2026-12-01]. Sin espacios dobles ni espacio antes de un signo. [THL]
 - **E-55** Tartamudeo: `P-Por favor`, con la mayúscula repetida si la palabra la lleva. [THL]
 - **E-56** Gritos en MAYÚSCULAS, como el original. [THL]
 - **E-57** Porcentajes sin espacio: `50%`. [THL]
 - **E-58** Comillas donde el original las usa para una cita. El punto final va fuera de las comillas; `?`, `!` y `...` van dentro si son de lo citado. Qué comillas se usan depende de la fuente del juego (TECH.md, T-5). [THL]
 - **E-59** Lugares y términos comunes del juego van en minúscula a media frase. Llevan mayúscula al inicio de la oración, en las etiquetas de menú y mapa, y en los nombres propios. [THL]
-- **E-62** Separador decimal: punto, como el inglés («daño x2.5», «1.7 billones» por *1.7 trillion*). [IVA]
+- **E-62** Separador decimal: coma («daño x2,5», «1,7 billones» por *1.7 trillion*, «0,1%») [DECISIONS 2026-12-01]. [IVA]
+- **E-64** Miles: punto desde 4 cifras («5.000», «16.000 kilómetros»). No llevan separador los años («4767»), los códigos, las frecuencias ni los números de serie («Núm. 0097») [DECISIONS 2026-12-01].
 - **E-63** Medidas en sistema métrico, aproximadas como el original («three feet» → «unos 90 centímetros»). [IVA]
 
 ## Método

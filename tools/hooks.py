@@ -21,6 +21,8 @@ Las posiciones son las de font1.tex, la fuente que usan el diálogo y los menús
 (prueba en PCSX2). font0.tex trae los mismos signos, pero con las agudas y las
 graves de e, i, o, u intercambiadas: si aparece en algún lado, hay que
 reordenar sus glifos.
+
+accepted: avisos que el usuario revisó y aceptó (DECISIONS.md), para que no vuelvan.
 """
 
 import re
@@ -116,3 +118,14 @@ def check(key, item, es):
     if (item.get('note') or '').startswith('opciones de un menú') and es.count('\n') != en.count('\n'):
         out.append(('opciones', 'T-3', f'{es.count(chr(10)) + 1} opciones; el original tiene {en.count(chr(10)) + 1}'))
     return out
+
+
+# (chequeo, clave): avisos revisados por el usuario que no son errores
+ACCEPTED = [
+    # la pregunta empieza en el subtítulo anterior (SCE03031B:1966), que lleva el «¿» (E-52) [DECISIONS 2026-12-01]
+    ("falta_apertura", "mpeg2/scene/SCE03031B#SCE03031B:1519"),
+]
+
+
+def accepted():
+    return ACCEPTED

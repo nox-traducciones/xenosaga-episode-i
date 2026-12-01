@@ -9,7 +9,7 @@
 {"key": "vda/scene/SCE01041#SCE01041:1255", "es": "Tampoco había ninguna nave cerca."}
 {"key": "vda/scene/SCE01041#SCE01041:1267", "es": "¿Cierto, Hammer?"}
 {"key": "vda/scene/SCE01041#SCE01041:1337", "es": "Sí."}
-{"key": "vda/scene/SCE01041#SCE01041:1307", "es": "Somos la única nave en un radio\nde 5000 años luz."}
+{"key": "vda/scene/SCE01041#SCE01041:1307", "es": "Somos la única nave en un radio\nde 5.000 años luz."}
 {"key": "vda/scene/SCE01041#SCE01041:1150", "es": "¡Muy bien!"}
 {"key": "vda/scene/SCE01041#SCE01041:1288", "es": "Con eso basta."}
 {"key": "vda/scene/SCE01041#SCE01041:1225", "es": "Agarremos todo lo que parezca\nrecuperable."}
@@ -86,7 +86,7 @@
 {"key": "vda/scene/SCE01041#SCE01041:1302", "es": "Recibimos su señal de SOS\nhace un momento."}
 {"key": "vda/scene/SCE01041#SCE01041:1208", "es": "Estaba dentro del alcance de nuestra\nruta de navegación, así que vinimos\na toda prisa a rescatarlos..."}
 {"key": "vda/scene/SCE01041#SCE01041:1194", "es": "¿Eh? ¡¿Rescate?!"}
-{"key": "vda/scene/SCE01041#SCE01041:1279", "es": "Entonces... ¿hay algo en lo que\npodamos ayudarle?"}
+{"key": "vda/scene/SCE01041#SCE01041:1279", "es": "Entonces... ¿hay algo en lo que\npodamos ayudarte?"}
 {"key": "vda/scene/SCE01041#SCE01041:1316", "es": "¿Cómo que rescate...?"}
 {"key": "vda/scene/SCE01041#SCE01041:1315", "es": "¿Y nuestro trabajo extra?"}
 {"key": "vda/scene/SCE01041#SCE01041:1266", "es": "Relájate, imbécil..."}
@@ -109,7 +109,7 @@
 {"key": "vda/scene/SCE01041#SCE01041:1301", "es": "No tenemos tiempo para eso."}
 {"key": "vda/scene/SCE01041#SCE01041:1252", "es": "Mi tiempo también es limitado."}
 {"key": "vda/scene/SCE01041#SCE01041:1183", "es": "Si no cumplen con lo indicado,\nesta ventana será destruida."}
-{"key": "vda/scene/SCE01041#SCE01041:1144", "es": "...¡Aaah!\n¡Está bien, está bien!"}
+{"key": "vda/scene/SCE01041#SCE01041:1144", "es": "...¡Aaah!\n¡¡Está bien, está bien!!"}
 {"key": "vda/scene/SCE01041#SCE01041:1304", "es": "Lo haremos, lo haremos..."}
 {"key": "vda/scene/SCE01041#SCE01041:1168", "es": "No te precipites tanto."}
 {"key": "vda/scene/SCE01041#SCE01041:1187", "es": "Si me hubieran hecho caso\ndesde el principio,"}
