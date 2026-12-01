@@ -33,7 +33,7 @@ Lo que mostró la prueba técnica (fase 1). Las herramientas están en `tools/`;
   - `{XX}` y `{XX:args}` (hexadecimal; correo de la U.M.N.): `{0C:RRGGBB}` color; `{0D:NN}` y `{19:NN}` posición o sangría; `{15:...}` y `{08:...}`, `{0B}` y `{10}`–`{18}`, controles del visor. En el combate, `{1E:XX}` es un icono (botones, tipos de enemigo).
   - `/[...]` (guiones): `/[color(0x329bbe)]` color, `/[waitkey(N)]` espera una tecla, `/[wait(N)]` pausa, `/[close()]` cierra la ventana, `/[code(N)]` efecto del texto, `/[font(TEXTO)]` escribe TEXTO con otra fuente (el texto de adentro queda igual: es un nombre, como «A.G.W.S.»).
   - `\NN` (octal; conversaciones de la U.M.N.): `\15\2` y `\15\0` abren y cierran, `\14\R\G\B` color, `\37` espera una tecla. En las cartas, `\` y lo que sigue es un signo especial («D\\%mmerung»).
-  - `#XX` (hexadecimal): un signo de la fuente proporcional por su número («D#23mmerung» = ä, «Fran#27ois» = ç, «#8B» un botón). El español no lo necesita para sus letras (T-5), pero los del original quedan.
+  - `#XX` (hexadecimal): un signo de la fuente proporcional por su número («D#23mmerung» = ä, «Fran#27ois» = ç, «#8B» un botón). Los que son letras con tilde (`#20`–`#3F`: «D#23mmerung», «fianc#28», «resum#2b») no son códigos: el español escribe la letra normal y `hooks.py` pone su código (T-5) [DECISIONS 2026-12-01]. Los demás (símbolos como ™ o β, botones) quedan.
   - `@*`, `@(`, `@)`, `@<`, `@>` (correo de la U.M.N.) y `@@` (errores del juego de cartas): controles del visor.
   - `%d`, `%s`: números y textos que pone el juego.
 - **T-2** Saltos de línea: los fijos (`fixed_break` en `loc.json`) van exactamente donde están en el original, ni más ni menos. Los demás, si el adaptador parte los renglones, los pone el adaptador. (`saltos`)
