@@ -70,7 +70,7 @@ Obligatorio: sin él, `loc.py prepare` no arma lotes.
 ### Fase 5. Piloto
 
 - [x] Un primer lote de cada tipo de texto con el equipo completo.
-- [ ] Ajustar documentos y roles con lo que salga (y volver a pasar el set de oro si cambia un prompt).
+- [x] Ajustar documentos y roles con lo que salga (y volver a pasar el set de oro si cambia un prompt).
 
 ### Fase 6. Traducción
 - [ ] Otros

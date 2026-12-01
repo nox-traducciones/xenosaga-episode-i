@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-01",
  "status": "translation",
- "stage": "Piloto",
+ "stage": "Traducción (Otros)",
  "version": null,
  "lines": 15466,
  "done": 1236,
@@ -77,7 +77,7 @@
   {
    "n": 5,
    "name": "Piloto",
-   "state": "in_progress",
+   "state": "done",
    "note": null
   },
   {
