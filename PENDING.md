@@ -54,6 +54,16 @@ Lote cartas-002, decisiones del traductor sin regla (ya guardadas en `translatio
 - [ ] `enemy/carddata/card#058.efecto` (traductor, E-1): el inglés dice «removed from this hand», que parece una errata de *card*; se tradujo «de esta carta». Alternativa: «de esta mano», literal. Por qué: corregir el original no está cubierto.
 - [ ] `enemy/carddata/card#092.efecto` (traductor, corrector): *hand attack cards* → «cartas de ataque de mano», que suena calcado. → ver en Xeno Card qué son. Por qué: no se sabe el término del juego.
 
+Lote escenas-002, hallazgos y decisiones sin regla (lo traducido ya está en `translation/`):
+
+- [ ] `vda/scene/SCE01010#SCE01010:0530` y `:0492` (revisor, E-2 frente a E-40): «Watch it, you slacker!!» → «¡¡Cuidado, ¿estás flojeando?!!» y «Damn slacker!!» → «¡¡Maldición, estás flojeando!!». El revisor pide recuperar el insulto («¡¡Cuidado, flojo!!», «¡¡Maldito flojo!!»), pero eso marca masculino a alguien sin ficha ni género conocido, y se dejó fuera. → decidir a quién se dirige; si no se sabe, una forma neutra («¡¡Cuidado, inútil!!», «¡¡Qué inútil!!»). La 0530 además mezcla signos dentro de la exclamación, caso que E-53 no cubre. Por qué: E-40 manda ante la duda.
+- [ ] `vda/scene/SCE01007B#SCE01007B:0984` (corrector, E-53): «¡Oye, ¿de qué te ríes?!» mezcla apertura y cierre dentro de una exclamación. → decidir cómo se puntúa. Por qué: E-53 no cubre este caso.
+- [ ] `vda/scene/SCE01014A`, `SCE01014B`, `SCE01008`, `SCE01010`, `SCE01007B` (traductor): tratos de personajes sin ficha (el teniente de enlace, el sargento, el personal de Allen, un Realian de combate). Se tutean los de igual rango o con trato rudo; los subordinados tratan de usted y dicen «señor». → confirmar y, si hace falta, pasarlo a DECISIONS. Por qué: sin ficha.
+- [ ] `vda/scene/SCE01014A:1321` y otras (traductor): *Weapons-Grade Realians* → «Realians de combate» (el japonés dice «de uso en combate»). → pasar al glosario si se aprueba. Por qué: no está en el glosario.
+- [ ] `vda/scene/SCE01003B1#SCE01003B1:0409` (traductor): *Net* → «una red», en minúscula. → ver si es un término propio. Por qué: no está en el glosario.
+- [ ] `vda/scene/SCE01004#SCE01004:1678` (traductor): *gate out* → «la salida del portal». → fijar el término de *Gate* para todo el juego. Por qué: no está en el glosario.
+- [ ] `vda/scene/SCE01007B#SCE01007B:0982` (traductor): «Go Tiger!» → «¡Ánimo, Tigre!». `SCE01014A:1304`: «mi mentor» en masculino genérico (el japonés dice «superior», sin género). → confirmar. Por qué: sin regla.
+
 ## De las fichas
 
 - [ ] `mpeg2/scene/SCE03009B#SCE03009B:1346` (perfilador, E-23): la cita de película del inglés no es la del japonés. Se sigue el inglés; queda para las líneas delicadas de esa escena.
