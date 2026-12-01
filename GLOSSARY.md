@@ -254,6 +254,14 @@ Las propuestas del terminólogo, aprobadas en bloque [DECISIONS 2026-11-30].
 | Realian Infirmary | Enfermería de Realians | DECISIONS 2026-11-30 | Grupo «Rótulos de lugar». |
 | Miltia Park | Parque de Miltia | DECISIONS 2026-11-30 | Grupo «Rótulos de lugar». |
 | Wells' Aliens | los marcianos de Wells | DECISIONS 2026-11-30 | referencia a H. G. Wells; en español se conocen como «los marcianos» (*La guerra de los mundos*). |
+| Foundation | Fundación | DECISIONS 2026-12-01 | zona (rótulos de las salas de los segmentos), como «Fundación Kukai». |
+| Roof of the Inn | Azotea de la posada | DECISIONS 2026-12-01 | rótulo de lugar. |
+| Cleaners | Tintorería | DECISIONS 2026-12-01 | rótulo de lugar. |
+| U-TIC Battleship | Acorazado U-TIC | DECISIONS 2026-12-01 | rótulo de lugar. |
+| Department Warehouse | Almacén del departamento | DECISIONS 2026-12-01 | rótulo de lugar. |
+| Catapult Deck | Cubierta de la catapulta | DECISIONS 2026-12-01 | rótulo de lugar. |
+| Subway Ticket Booth | boletería del metro | DECISIONS 2026-12-01 | rótulo de lugar («Near Subway Ticket Booth» → «Cerca de la boletería del metro»). |
+| Shion's Quarters | camarote de Shion | DECISIONS 2026-12-01 | rótulo de lugar en la Woglinde. |
 
 #### Términos de la serie
 
@@ -525,6 +533,7 @@ Las propuestas del terminólogo, aprobadas en bloque [DECISIONS 2026-11-30].
 | Driller Game | Driller Game | DECISIONS 2026-11-30 | Nombre del minijuego de perforación; queda en inglés por el guiño a *Mr. Driller* («¿Terminar el Driller Game?»). |
 | Mr. Driller | Mr. Driller | DECISIONS 2026-11-30 | Como pide Holgar que lo llamen; título de un juego real de Namco. |
 | Drill Key | Llave del taladro | DECISIONS 2026-11-30 | Objeto de evento del minijuego (`max` 39). |
+| Robot Part | Pieza de robot | DECISIONS 2026-12-01 | «Robot Part(s) Head/Body/Right Arm/Left Arm/Right Leg/Left Leg» → «Pieza de robot: cabeza / torso / brazo derecho / brazo izquierdo / pierna derecha / pierna izquierda», también en los objetos de evento (máx. 29 a 35 bytes). |
 
 #### Xeno Card
 
@@ -612,6 +621,15 @@ Palabras sueltas de los menús, el combate y Xeno Card que también salen como p
 | Dock | Muelle | DECISIONS 2026-11-30 | Grupo «Zonas del Durandal». |
 | Forest | Bosque | DECISIONS 2026-11-30 | Grupo «Rótulos de lugar». |
 | Church | Iglesia | DECISIONS 2026-11-30 | Grupo «Rótulos de lugar». |
+| Lab | Lab. | DECISIONS 2026-12-01 | pantalla de guardado (`endou/savemap`), abreviado como el original; máx. 32 bytes. |
+| ShionRm. | Hab. Shion | DECISIONS 2026-12-01 | pantalla de guardado. |
+| CrewQtr | Cam. tripul. | DECISIONS 2026-12-01 | pantalla de guardado. |
+| ComCtr | Ctro. Com. | DECISIONS 2026-12-01 | pantalla de guardado. |
+| CmdCtr | Ctro. Mando | DECISIONS 2026-12-01 | pantalla de guardado. |
+| Enc. | Encéf. | DECISIONS 2026-12-01 | pantalla de guardado. |
+| U-TIC BS | Acor. U-TIC | DECISIONS 2026-12-01 | pantalla de guardado. |
+| P.M. | P. Miltia | DECISIONS 2026-12-01 | pantalla de guardado (Miltia Park). |
+| Respite | Descanso | DECISIONS 2026-12-01 | pantalla de guardado. |
 
 #### Términos de la serie
 

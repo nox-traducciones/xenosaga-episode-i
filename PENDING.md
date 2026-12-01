@@ -26,8 +26,6 @@ Se deciden al ver la pantalla.
 
 - [ ] `think/` (traductor, G-): nombres de ataques y enemigos fuera del glosario, provisionales: «Hyper-rocket Launcher» → «Hipercohetes», «Cerebration» → «Cerebración», «Relief Goods» → «Suministros de emergencia», «Rocket Blaster» → «Cohete explosivo», «Hell Pyre» → «Pira infernal», «Tremors» → «Temblor», y otros del lote combate-001. → fijarlos en el glosario o cambiarlos. Por qué: el glosario no los tiene.
 
-- [ ] `endou/mapex`, `exe/` (traductor, G-): lugares y rótulos fuera del glosario, provisionales: «Tintorería», «Azotea de la posada», «Almacén del departamento», «Cubierta de la catapulta», «boletería del metro», «camarote de Shion», «Acorazado U-TIC», «Foundation» → «Fundación»; abreviaturas de guardado («Lab.», «Hab. Shion», «Cam. tripul.», «Ctro. Com.», «Ctro. Mando», «Encéf.», «Acor. U-TIC», «P. Miltia»; «Respite» → «Descanso»). → fijarlos en el glosario o cambiarlos. Por qué: el glosario no los tiene.
-- [ ] `endou/mapex#nombre.00`… (traductor, G-): «Robot Part» → «Pieza de robot: cabeza / torso / pierna derecha…»; tienen que coincidir con los objetos de evento, que tienen `max`. → decidir la forma común. Por qué: el glosario no la fija.
 
 
 
