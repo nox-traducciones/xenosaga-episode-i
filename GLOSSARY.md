@@ -175,6 +175,8 @@ Las propuestas del terminólogo, aprobadas en bloque [DECISIONS 2026-11-30].
 | Mr. King | señor King | DECISIONS 2026-11-30 | Grupo «Mr.». |
 | Mommy | mami | DECISIONS 2026-11-30 | Cómo nombra MOMO a su madre; infantil, como el inglés. |
 | Daddy | papi | DECISIONS 2026-11-30 | Cómo nombra MOMO a su padre. |
+| Roger | Recibido | DECISIONS 2026-12-01 | respuesta por radio (escenas, combate). |
+| Affirmative | Afirmativo | DECISIONS 2026-12-01 | respuesta militar (escenas); no se confunde con «Entendido». |
 
 #### Organizaciones
 
@@ -223,6 +225,7 @@ Las propuestas del terminólogo, aprobadas en bloque [DECISIONS 2026-11-30].
 | UM Fund | Fondo UM | DECISIONS 2026-11-30 | «Fund» es lenguaje común (correos de inversiones del U.M.N.). |
 | Seraphim Sisters | Seraphim Sisters | DECISIONS 2026-11-30 | nombre artístico de un grupo musical; se deja como marca. |
 | Shelley & Mary Fan Club | Club de Fans de Shelley y Mary | DECISIONS 2026-11-30 | nombre descriptivo. |
+| Small Munitions Group | Grupo de Armamento Ligero | DECISIONS 2026-12-01 | unidad de la Segunda División de I+D (correo de la U.M.N.). |
 
 #### Lugares
 
@@ -283,6 +286,15 @@ Las propuestas del terminólogo, aprobadas en bloque [DECISIONS 2026-11-30].
 | Snake Charmer | Encantador de Serpientes | DECISIONS 2026-11-30 | alias de un hacker en los correos del U.M.N.; lenguaje común. |
 | Psychology and Alchemy | Psicología y alquimia | DECISIONS 2026-11-30 | libro real de C. G. Jung con título publicado en español (base de datos del U.M.N.). |
 | Environmental Simulator | Simulador de entornos | DECISIONS 2026-11-30 | Forma larga del EVS («EVS (Simulador de entornos)»); la sigla queda. `max` 23 en el menú de la U.M.N. |
+| Objective Mode | Modo Objetivo | DECISIONS 2026-12-01 | modo de una prueba de combate (escenas); nombre de función, con mayúsculas. |
+| A-LINE | A-LINE | DECISIONS 2026-12-01 | queda en inglés (escenas). |
+| Type-G | Type-G | DECISIONS 2026-12-01 | drones de prueba («Type-G drones» → «drones Type-G»); queda en inglés porque suena más tecnológico. |
+| VS Transmit Generator | Generador de Transmisión VS | DECISIONS 2026-12-01 | equipo experimental (correo de la U.M.N.). |
+| imaginary machine | máquina imaginaria | DECISIONS 2026-12-01 | U.M.N.; también «imaginary processor» → «procesador imaginario». |
+| cluster | clúster | DECISIONS 2026-12-01 | U.M.N. («imaginary machine cluster» → «clúster de máquinas imaginarias»). |
+| Mainframe | computadora central | DECISIONS 2026-12-01 | escenas. |
+| Aoi Kunoichi | Aoi Kunoichi | DECISIONS 2026-12-01 | nombre propio (U.M.N.). |
+| Guncon | Guncon | DECISIONS 2026-12-01 | nombre propio de un periférico (U.M.N.). |
 
 #### Nombres de personaje con palabras comunes
 
@@ -449,6 +461,7 @@ Las propuestas del terminólogo, aprobadas en bloque [DECISIONS 2026-11-30].
 | R1 Button | botón R1 | DECISIONS 2026-11-30 | Grupo «Memory Card y botones». |
 | Directional Button | botones de dirección | DECISIONS 2026-11-30 | Grupo «Memory Card y botones». |
 | save point | punto de guardado | DECISIONS 2026-11-30 | diálogos y descripciones de objetos («Save Points only»). |
+| Main Menu | Menú | DECISIONS 2026-12-01 | U.M.N. |
 
 #### Objetos
 

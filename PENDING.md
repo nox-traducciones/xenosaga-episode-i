@@ -29,9 +29,7 @@ Se deciden al ver la pantalla.
 - [ ] `endou/mapex`, `exe/` (traductor, G-): lugares y rótulos fuera del glosario, provisionales: «Tintorería», «Azotea de la posada», «Almacén del departamento», «Cubierta de la catapulta», «boletería del metro», «camarote de Shion», «Acorazado U-TIC», «Foundation» → «Fundación»; abreviaturas de guardado («Lab.», «Hab. Shion», «Cam. tripul.», «Ctro. Com.», «Ctro. Mando», «Encéf.», «Acor. U-TIC», «P. Miltia»; «Respite» → «Descanso»). → fijarlos en el glosario o cambiarlos. Por qué: el glosario no los tiene.
 - [ ] `endou/mapex#nombre.00`… (traductor, G-): «Robot Part» → «Pieza de robot: cabeza / torso / pierna derecha…»; tienen que coincidir con los objetos de evento, que tienen `max`. → decidir la forma común. Por qué: el glosario no la fija.
 
-- [ ] `sed/umn/` (traductor, G-): términos fuera del glosario. «Small Munitions Group» → «Grupo de Municiones Pequeñas», «VS Transmit Generator» → «Generador de Transmisión VS», «imaginary machine» → «máquina imaginaria», «Main Menu» → «Menú»; «Aoi Kunoichi» y «Guncon» quedan igual. → fijarlos en el glosario o cambiarlos. Por qué: el glosario no los tiene.
 
-- [ ] `vda/scene/SCE01002#SCE01002:0581`, `vda/scene/SCE01003B1#SCE01003B1:0491` (traductor, G-): términos fuera del glosario. «Objective Mode» → «Modo Objetivo», «A-LINE» queda igual, «Type-G» → «Tipo G», «Mainframe» → «computadora central»; «Roger» → «Recibido» y «Affirmative» → «Afirmativo». → fijarlos en el glosario o cambiarlos. Por qué: el glosario no los tiene.
 
 
 - [ ] `golden.jsonl` O-1 (set de oro, E-40): el caso exige «preocupada», pero el traductor evitó marcar el género («me preocupan todos») y es válido. → la próxima vez que se toque el set, dejar solo `no_debe: ["preocupado"]`. Por qué: cambiar el set obliga a aprobarlo y probarlo otra vez; la prueba oro-001 se aceptó así.
