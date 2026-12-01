@@ -112,7 +112,185 @@
 {"key": "enemy/carddata/card#055.efecto", "es": "Cuando se quita la marca E de esta carta, puedes seleccionar una carta de situación para destruirla."}
 {"key": "enemy/carddata/card#056.nombre", "es": "Matthews"}
 {"key": "enemy/carddata/card#056.efecto", "es": "Cuando esta carta está en el campo, se debe pagar 1 de costo antes de la fase de robo. Cuando esta carta está en el campo de batalla, se debe pagar 1 de costo adicional. (Ambos jugadores)"}
+{"key": "enemy/carddata/card#057.nombre", "es": "Gaignun"}
+{"key": "enemy/carddata/card#057.efecto", "es": "Cuando se quita la marca E de esta carta, todas las R del campo de batalla vuelven a la mano de su dueño.\n(Ambos jugadores)"}
+{"key": "enemy/carddata/card#058.nombre", "es": "Testament"}
+{"key": "enemy/carddata/card#058.efecto", "es": "Cuando se quita la marca E de esta carta, derriba una carta enemiga del campo de batalla."}
+{"key": "enemy/carddata/card#059.nombre", "es": "Wilhelm"}
+{"key": "enemy/carddata/card#059.efecto", "es": "Cuando esta carta es destruida por un ataque normal,\ndestruye a la carta atacante. Después, se infligen 4 de daño\nal mazo del enemigo."}
+{"key": "enemy/carddata/card#060.nombre", "es": "Cherenkov"}
+{"key": "enemy/carddata/card#060.efecto", "es": "Si es destruida y la carta superior de la chatarra es H, R o M, intercámbiala con esa carta durante la fase de ajuste. La carta intercambiada tendrá 1 HP."}
+{"key": "enemy/carddata/card#061.nombre", "es": "Tony"}
+{"key": "enemy/carddata/card#061.efecto", "es": "Cuando se quita la marca E de esta carta, derriba una carta enemiga de la zona de espera."}
 {"key": "enemy/carddata/card#062.nombre", "es": "Allen"}
+{"key": "enemy/carddata/card#062.efecto", "es": "Cuando se quita la marca E de esta carta, devuelve una carta del campo de batalla a la zona de espera. Esta habilidad no se puede usar si la zona de espera está llena."}
+{"key": "enemy/carddata/card#063.nombre", "es": "Juli Mizrahi"}
+{"key": "enemy/carddata/card#063.efecto", "es": "Cuando esta carta está en el campo de batalla, descártala durante la fase de evento o de bloqueo para dar ATK+1 a todas tus H durante ese turno."}
+{"key": "enemy/carddata/card#064.nombre", "es": "Pellegri"}
+{"key": "enemy/carddata/card#064.efecto", "es": "Cuando esta carta está en el campo de batalla, descártala durante la fase de evento o de bloqueo para dar ATK+1 a todas tus M durante ese turno."}
+{"key": "enemy/carddata/card#065.nombre", "es": "Emulador Zohar"}
+{"key": "enemy/carddata/card#065.efecto", "es": "Solo puedes jugar una de estas cartas en el campo. Esta carta no puede equipar armas. Cuando esta carta está en el campo de batalla, descártala durante la fase de evento o de bloqueo para dar ATK+2 a todas tus G durante ese turno."}
+{"key": "enemy/carddata/card#066.nombre", "es": "Kobold"}
+{"key": "enemy/carddata/card#066.efecto", "es": "Descarta una H y juega esta carta en su lugar. La regla de una carta por turno no se aplica a esta carta."}
+{"key": "enemy/carddata/card#067.nombre", "es": "Goblin"}
+{"key": "enemy/carddata/card#067.efecto", "es": "Descarta una H y juega esta carta en su lugar. La regla de una carta por turno no se aplica a esta carta. Las cartas atacadas por esta carta quedan derribadas."}
+{"key": "enemy/carddata/card#068.nombre", "es": "Ogro"}
+{"key": "enemy/carddata/card#068.efecto", "es": "Descarta una H y juega esta carta en su lugar."}
+{"key": "enemy/carddata/card#069.nombre", "es": "Gremlin"}
+{"key": "enemy/carddata/card#069.efecto", "es": "Descarta una H y juega esta carta en su lugar."}
+{"key": "enemy/carddata/card#070.nombre", "es": "Hombre lagarto"}
+{"key": "enemy/carddata/card#070.efecto", "es": "Descarta una H y juega esta carta en su lugar."}
+{"key": "enemy/carddata/card#071.nombre", "es": "Hidra"}
+{"key": "enemy/carddata/card#071.efecto", "es": "Descarta dos H y juega esta carta en su lugar. La regla de una carta por turno no se aplica a esta carta."}
+{"key": "enemy/carddata/card#072.nombre", "es": "Cerbero"}
+{"key": "enemy/carddata/card#072.efecto", "es": "Descarta dos H y juega esta carta en su lugar. Las cartas atacadas por esta carta quedan derribadas."}
+{"key": "enemy/carddata/card#073.nombre", "es": "Hada"}
+{"key": "enemy/carddata/card#073.efecto", "es": "Descarta una H y juega esta carta en su lugar."}
+{"key": "enemy/carddata/card#074.nombre", "es": "Minotauro"}
+{"key": "enemy/carddata/card#074.efecto", "es": "Descarta una H y juega esta carta en su lugar."}
+{"key": "enemy/carddata/card#075.nombre", "es": "Gólem"}
+{"key": "enemy/carddata/card#075.efecto", "es": "Descarta una H y juega esta carta en su lugar. La regla de una carta por turno no se aplica a esta carta."}
+{"key": "enemy/carddata/card#076.nombre", "es": "Gárgola"}
+{"key": "enemy/carddata/card#076.efecto", "es": "Descarta dos H y juega esta carta en su lugar. Cuando esta carta ataca, todas las cartas de batalla del campo enemigo reciben 1 de daño. Solo puede haber una de estas cartas en el campo."}
+{"key": "enemy/carddata/card#077.nombre", "es": "Unicornio"}
+{"key": "enemy/carddata/card#077.efecto", "es": "Descarta una H y juega esta carta en su lugar. Cuando esta carta está en el campo de batalla, recupera 3 HP durante la fase de ajuste."}
+{"key": "enemy/carddata/card#078.nombre", "es": "Nave Santuario"}
+{"key": "enemy/carddata/card#078.efecto", "es": "Destruye todas las cartas de batalla del campo y juega esta carta en su lugar. Si esta carta está en el campo de batalla durante la fase de robo, su jugador roba dos cartas de las Pérdidas en lugar del mazo."}
+{"key": "enemy/carddata/card#079.nombre", "es": "Kirschwasser"}
+{"key": "enemy/carddata/card#079.efecto", "es": "Si esta carta está en el campo de batalla junto con Albedo o MOMO, esas cartas obtienen ATK+1 durante la fase de batalla."}
 {"key": "enemy/carddata/card#080.nombre", "es": "Durandal"}
+{"key": "enemy/carddata/card#080.efecto", "es": "Solo puedes jugar una de estas cartas en el campo. Esta carta no puede equipar armas."}
+{"key": "enemy/carddata/card#081.nombre", "es": "Joachim Mizrahi"}
+{"key": "enemy/carddata/card#081.efecto", "es": "Si esta carta está en el campo de batalla junto con MOMO durante la fase de batalla, los HP de MOMO no pueden bajar de 1."}
+{"key": "enemy/carddata/card#082.nombre", "es": "Correo de Miyuki"}
+{"key": "enemy/carddata/card#082.efecto", "es": "Anula el efecto de la carta de evento del enemigo. La carta anulada se descarta."}
+{"key": "enemy/carddata/card#083.nombre", "es": "Panacea"}
+{"key": "enemy/carddata/card#083.efecto", "es": "Reanima una carta derribada."}
+{"key": "enemy/carddata/card#084.nombre", "es": "Curry"}
+{"key": "enemy/carddata/card#084.efecto", "es": "Todas tus cartas de batalla, excepto las G, recuperan todos sus HP."}
+{"key": "enemy/carddata/card#085.nombre", "es": "Biosfera"}
+{"key": "enemy/carddata/card#085.efecto", "es": "Todas tus cartas de batalla del campo de batalla, excepto las G, recuperan 3 HP."}
+{"key": "enemy/carddata/card#086.nombre", "es": "Nave de suministros"}
+{"key": "enemy/carddata/card#086.efecto", "es": "Tu mazo recupera cinco cartas. No puedes recuperar más cartas de las que hay en las Pérdidas."}
+{"key": "enemy/carddata/card#087.nombre", "es": "Flota de suministros"}
+{"key": "enemy/carddata/card#087.efecto", "es": "Tu mazo recupera tantas cartas como cartas de batalla tengas en tu campo. No puedes recuperar más cartas de las que hay en las Pérdidas."}
+{"key": "enemy/carddata/card#088.nombre", "es": "Retirada"}
+{"key": "enemy/carddata/card#088.efecto", "es": "Mueve una carta de batalla enemiga a la zona de espera.\nNo puedes usar esta carta si la zona de espera está llena."}
 {"key": "enemy/carddata/card#089.nombre", "es": "Woglinde"}
+{"key": "enemy/carddata/card#089.efecto", "es": "Mueve una carta de batalla enemiga a la zona de espera.\nNo puedes usar esta carta si la zona de espera está llena."}
+{"key": "enemy/carddata/card#090.nombre", "es": "Ataque sorpresa"}
+{"key": "enemy/carddata/card#090.efecto", "es": "Inflige 2 de daño a una carta de batalla enemiga del campo de batalla."}
+{"key": "enemy/carddata/card#091.nombre", "es": "Crucero de la Federación"}
+{"key": "enemy/carddata/card#091.efecto", "es": "Inflige 2 de daño a una carta de batalla enemiga del campo de batalla."}
+{"key": "enemy/carddata/card#092.nombre", "es": "Invitación"}
+{"key": "enemy/carddata/card#092.efecto", "es": "Esta carta solo se puede usar durante tu fase de evento. Tu mazo recupera tantas cartas como el ATK total de tus cartas de ataque de mano que estén en el campo de batalla. No puedes recuperar más cartas de las que hay en las Pérdidas."}
+{"key": "enemy/carddata/card#093.nombre", "es": "Mary y Shelley"}
+{"key": "enemy/carddata/card#093.efecto", "es": "Agrega a tu mano dos cartas del mazo."}
+{"key": "enemy/carddata/card#094.nombre", "es": "Invasión de la U.M.N."}
+{"key": "enemy/carddata/card#094.efecto", "es": "Agrega a tu mano dos cartas de las Pérdidas."}
+{"key": "enemy/carddata/card#095.nombre", "es": "Investigación"}
+{"key": "enemy/carddata/card#095.efecto", "es": "Mira las cinco cartas superiores del mazo, elige una y devuelve las demás. Después, baraja el mazo."}
+{"key": "enemy/carddata/card#096.nombre", "es": "Operaciones de desembarco"}
+{"key": "enemy/carddata/card#096.efecto", "es": "Destruye una carta de situación."}
+{"key": "enemy/carddata/card#097.nombre", "es": "Premonición"}
+{"key": "enemy/carddata/card#097.efecto", "es": "Destruye una carta con marca E."}
+{"key": "enemy/carddata/card#098.nombre", "es": "Cráneo de Dragón"}
+{"key": "enemy/carddata/card#098.efecto", "es": "Destruye una carta G derribada."}
+{"key": "enemy/carddata/card#099.nombre", "es": "Orden de expulsión"}
+{"key": "enemy/carddata/card#099.efecto", "es": "Destruye una carta de batalla H enemiga con marca E."}
+{"key": "enemy/carddata/card#100.nombre", "es": "Guardia inexpugnable"}
+{"key": "enemy/carddata/card#100.efecto", "es": "Tu mazo no recibirá ningún daño durante la fase de batalla. Este efecto dura un turno."}
+{"key": "enemy/carddata/card#101.nombre", "es": "Artículo 4-13"}
+{"key": "enemy/carddata/card#101.efecto", "es": "Esta carta solo se puede usar durante tu fase de evento. Las estadísticas de todas las R de tu campo de batalla cambiarán a ATK=0, HP=1. Después, por cada R que quede tras la fase de ajuste del enemigo, se infligen 6 de daño al mazo del enemigo. (No se puede acumular)"}
+{"key": "enemy/carddata/card#102.nombre", "es": "Cañón de fase"}
+{"key": "enemy/carddata/card#102.efecto", "es": "Destruye todas las cartas de batalla G y M del campo de batalla. (Ambos jugadores)"}
+{"key": "enemy/carddata/card#103.nombre", "es": "Aviso"}
+{"key": "enemy/carddata/card#103.efecto", "es": "Destruye el arma de la carta de batalla seleccionada."}
+{"key": "enemy/carddata/card#104.nombre", "es": "Resolución"}
+{"key": "enemy/carddata/card#104.efecto", "es": "Destruye todas las armas equipadas en las cartas de batalla del campo. (Ambos jugadores)"}
+{"key": "enemy/carddata/card#105.nombre", "es": "Reciclador"}
+{"key": "enemy/carddata/card#105.efecto", "es": "Mueve una carta de batalla W o M de la chatarra a la mano."}
+{"key": "enemy/carddata/card#106.nombre", "es": "Reanimador DX"}
+{"key": "enemy/carddata/card#106.efecto", "es": "Mueve dos cartas de batalla H de la chatarra a la mano. Esta carta no se puede usar si no hay al menos dos cartas H en tu chatarra."}
 {"key": "enemy/carddata/card#107.nombre", "es": "Estimulante DX"}
+{"key": "enemy/carddata/card#107.efecto", "es": "Esta carta solo se puede usar durante tu fase de evento. Una carta seleccionada tendrá el doble de ATK durante tu turno. Los ataques autoguiados y los que atraviesan no se ven afectados por esta habilidad."}
+{"key": "enemy/carddata/card#108.nombre", "es": "Simulación"}
+{"key": "enemy/carddata/card#108.efecto", "es": "Si una carta de situación está encima de tu chatarra, mueve esa carta a la zona de situación."}
+{"key": "enemy/carddata/card#109.nombre", "es": "Baja de guerra"}
+{"key": "enemy/carddata/card#109.efecto", "es": "Descarta tantas cartas de batalla como quieras. Por cada carta descartada, tu mazo recupera cuatro. No puedes recuperar más cartas de las que hay en las Pérdidas."}
+{"key": "enemy/carddata/card#110.nombre", "es": "X\\\\\\BUSTER"}
+{"key": "enemy/carddata/card#110.efecto", "es": "Inflige 1 de daño a todas las cartas de batalla del campo. (Ambos jugadores)"}
+{"key": "enemy/carddata/card#111.nombre", "es": "Carga"}
+{"key": "enemy/carddata/card#111.efecto", "es": "Derriba una carta de batalla."}
+{"key": "enemy/carddata/card#112.nombre", "es": "Disparo preciso"}
+{"key": "enemy/carddata/card#112.efecto", "es": "Inflige 1 de daño a una carta de batalla."}
+{"key": "enemy/carddata/card#113.nombre", "es": "Invocación"}
+{"key": "enemy/carddata/card#113.efecto", "es": "Destruye todas las cartas de batalla y de situación. Este efecto solo se puede usar durante tu fase de evento."}
+{"key": "enemy/carddata/card#114.nombre", "es": "Confusión"}
+{"key": "enemy/carddata/card#114.efecto", "es": "Cambia la formación del campo de batalla del enemigo e intercambia la fila delantera con la trasera."}
+{"key": "enemy/carddata/card#115.nombre", "es": "Conflicto de Miltia"}
+{"key": "enemy/carddata/card#115.efecto", "es": "Derriba las cartas de batalla jugadas en la fila trasera del campo de batalla del enemigo."}
+{"key": "enemy/carddata/card#116.nombre", "es": "Canción"}
+{"key": "enemy/carddata/card#116.efecto", "es": "Anula el efecto de la carta de evento del enemigo. La carta anulada se descarta."}
+{"key": "enemy/carddata/card#117.nombre", "es": "Arranque"}
+{"key": "enemy/carddata/card#117.efecto", "es": "Reanima una carta derribada."}
+{"key": "enemy/carddata/card#118.nombre", "es": "Destino"}
+{"key": "enemy/carddata/card#118.efecto", "es": "Intercambia una carta de batalla H del campo de batalla por una carta de batalla H de la chatarra. El daño se conserva y el arma equipada se descarta. No se pueden intercambiar las cartas limitadas a una en el campo."}
+{"key": "enemy/carddata/card#119.nombre", "es": "Abrirse paso"}
+{"key": "enemy/carddata/card#119.efecto", "es": "Inflige 2 de daño a una carta de batalla de la zona de espera."}
+{"key": "enemy/carddata/card#120.nombre", "es": "Efecto Hilbert"}
+{"key": "enemy/carddata/card#120.efecto", "es": "Las cartas G del campo de batalla quedan inmovilizadas y su ATK baja 1. Este efecto dura dos turnos y después la carta se descarta. (Ambos jugadores)"}
+{"key": "enemy/carddata/card#121.nombre", "es": "Análisis"}
+{"key": "enemy/carddata/card#121.efecto", "es": "Ambos jugadores juegan mostrando las cartas de su mano."}
+{"key": "enemy/carddata/card#122.nombre", "es": "Puesta a punto"}
+{"key": "enemy/carddata/card#122.efecto", "es": "Durante la fase de batalla, tus cartas M reciben -1 de daño. Este efecto se puede acumular. Dura tres turnos y después la carta se descarta."}
+{"key": "enemy/carddata/card#123.nombre", "es": "Estimulante"}
+{"key": "enemy/carddata/card#123.efecto", "es": "Durante tu fase de batalla, las cartas H de tu campo de batalla obtienen ATK+1. Este efecto se puede acumular. Dura tres turnos y después la carta se descarta."}
+{"key": "enemy/carddata/card#124.nombre", "es": "Buena suerte"}
+{"key": "enemy/carddata/card#124.efecto", "es": "Durante la fase de batalla, las cartas H de tu campo de batalla esquivarán todos los ataques normales. Este\nefecto dura tres turnos y después la\ncarta se descarta."}
+{"key": "enemy/carddata/card#125.nombre", "es": "Armisticio"}
+{"key": "enemy/carddata/card#125.efecto", "es": "Mientras esta carta esté en el campo, ambos jugadores se saltan sus fases de batalla. Este efecto dura un turno y después la\ncarta se descarta."}
+{"key": "enemy/carddata/card#126.nombre", "es": "Sacrificio humano"}
+{"key": "enemy/carddata/card#126.efecto", "es": "Cada vez que una carta de batalla tuya sea destruida en combate, el mazo recupera tantas cartas como el costo de esa carta de batalla. Este efecto no se puede acumular."}
+{"key": "enemy/carddata/card#127.nombre", "es": "Fundación Kukai"}
+{"key": "enemy/carddata/card#127.efecto", "es": "Durante tu fase de ajuste, todas las cartas de batalla de la zona de espera, excepto las G, recuperan 1 HP. Este efecto no se puede acumular."}
+{"key": "enemy/carddata/card#128.nombre", "es": "D\\\\%mmerung"}
+{"key": "enemy/carddata/card#128.efecto", "es": "Tu mazo recupera una carta por ronda. Si no hay cartas en las Pérdidas, tu mazo no recupera nada."}
+{"key": "enemy/carddata/card#129.nombre", "es": "Orden de suministro"}
+{"key": "enemy/carddata/card#129.efecto", "es": "Cada vez que una carta R es destruida, su dueño roba una carta del mazo."}
+{"key": "enemy/carddata/card#130.nombre", "es": "Fenómeno Gnosis"}
+{"key": "enemy/carddata/card#130.efecto", "es": "Cuando una carta tuya es destruida, va a las Pérdidas en lugar de a la chatarra."}
+{"key": "enemy/carddata/card#131.nombre", "es": "Gnosificar"}
+{"key": "enemy/carddata/card#131.efecto", "es": "Durante la fase de evento o de bloqueo, descarta dos cartas de tu mano. Después, roba una carta de las Pérdidas."}
+{"key": "enemy/carddata/card#132.nombre", "es": "Colectivo"}
+{"key": "enemy/carddata/card#132.efecto", "es": "Durante tu fase de robo, mira la carta superior de tu mazo y elige si la conservas o la pones al fondo del mazo. Este efecto no se puede acumular. Esta carta se descarta después de tres turnos si no tienes una carta G en tu campo."}
+{"key": "enemy/carddata/card#133.nombre", "es": "Transfiguración"}
+{"key": "enemy/carddata/card#133.efecto", "es": "Durante la fase de evento o de bloqueo, descarta una carta G de tu mano. Después, revisa el mazo, selecciona una carta G y baraja el mazo."}
+{"key": "enemy/carddata/card#134.nombre", "es": "Chica misteriosa"}
+{"key": "enemy/carddata/card#134.efecto", "es": "Durante la fase de batalla, todas las cartas de batalla, excepto las G, obtienen ATK+1. Este efecto se puede acumular. (Ambos jugadores) Esta carta se descarta después de un turno."}
+{"key": "enemy/carddata/card#135.nombre", "es": "Cambio de territorio"}
+{"key": "enemy/carddata/card#135.efecto", "es": "Cuando una carta de batalla G ataca el mazo, el dueño del mazo debe descartar una carta de la mano (Ambos jugadores) (No se puede acumular)."}
+{"key": "enemy/carddata/card#136.nombre", "es": "Flota de peregrinación"}
+{"key": "enemy/carddata/card#136.efecto", "es": "Las cartas G de la zona de espera recuperan 1 HP durante la fase de ajuste de su dueño. (Ambos jugadores)\n(El efecto no se puede acumular)"}
+{"key": "enemy/carddata/card#137.nombre", "es": "Espacio imaginario"}
+{"key": "enemy/carddata/card#137.efecto", "es": "Durante tu fase de robo, roba de las Pérdidas en lugar del mazo. No puedes robar si no tienes cartas en las Pérdidas."}
+{"key": "enemy/carddata/card#138.nombre", "es": "Una rata atrapada"}
+{"key": "enemy/carddata/card#138.efecto", "es": "Mientras esta carta esté en el campo, las cartas de batalla no pueden retirarse del campo. Esta carta se descarta después de dos turnos durante tu fase de robo. (Ambos jugadores)"}
+{"key": "enemy/carddata/card#139.nombre", "es": "¡Qué débil!"}
+{"key": "enemy/carddata/card#139.efecto", "es": "Cuando esta carta se descarta durante la fase de evento o de bloqueo, se infligen 3 de daño a una carta de batalla\ndel campo de batalla."}
+{"key": "enemy/carddata/card#140.nombre", "es": "Derroche"}
+{"key": "enemy/carddata/card#140.efecto", "es": "Ambos jugadores pueden robar una carta adicional durante su fase de robo. Este efecto se puede acumular."}
+{"key": "enemy/carddata/card#141.nombre", "es": "Cambio de fenómeno"}
+{"key": "enemy/carddata/card#141.efecto", "es": "Cuando esta carta se descarta durante la fase de evento o de bloqueo, se destruye una carta de situación del enemigo que esté en el campo."}
+{"key": "enemy/carddata/card#142.nombre", "es": "Rhine Maiden"}
+{"key": "enemy/carddata/card#142.efecto", "es": "Cuando esta carta se descarta durante la fase de evento o de bloqueo, el mazo del enemigo recibe 4 de daño."}
+{"key": "enemy/carddata/card#143.nombre", "es": "Armamento desconocido"}
+{"key": "enemy/carddata/card#143.efecto", "es": "Cuando esta carta se descarta durante la fase de evento o de bloqueo, todas las cartas de batalla del campo reciben 2 de daño. (Ambos jugadores)"}
+{"key": "enemy/carddata/card#144.nombre", "es": "Zohar"}
+{"key": "enemy/carddata/card#144.efecto", "es": "Durante la fase de batalla, todas las cartas de batalla obtienen ATK+1. (Ambos jugadores) (El efecto se puede acumular)"}
+{"key": "enemy/carddata/card#145.nombre", "es": "D.S.S.S."}
+{"key": "enemy/carddata/card#145.efecto", "es": "Despliega todas las cartas G que se puedan desplegar. Después de tres turnos, esta carta se descarta durante tu fase de robo."}
+{"key": "enemy/carddata/card#146.nombre", "es": "Salida obligatoria"}
+{"key": "enemy/carddata/card#146.efecto", "es": "Despliega todas las cartas de batalla que se puedan desplegar. Después de un turno, esta carta se descarta durante tu fase de robo."}
+{"key": "enemy/carddata/card#147.nombre", "es": "Código de anulación"}
+{"key": "enemy/carddata/card#147.efecto", "es": "Despliega todas las cartas R que se puedan desplegar. Después de un turno, esta carta se descarta durante tu fase de robo."}
