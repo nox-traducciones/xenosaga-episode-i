@@ -76,7 +76,7 @@ Obligatorio: sin él, `loc.py prepare` no arma lotes.
 - [ ] Otros
 - [ ] Interfaz
 - [ ] Campo
-- [ ] Escenas
+- [x] Escenas
 - [ ] U.M.N.
 - [ ] Combate
 - [x] Cartas
