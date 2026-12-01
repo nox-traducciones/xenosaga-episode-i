@@ -112,3 +112,14 @@ Lote escenas-006, decisiones sin regla (ya guardadas en `translation/`):
 ## De las fichas
 
 - [ ] `mpeg2/scene/SCE03009B#SCE03009B:1346` (perfilador, E-23): la cita de película del inglés no es la del japonés. Se sigue el inglés; queda para las líneas delicadas de esa escena.
+
+Lote escenas-007, decisiones sin regla (ya guardadas en `translation/`):
+
+- [ ] `mpeg2/scene/SCE02050#SCE02050:0509` (revisor, E-30): «¿Dices que este letrero...» podría ser «¿Dice que...» si habla MOMO (el japonés es cortés), pero la línea no trae speaker. → ver en el juego quién habla. Por qué: el trato depende de una línea sin hablante.
+- [ ] `mpeg2/scene/SCE02040A`, `SCE02047`, `SCE02049`, `SCE02050`, `SCE02052`, `SCE02054`, `SCE02056B`, `SCE03004`, `SCE03005`, `SCE03013`, `SCE03014`, `SCE03018`, `SCE03021` (traductor, revisor, corrector): líneas sin hablante cuyo trato y género se atribuyeron por contexto y japonés (por ejemplo SCE02040A:2012, SCE02047:0636 a 0649, SCE02049:1729, SCE03005:1718, SCE03013:1920, SCE03014:1694 y 1792, SCE03021:1966, y el monólogo de SCE02056B). → ver en el juego quién dice cada una. Por qué: el trato depende de quién habla.
+- [ ] varias escenas (traductor): tratos sin ficha. Gaignun tutea a Shion y a MOMO, que le hablan de usted (MOMO también lo tutea en SCE03003D); Shion trata de usted a Kevin; Matthews tutea a Jr. y lo llama «joven amo», Jr. lo tutea y Allen le habla de usted; Jr. y Ziggy se tutean; Allen y Shion tutean a chaos; Elly y Shion se tutean; Gaignun y Helmer se tutean; Lapis habla de tú a Gaignun. → confirmar y pasar a fichas o DECISIONS. Por qué: sin ficha.
+- [ ] varias escenas (traductor): términos sin glosario. *Zoar Incident* → «Incidente de Zoar» (la serie usa «Zohar»; confirmar la ortografía), *Attract Inhibitor* → «Inhibidor de Atracción», *Section D* → «sector D», *Momma* → «Mamá», *Captain Lapis Roman* → «capitana», *managing director* → «director general», *CEO* → «director ejecutivo», *New Year's Eve* → «Fin de Año», *Mom* → «mamá», 16000 km sin separador. → pasar al glosario los que se aprueben. Por qué: no están en el glosario.
+- [ ] `SCE03004:2382`, `SCE03004:2171` (traductor): el inglés y el japonés no coinciden; se sigue el inglés. → decidir. Por qué: choque entre versiones.
+- [ ] `SCE03017` (revisor): «Daddy» → «papi» en el recuerdo de Shion; el glosario lo describe como el trato de MOMO. → confirmar que sirve también para Shion. Por qué: el glosario no lo cubre.
+- [ ] `SCE03006C:2376` y `2223` (revisor, E-53): el original trae «!!» y el español «!» sencillo; el proyecto casi no usa «¡¡». → decidir si se exige. Por qué: la regla y la práctica no coinciden.
+- [ ] `SCE03014:1792`, `SCE02047:0718` (corrector): «Ábrela» supone un objeto femenino sin saber cuál; «el llamado Nave Catedral» concuerda con «Gnosis», no con «Nave». → ver en el juego. Por qué: depende del contexto visual.
