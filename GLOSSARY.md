@@ -564,6 +564,18 @@ Las propuestas del terminólogo, aprobadas en bloque [DECISIONS 2026-11-30].
 | event block | bloqueo de evento | DECISIONS 2026-11-30 | Grupo «Reglas de Xeno Card». |
 | 2-Player Battle | Duelo de 2 jugadores | DECISIONS 2026-11-30 | Grupo «Modos de Xeno Card». |
 | 2P Battle | Duelo 2P | DECISIONS 2026-11-30 | Grupo «Modos de Xeno Card». |
+| Swim Suit Shion | Shion en traje de baño | DECISIONS 2026-12-01 | nombre de carta; igual «Swim Suit MOMO» → «MOMO en traje de baño». |
+| Civilian Child | Niño civil | DECISIONS 2026-12-01 | nombre de carta. |
+| Civilian Boy | Chico civil | DECISIONS 2026-12-01 | nombre de carta. |
+| Civilian Female | Mujer civil | DECISIONS 2026-12-01 | nombre de carta. |
+| Civilian Male | Hombre civil | DECISIONS 2026-12-01 | nombre de carta. |
+| Security Guard | Guardia de seguridad | DECISIONS 2026-12-01 | nombre de carta. |
+| Realian Male | Realian (hombre) | DECISIONS 2026-12-01 | nombre de carta; «Realian Female» → «Realian (mujer)». |
+| Combat Realian M | Realian de combate (hombre) | DECISIONS 2026-12-01 | nombre de carta; «Combat Realian F» → «Realian de combate (mujer)». La palabra entera, porque «M» ya es una letra de tipo. |
+| Gov't Realian | Realian del gobierno | DECISIONS 2026-12-01 | nombre de carta. |
+| 100 Series | Serie 100 | DECISIONS 2026-12-01 | nombre de carta. |
+| Third Armament | Tercer Armamento | DECISIONS 2026-12-01 | nombre de carta. |
+| H, R, M, G | H, R, M, G | DECISIONS 2026-12-01 | letras de tipo de las cartas (Humano, Realian, Mec, Gnosis): coinciden con el español y quedan igual. |
 
 #### Técnicas y éteres nombrados en diálogos
 
@@ -786,6 +798,22 @@ Palabras sueltas de los menús, el combate y Xeno Card que también salen como p
 | Exhibition | Exhibición | DECISIONS 2026-11-30 | Grupo «Modos de Xeno Card». menú, ayuda y correo. |
 | Tournament | Torneo | DECISIONS 2026-11-30 | Grupo «Modos de Xeno Card». |
 | Tutorial | Tutorial | DECISIONS 2026-11-30 | Grupo «Modos de Xeno Card». |
+| Saber | Sable | DECISIONS 2026-12-01 | arma (carta). |
+| Cannon | Cañón | DECISIONS 2026-12-01 | arma (carta). |
+| Shield | Escudo | DECISIONS 2026-12-01 | arma (carta). |
+| Battle Suit | Traje de combate | DECISIONS 2026-12-01 | arma (carta). |
+| Missile Pod | Lanzamisiles | DECISIONS 2026-12-01 | arma (carta). |
+| Handgun | Pistola | DECISIONS 2026-12-01 | arma (carta). |
+| Rocket | Cohete | DECISIONS 2026-12-01 | arma (carta). |
+| Eyeglasses | Anteojos | DECISIONS 2026-12-01 | arma (carta); E-12. |
+| Aird | Aird | DECISIONS 2026-12-01 | arma (carta); queda igual, como «Rifle». |
+| cost | costo | DECISIONS 2026-12-01 | regla de Xeno Card («without cost» → «sin costo»). |
+| battlefield | campo de batalla | DECISIONS 2026-12-01 | regla de Xeno Card; «field» → «campo». |
+| downed | derribada | DECISIONS 2026-12-01 | regla de Xeno Card (concuerda con «carta»). |
+| penetrate | atraviesan | DECISIONS 2026-12-01 | regla de Xeno Card («The attacks of this card penetrate»). |
+| homing | autoguiados | DECISIONS 2026-12-01 | regla de Xeno Card («homing attacks» → «ataques autoguiados»). |
+| spread | dispersión | DECISIONS 2026-12-01 | regla de Xeno Card («Converts attack to spread»). |
+| every other battle phase | una fase de batalla sí y otra no | DECISIONS 2026-12-01 | regla de Xeno Card. |
 
 #### Técnicas y éteres nombrados en diálogos
 

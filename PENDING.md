@@ -24,7 +24,6 @@ Se deciden al ver la pantalla.
 
 - [ ] `think/` (orquestador, G-): la letra «S» de las etiquetas («Hyper-rocket Launcher P/S», «E/B/S») no se sabe a qué tipo corresponde (la llevan los ataques que causan un estado: ¿«Special» o «Status»?). → mirarlo en el juego o en el tutorial del combate; si es la inicial de un tipo, adaptarla como las demás (DECISIONS 2026-12-01). Por qué: sin saberlo no se puede adaptar.
 
-- [ ] `enemy/carddata/` (traductor, G-): términos de Xeno Card fuera del glosario, provisionales: nombres de carta («Shion en traje de baño», «Niño civil», «Mujer civil», «Guardia de seguridad», «Realian (hombre)/(mujer)», «Realian del gobierno», «Serie 100»), armas («Sable», «Cañón», «Escudo», «Traje de combate», «Lanzamisiles», «Pistola», «Cohete», «Anteojos», «Tercer Armamento»; «Rifle» y «Aird» igual) y reglas («costo», «campo de batalla», «derribada», «autoguiados», «un turno sí y otro no»); las letras de tipo H, R, M, G quedan igual. → fijarlos en el glosario o cambiarlos. Por qué: el glosario no los tiene.
 
 
 
