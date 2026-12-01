@@ -174,7 +174,7 @@ Las propuestas del terminólogo, aprobadas en bloque [DECISIONS 2026-11-30].
 | Mr. Holgar | señor Holgar | DECISIONS 2026-11-30 | Grupo «Mr.». tratamiento común (E-31). «Mr. Holgar» es también nombre de quien habla («Sr. Holgar» si no cabe). |
 | Mr. King | señor King | DECISIONS 2026-11-30 | Grupo «Mr.». |
 | Mommy | mami | DECISIONS 2026-11-30 | Cómo nombra MOMO a su madre; infantil, como el inglés. |
-| Daddy | papi | DECISIONS 2026-11-30 | Cómo nombra MOMO a su padre. |
+| Daddy | papi | DECISIONS 2026-11-30 | Cómo nombra MOMO a su padre; también Shion, de niña, en su recuerdo [DECISIONS 2026-12-01]. |
 | Roger | Recibido | DECISIONS 2026-12-01 | respuesta por radio (escenas, combate). |
 | Affirmative | Afirmativo | DECISIONS 2026-12-01 | respuesta militar (escenas); no se confunde con «Entendido». |
 
@@ -303,6 +303,53 @@ Las propuestas del terminólogo, aprobadas en bloque [DECISIONS 2026-11-30].
 | Mainframe | computadora central | DECISIONS 2026-12-01 | escenas. |
 | Aoi Kunoichi | Aoi Kunoichi | DECISIONS 2026-12-01 | nombre propio (U.M.N.). |
 | Guncon | Guncon | DECISIONS 2026-12-01 | nombre propio de un periférico (U.M.N.). |
+
+#### Términos de las escenas
+
+Los que decidió el traductor en los lotes de escenas, aprobados en bloque [DECISIONS 2026-12-01].
+
+| Inglés | Español | Fuente | Nota |
+|---|---|---|---|
+| Weapons-Grade Realian | Realian de combate | DECISIONS 2026-12-01 | Realians militares; el japonés dice «de uso en combate». |
+| Recon Realian | Realian de reconocimiento | DECISIONS 2026-12-01 |  |
+| 100-Series Realian | Realian serie 100 | DECISIONS 2026-12-01 | «serie 100» en minúscula a media frase (E-59). |
+| 100-Series Observational Realian | Realian de observación serie 100 | DECISIONS 2026-12-01 |  |
+| Athens Column | columna Athens | DECISIONS 2026-12-01 | «Athens» queda como nombre propio. |
+| Trade column | columna comercial | DECISIONS 2026-12-01 |  |
+| hyperspace column | columna de hiperespacio | DECISIONS 2026-12-01 |  |
+| Ganymede class | clase Ganímedes | DECISIONS 2026-12-01 |  |
+| tramp freighter | carguero de ruta libre | DECISIONS 2026-12-01 |  |
+| dock colony | colonia con muelles | DECISIONS 2026-12-01 |  |
+| mock-up unit | unidad de simulación | DECISIONS 2026-12-01 |  |
+| Dive Unit | unidad de inmersión | DECISIONS 2026-12-01 | También «unidad de inmersión simple». |
+| Bypass connection | Conexión de derivación | DECISIONS 2026-12-01 |  |
+| co-generator bypass | derivación del cogenerador | DECISIONS 2026-12-01 |  |
+| oscillation pulse | pulso de oscilación | DECISIONS 2026-12-01 |  |
+| Protection Level | Nivel de protección | DECISIONS 2026-12-01 | «Nivel de protección AAA». |
+| Anti-Gnosis Humanoid Weapon System | Sistema de Armas Humanoide Anti-Gnosis | DECISIONS 2026-12-01 | «... KP-X». |
+| anti-Gnosis materialization system | sistema de materialización anti-Gnosis | DECISIONS 2026-12-01 |  |
+| Enemy sensor system | sistema de detección enemiga | DECISIONS 2026-12-01 |  |
+| Startup experiment | experimento de arranque | DECISIONS 2026-12-01 |  |
+| Cross-interference | interferencia cruzada | DECISIONS 2026-12-01 |  |
+| Attract Inhibitor | Inhibidor de Atracción | DECISIONS 2026-12-01 |  |
+| Compass of Order | Brújula del Orden | DECISIONS 2026-12-01 |  |
+| Original Zohar | Zohar Original | DECISIONS 2026-12-01 |  |
+| Zoar Incident | Incidente de Zoar | DECISIONS 2026-12-01 | «Zoar», como escribe el original (no «Zohar»). |
+| Contact Subcommittee | Subcomité de Contacto | DECISIONS 2026-12-01 |  |
+| Species Preservation Act | Ley de Preservación de Especies | DECISIONS 2026-12-01 |  |
+| Federation Police | Policía de la Federación | DECISIONS 2026-12-01 |  |
+| Special Forces | Fuerzas Especiales | DECISIONS 2026-12-01 |  |
+| Spec Ops Fleet | Flota de Operaciones Especiales | DECISIONS 2026-12-01 | Con número detrás y sin ordinal: «474th Spec Ops Fleet» → «Flota de Operaciones Especiales 474». |
+| Mizrahi Lab | Laboratorio Mizrahi | DECISIONS 2026-12-01 |  |
+| environmental bugs | bichos ambientales | DECISIONS 2026-12-01 | Juega con *bug*; como «Bicho Rosa». |
+| gate jump | salto por el portal | DECISIONS 2026-12-01 | *gate* → «portal». |
+| gate out | salida del portal | DECISIONS 2026-12-01 |  |
+| prime directive | directriz primordial | DECISIONS 2026-12-01 |  |
+| managing director | director general | DECISIONS 2026-12-01 |  |
+| New Year's Eve | Fin de Año | DECISIONS 2026-12-01 |  |
+| Section D | sector D | DECISIONS 2026-12-01 | Las demás letras, igual. |
+| Master Wilhelm | señor Wilhelm | DECISIONS 2026-12-01 | Como «señor Gaignun». |
+| Captain Roman | capitana Roman | DECISIONS 2026-12-01 | Lapis Roman. |
 
 #### Nombres de personaje con palabras comunes
 
@@ -821,3 +868,32 @@ Palabras sueltas de los menús, el combate y Xeno Card que también salen como p
 |---|---|---|---|
 | Goodbye | Adiós | DECISIONS 2026-11-30 | Grupo «Técnicas y éteres». |
 | Analyze | Analizar | DECISIONS 2026-11-30 | Grupo «Técnicas y éteres». |
+
+### Palabras sueltas de las escenas
+
+Palabras comunes que se traducen siempre igual en las escenas, aprobadas en bloque [DECISIONS 2026-12-01]. Como los rótulos, no se comprueban solas: en inglés también salen con otros sentidos.
+
+| Palabra | Español | Fuente | Nota |
+|---|---|---|---|
+| gate | portal | DECISIONS 2026-12-01 | De la U.M.N. y las naves: «portal de transferencia», «salto por el portal». |
+| Net | red | DECISIONS 2026-12-01 | En minúscula: no es nombre propio. |
+| primer | cebador | DECISIONS 2026-12-01 | Término de biología molecular; también en `sed/umn/9170` («paseo de cebadores» por *primer walking*). |
+| geocrystal | geocristal | DECISIONS 2026-12-01 |  |
+| cyborg | cíborg | DECISIONS 2026-12-01 |  |
+| hyperspace | hiperespacio | DECISIONS 2026-12-01 |  |
+| the Feds | los federales | DECISIONS 2026-12-01 |  |
+| Memorial | memorial | DECISIONS 2026-12-01 | Se sigue el inglés. |
+| archetype | arquetipo | DECISIONS 2026-12-01 |  |
+| mainframe | mainframe | DECISIONS 2026-12-01 | Sin traducir. |
+| bodyguard | guardaespaldas | DECISIONS 2026-12-01 |  |
+| Block | Bloque | DECISIONS 2026-12-01 | Como nombre de zona («Bloque B»); en minúscula a media frase sin letra («este bloque»). |
+| Ex-human | exhumano | DECISIONS 2026-12-01 |  |
+| Michtam | Michtam | DECISIONS 2026-12-01 | Sin traducir. |
+| the Emulator | el Emulador | DECISIONS 2026-12-01 |  |
+| the Original | el Original | DECISIONS 2026-12-01 |  |
+| the Kaiser | el Káiser | DECISIONS 2026-12-01 | Como en «Erde Káiser». |
+| freelance | freelance | DECISIONS 2026-12-01 | Sin traducir. |
+| matches | fósforos | DECISIONS 2026-12-01 | No «cerillos» ni «cerillas»: se entiende en más países. |
+| CEO | director ejecutivo | DECISIONS 2026-12-01 |  |
+| Momma | Mamá | DECISIONS 2026-12-01 | Con mayúscula cuando es el nombre que le dan (como el inglés). |
+| Mom | mamá | DECISIONS 2026-12-01 |  |

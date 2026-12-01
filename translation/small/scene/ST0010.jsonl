@@ -74,7 +74,7 @@
 {"key": "small/scene/ST0010#ST0010:0938", "es": "Ah, ¡jefa! Justo a tiempo."}
 {"key": "small/scene/ST0010#ST0010:0900", "es": "Creo que encontré la causa de esa anomalía en el Encéfalo..."}
 {"key": "small/scene/ST0010#ST0010:0920", "es": "A ver... ¿una interferencia externa forzada?"}
-{"key": "small/scene/ST0010#ST0010:1055", "es": "Sí, fue muy breve: la interferencia duró solo 0.002 nanosegundos. No parece venir de una fuente local, así que probablemente viene de la U.M.N."}
+{"key": "small/scene/ST0010#ST0010:1055", "es": "Sí, fue muy breve: la interferencia duró solo 0,002 nanosegundos. No parece venir de una fuente local, así que probablemente viene de la U.M.N."}
 {"key": "small/scene/ST0010#ST0010:1039", "es": "Espera un momento.\n"}
 {"key": "small/scene/ST0010#ST0010:0917", "es": "Se supone que el simulador de KOS-MOS es un sistema aislado."}
 {"key": "small/scene/ST0010#ST0010:0898", "es": "Lo sé. En teoría, esto debería ser imposible."}
