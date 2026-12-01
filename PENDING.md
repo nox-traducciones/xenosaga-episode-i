@@ -20,6 +20,8 @@ Se deciden al ver la pantalla.
 
 ## De los lotes
 
+- [ ] `enemy/carddata/` (traductor, G-): términos de Xeno Card fuera del glosario, provisionales: nombres de carta («Shion en traje de baño», «Niño civil», «Mujer civil», «Guardia de seguridad», «Realian (hombre)/(mujer)», «Realian del gobierno», «Serie 100»), armas («Sable», «Cañón», «Escudo», «Traje de combate», «Lanzamisiles», «Pistola», «Cohete», «Anteojos», «Tercer Armamento»; «Rifle» y «Aird» igual) y reglas («costo», «campo de batalla», «derribada», «autoguiados», «un turno sí y otro no»); las letras de tipo H, R, M, G quedan igual. → fijarlos en el glosario o cambiarlos. Por qué: el glosario no los tiene.
+
 - [ ] `think/` (traductor, G-): nombres de ataques y enemigos fuera del glosario, provisionales: «Hyper-rocket Launcher» → «Hipercohetes», «Cerebration» → «Cerebración», «Relief Goods» → «Suministros de emergencia», «Rocket Blaster» → «Cohete explosivo», «Hell Pyre» → «Pira infernal», «Tremors» → «Temblor», y otros del lote combate-001; las etiquetas de daño siguen la propuesta provisional («E/B» → «E/L»). → fijarlos en el glosario o cambiarlos. Por qué: el glosario no los tiene.
 
 - [ ] `endou/mapex`, `exe/` (traductor, G-): lugares y rótulos fuera del glosario, provisionales: «Tintorería», «Azotea de la posada», «Almacén del departamento», «Cubierta de la catapulta», «boletería del metro», «camarote de Shion», «Acorazado U-TIC», «Foundation» → «Fundación»; abreviaturas de guardado («Lab.», «Hab. Shion», «Cam. tripul.», «Ctro. Com.», «Ctro. Mando», «Encéf.», «Acor. U-TIC», «P. Miltia»; «Respite» → «Descanso»). → fijarlos en el glosario o cambiarlos. Por qué: el glosario no los tiene.

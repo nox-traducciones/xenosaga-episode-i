@@ -1,3 +1,117 @@
+{"key": "enemy/carddata/card#000.nombre", "es": "Nv. 1 Shion"}
+{"key": "enemy/carddata/card#000.efecto", "es": "Roba de tu mazo un Nv. 10 Shion y agrégalo a tu mano cada vez que esta carta destruya una carta enemiga. Después, baraja tu mazo."}
+{"key": "enemy/carddata/card#001.nombre", "es": "Shion en traje de baño"}
+{"key": "enemy/carddata/card#001.efecto", "es": "Sin efecto especial."}
+{"key": "enemy/carddata/card#002.nombre", "es": "Nv. 1 Ziggy"}
+{"key": "enemy/carddata/card#002.efecto", "es": "Toda carta de batalla atacada por esta carta quedará derribada. Esta carta no puede equipar armas."}
+{"key": "enemy/carddata/card#003.nombre", "es": "Nv. 1 MOMO"}
+{"key": "enemy/carddata/card#003.efecto", "es": "Obtiene ATK+1 cuando el enemigo es G."}
+{"key": "enemy/carddata/card#004.nombre", "es": "Nv. 1 KOS-MOS"}
+{"key": "enemy/carddata/card#004.efecto", "es": "Cuando Shion está en tu campo de batalla, puedes jugar esta carta sin costo. Esta carta no puede equipar ningún arma."}
+{"key": "enemy/carddata/card#005.nombre", "es": "Nv. 1 Jr."}
+{"key": "enemy/carddata/card#005.efecto", "es": "Esta carta puede atacar durante la fase de batalla del enemigo. Esta habilidad no está disponible si esta carta tiene un arma equipada."}
+{"key": "enemy/carddata/card#006.nombre", "es": "Nv. 1 chaos"}
+{"key": "enemy/carddata/card#006.efecto", "es": "Cada turno, esta carta recupera 2 HP durante tu fase de ajuste."}
+{"key": "enemy/carddata/card#007.nombre", "es": "Nv. 10 Shion"}
+{"key": "enemy/carddata/card#007.efecto", "es": "Cuando Nv. 1 Shion está en tu campo de batalla, puedes jugar esta carta aunque no se cumplan las demás condiciones. -1 de daño al ser atacada por R."}
+{"key": "enemy/carddata/card#008.nombre", "es": "MOMO en traje de baño"}
+{"key": "enemy/carddata/card#008.efecto", "es": "Obtiene ATK+1 cuando el enemigo es G."}
+{"key": "enemy/carddata/card#009.nombre", "es": "Nv. 10 Ziggy"}
+{"key": "enemy/carddata/card#009.efecto", "es": "Cuando Nv. 1 Ziggy está en tu campo de batalla, puedes jugar esta carta aunque no se cumplan las demás condiciones. Las cartas de batalla atacadas por esta carta quedarán derribadas. Esta carta no puede equipar armas."}
+{"key": "enemy/carddata/card#010.nombre", "es": "Nv. 10 MOMO"}
+{"key": "enemy/carddata/card#010.efecto", "es": "Cuando Nv. 1 MOMO está en tu campo de batalla, puedes jugar esta carta si se cumplen todas las condiciones. Mientras esta carta esté en el campo de batalla, G no puede moverse en él. Obtiene ATK+1 contra G."}
+{"key": "enemy/carddata/card#011.nombre", "es": "Nv. 10 KOS-MOS"}
+{"key": "enemy/carddata/card#011.efecto", "es": "Cuando Nv. 1 KOS-MOS está en el campo de batalla, puedes jugar esta carta si se cumplen todas las condiciones. Esta carta solo puede equipar armas de KOS-MOS. Esta carta atacará un turno sí y otro no."}
+{"key": "enemy/carddata/card#012.nombre", "es": "Nv. 10 Jr."}
+{"key": "enemy/carddata/card#012.efecto", "es": "Cuando Nv. 1 Jr. está en tu campo de batalla, puedes jugar esta carta si se cumplen todas las condiciones. Esta carta ataca durante la fase de batalla del enemigo. Esta habilidad se pierde si esta carta equipa un arma."}
+{"key": "enemy/carddata/card#013.nombre", "es": "Nv. 10 chaos"}
+{"key": "enemy/carddata/card#013.efecto", "es": "Si Nv. 1 chaos está en tu campo de batalla, puedes jugar esta carta si se cumplen todas las condiciones. Cada turno, esta carta recupera 3 HP durante tu fase de ajuste."}
+{"key": "enemy/carddata/card#014.nombre", "es": "Albedo"}
+{"key": "enemy/carddata/card#014.efecto", "es": "Cuando esta carta está sola en tu campo de batalla, suma al ATK la cantidad de cartas de tu chatarra. Después, saca del juego\nlas cartas de la chatarra. Esta carta no puede equipar armas."}
+{"key": "enemy/carddata/card#015.nombre", "es": "Hammer"}
+{"key": "enemy/carddata/card#015.efecto", "es": "Durante la fase de batalla, ATK+1 por cada M en tu campo de batalla. Las cartas de evento no afectan esta habilidad."}
+{"key": "enemy/carddata/card#016.nombre", "es": "Niño civil"}
+{"key": "enemy/carddata/card#016.efecto", "es": "Sin efecto especial."}
+{"key": "enemy/carddata/card#017.nombre", "es": "Mujer civil"}
+{"key": "enemy/carddata/card#017.efecto", "es": "Sin efecto especial."}
+{"key": "enemy/carddata/card#018.nombre", "es": "Hombre civil"}
+{"key": "enemy/carddata/card#018.efecto", "es": "Sin efecto especial."}
+{"key": "enemy/carddata/card#019.nombre", "es": "Chico civil"}
+{"key": "enemy/carddata/card#019.efecto", "es": "Sin efecto especial."}
+{"key": "enemy/carddata/card#020.nombre", "es": "Soldado"}
+{"key": "enemy/carddata/card#020.efecto", "es": "Sin efecto especial."}
+{"key": "enemy/carddata/card#021.nombre", "es": "Guardia de seguridad"}
+{"key": "enemy/carddata/card#021.efecto", "es": "Sin efecto especial."}
+{"key": "enemy/carddata/card#022.nombre", "es": "Soldado U-TIC"}
+{"key": "enemy/carddata/card#022.efecto", "es": "Si esta carta es destruida, su dueño debe pagar 1 de costo."}
+{"key": "enemy/carddata/card#023.nombre", "es": "Realian (hombre)"}
+{"key": "enemy/carddata/card#023.efecto", "es": "La regla de una carta por turno no se aplica a esta carta. Si usas esta carta, selecciona una carta del mazo durante tu fase de ajuste."}
+{"key": "enemy/carddata/card#024.nombre", "es": "Realian (mujer)"}
+{"key": "enemy/carddata/card#024.efecto", "es": "La regla de una carta por turno no se aplica a esta carta. Si usas esta carta, selecciona una carta del mazo durante tu fase de ajuste."}
+{"key": "enemy/carddata/card#025.nombre", "es": "Realian del gobierno"}
+{"key": "enemy/carddata/card#025.efecto", "es": "La regla de una carta por turno no se aplica a esta carta."}
+{"key": "enemy/carddata/card#026.nombre", "es": "Serie 100"}
+{"key": "enemy/carddata/card#026.efecto", "es": "La regla de una carta por turno no se aplica a esta carta. Obtiene ATK+1 cuando se enfrenta a G."}
+{"key": "enemy/carddata/card#027.nombre", "es": "Realian de combate (hombre)"}
+{"key": "enemy/carddata/card#027.efecto", "es": "La regla de una carta por turno no se aplica a esta carta."}
+{"key": "enemy/carddata/card#028.nombre", "es": "Realian de combate (mujer)"}
+{"key": "enemy/carddata/card#028.efecto", "es": "La regla de una carta por turno no se aplica a esta carta."}
+{"key": "enemy/carddata/card#029.nombre", "es": "Bunnie"}
+{"key": "enemy/carddata/card#029.efecto", "es": "Cuando se quita la marca E de esta carta, todas las cartas del campo quedan derribadas."}
+{"key": "enemy/carddata/card#030.nombre", "es": "AG-04"}
+{"key": "enemy/carddata/card#030.efecto", "es": "Si el ataque de esta carta acierta, la carta de batalla golpeada queda derribada."}
+{"key": "enemy/carddata/card#031.nombre", "es": "AG-02-M"}
+{"key": "enemy/carddata/card#031.efecto", "es": "Solo puedes jugar una de estas cartas en el campo.\nSi el ataque de esta carta acierta, la carta de batalla golpeada queda derribada."}
+{"key": "enemy/carddata/card#032.nombre", "es": "Simeon"}
+{"key": "enemy/carddata/card#032.efecto", "es": "Solo puedes jugar una de estas cartas en el campo. Esta carta ataca una fase de batalla sí y otra no. Cada turno, esta carta inflige 1 de daño a las cartas de batalla enemigas."}
+{"key": "enemy/carddata/card#033.nombre", "es": "AG-01"}
+{"key": "enemy/carddata/card#033.efecto", "es": "Sin efecto especial."}
+{"key": "enemy/carddata/card#034.nombre", "es": "Proto Dora"}
+{"key": "enemy/carddata/card#034.efecto", "es": "Solo puedes jugar una de estas cartas en el campo. Esta carta ataca una fase de batalla sí y otra no. Los ataques de esta carta atraviesan."}
+{"key": "enemy/carddata/card#035.nombre", "es": "AG-05"}
+{"key": "enemy/carddata/card#035.efecto", "es": "Esta carta ataca una fase de batalla sí y otra no.\nLos ataques de esta carta atraviesan."}
+{"key": "enemy/carddata/card#036.nombre", "es": "Dron"}
+{"key": "enemy/carddata/card#036.efecto", "es": "Sin efecto especial."}
+{"key": "enemy/carddata/card#037.nombre", "es": "VX-7000"}
+{"key": "enemy/carddata/card#037.efecto", "es": "Solo puedes jugar una de estas cartas en el campo. Los ataques de esta carta atraviesan. Si Jr. está en el campo de batalla, puedes jugar esta carta sin costo."}
+{"key": "enemy/carddata/card#038.nombre", "es": "VX-9000"}
+{"key": "enemy/carddata/card#038.efecto", "es": "Solo puedes jugar una de estas cartas en el campo. Cuando esta carta es destruida en la fase de batalla, selecciona y destruye una carta de batalla de la zona de espera del enemigo."}
+{"key": "enemy/carddata/card#039.nombre", "es": "VX-10000"}
+{"key": "enemy/carddata/card#039.efecto", "es": "Solo puedes jugar una de estas cartas en el campo. Mientras esta carta esté en el campo de batalla, todos los ataques autoguiados fallan.\nSi Shion está en el campo de batalla, puedes jugar esta carta sin costo."}
+{"key": "enemy/carddata/card#040.nombre", "es": "VX-4000"}
+{"key": "enemy/carddata/card#040.efecto", "es": "Solo puedes jugar una de estas cartas en el campo."}
+{"key": "enemy/carddata/card#041.nombre", "es": "VX-20000"}
+{"key": "enemy/carddata/card#041.efecto", "es": "Solo puedes jugar una de estas cartas en el campo. Esta carta ataca una fase de batalla sí y otra no."}
+{"key": "enemy/carddata/card#042.nombre", "es": "Sable"}
+{"key": "enemy/carddata/card#042.efecto", "es": "La regla de una carta por turno no se aplica a esta carta. Solo M puede equipar esta carta. Obtiene ATK+3 cuando el enemigo es G."}
+{"key": "enemy/carddata/card#043.nombre", "es": "Cañón"}
+{"key": "enemy/carddata/card#043.efecto", "es": "La regla de una carta por turno no se aplica a esta carta. Solo M puede equipar esta carta. El ataque de esta carta atraviesa. Esta carta ataca una fase de batalla sí y otra no."}
+{"key": "enemy/carddata/card#044.nombre", "es": "Escudo"}
+{"key": "enemy/carddata/card#044.efecto", "es": "La regla de una carta por turno no se aplica a esta carta. Solo M puede equipar esta carta. Las cartas equipadas reciben -1 de daño de los ataques normales durante la fase de batalla."}
+{"key": "enemy/carddata/card#045.nombre", "es": "Aird"}
+{"key": "enemy/carddata/card#045.efecto", "es": "La regla de una carta por turno no se aplica a esta carta. Solo M puede equipar esta carta. Ataca directamente al mazo. Esta carta ataca una fase de batalla sí y otra no."}
+{"key": "enemy/carddata/card#046.nombre", "es": "Láser"}
+{"key": "enemy/carddata/card#046.efecto", "es": "La regla de una carta por turno no se aplica a esta carta. Solo M puede equipar esta carta. Esta carta ataca una fase de batalla sí y otra no. Tras un uso, esta carta se descarta."}
+{"key": "enemy/carddata/card#047.nombre", "es": "Traje de combate"}
+{"key": "enemy/carddata/card#047.efecto", "es": "La regla de una carta por turno no se aplica a esta carta. Solo H y R pueden equipar esta carta. Las cartas equipadas reciben -1 de daño de los ataques normales durante la fase de batalla."}
+{"key": "enemy/carddata/card#048.nombre", "es": "Lanzamisiles"}
+{"key": "enemy/carddata/card#048.efecto", "es": "Solo H y R pueden equipar esta carta. Tras un uso, esta carta se descarta."}
+{"key": "enemy/carddata/card#049.nombre", "es": "Pistola"}
+{"key": "enemy/carddata/card#049.efecto", "es": "La regla de una carta por turno no se aplica a esta carta. Solo H y R pueden equipar esta carta."}
+{"key": "enemy/carddata/card#050.nombre", "es": "Rifle"}
+{"key": "enemy/carddata/card#050.efecto", "es": "La regla de una carta por turno no se aplica a esta carta. Solo H y R pueden equipar esta carta."}
+{"key": "enemy/carddata/card#051.nombre", "es": "Cohete"}
+{"key": "enemy/carddata/card#051.efecto", "es": "La regla de una carta por turno no se aplica a esta carta. Solo H y R pueden equipar esta carta."}
+{"key": "enemy/carddata/card#052.nombre", "es": "Tercer Armamento"}
+{"key": "enemy/carddata/card#052.efecto", "es": "Exclusiva para Nv. 10 KOS-MOS. Esta carta solo puede\njugarse cuando KOS-MOS y Shion están en el campo de batalla. Esta carta ataca una fase de batalla sí y otra no."}
+{"key": "enemy/carddata/card#053.nombre", "es": "Anteojos"}
+{"key": "enemy/carddata/card#053.efecto", "es": "Solo H y R pueden equipar esta carta. Convierte el ataque en dispersión. Tras un uso, esta carta se descarta."}
+{"key": "enemy/carddata/card#054.nombre", "es": "Virgil"}
+{"key": "enemy/carddata/card#054.efecto", "es": "Cuando esta carta está en el campo de batalla, todas las R de tu campo de batalla se descartan y se infligen 4 de daño\nal mazo del enemigo por cada R."}
+{"key": "enemy/carddata/card#055.nombre", "es": "Margulis"}
+{"key": "enemy/carddata/card#055.efecto", "es": "Cuando se quita la marca E de esta carta, puedes seleccionar una carta de situación para destruirla."}
+{"key": "enemy/carddata/card#056.nombre", "es": "Matthews"}
+{"key": "enemy/carddata/card#056.efecto", "es": "Cuando esta carta está en el campo, se debe pagar 1 de costo antes de la fase de robo. Cuando esta carta está en el campo de batalla, se debe pagar 1 de costo adicional. (Ambos jugadores)"}
 {"key": "enemy/carddata/card#062.nombre", "es": "Allen"}
 {"key": "enemy/carddata/card#080.nombre", "es": "Durandal"}
 {"key": "enemy/carddata/card#089.nombre", "es": "Woglinde"}
