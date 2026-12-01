@@ -21,8 +21,8 @@ Todavía no hay una versión para descargar.
 
 | Sección | Líneas | Traducidas | Avance |
 |---|---:|---:|---:|
-| Campo | 7.846 | 380 | 4,8 % |
-| Escenas | 2.354 | 911 | 38,7 % |
+| Campo | 7.846 | 390 | 5,0 % |
+| Escenas | 2.354 | 1.173 | 49,8 % |
 | U.M.N. | 1.873 | 317 | 16,9 % |
 | Combate | 941 | 197 | 20,9 % |
 | Cartas | 296 | 296 | 100,0 % |
