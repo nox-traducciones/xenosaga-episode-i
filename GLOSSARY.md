@@ -607,6 +607,68 @@ Las propuestas del terminólogo, aprobadas en bloque [DECISIONS 2026-11-30].
 | Gremlin | Gremlin | DECISIONS 2026-11-30 | Grupo «Enemigos con nombre común». |
 | Bugbear | Bugbear | DECISIONS 2026-11-30 | Grupo «Enemigos con nombre común». |
 
+#### Ataques enemigos y efectos del combate
+
+Nombres de los ataques enemigos y de sus efectos (`think/`), del piloto. «Demonic Gaze - Mist» → «Mirada demoníaca: Niebla».
+
+| Inglés | Español | Fuente | Nota |
+|---|---|---|---|
+| Hyper-rocket Launcher | Hipercohetes | DECISIONS 2026-12-01 | |
+| Hyper-grenade | Hipergranada | DECISIONS 2026-12-01 | |
+| Rapid Beam Gun | Pistola láser rápida | DECISIONS 2026-12-01 | |
+| Laser Rifle | Rifle láser | DECISIONS 2026-12-01 | |
+| Sonic Shot | Disparo sónico | DECISIONS 2026-12-01 | |
+| Sonic Buster | Destructor sónico | DECISIONS 2026-12-01 | |
+| Rocket Blaster | Cohete explosivo | DECISIONS 2026-12-01 | |
+| Heart Shot Punch | Puñetazo al corazón | DECISIONS 2026-12-01 | |
+| Gambler | Tahúr | DECISIONS 2026-12-01 | |
+| Soul Crusher | Triturador de almas | DECISIONS 2026-12-01 | |
+| Steel Press | Prensa de acero | DECISIONS 2026-12-01 | |
+| Steel Crusher | Triturador de acero | DECISIONS 2026-12-01 | |
+| Cerebration | Cerebración | DECISIONS 2026-12-01 | |
+| Bloodlust | Sed de sangre | DECISIONS 2026-12-01 | |
+| Power Sword | Espada de poder | DECISIONS 2026-12-01 | |
+| Speed Sword | Espada veloz | DECISIONS 2026-12-01 | |
+| Ice Brand | Filo de hielo | DECISIONS 2026-12-01 | |
+| Necrolatry | Necrolatría | DECISIONS 2026-12-01 | |
+| Hell Pyre | Pira infernal | DECISIONS 2026-12-01 | |
+| Demon's Blood | Sangre de demonio | DECISIONS 2026-12-01 | |
+| Cursed Chain | Cadena maldita | DECISIONS 2026-12-01 | |
+| Blood of Hades | Sangre de Hades | DECISIONS 2026-12-01 | |
+| Mark of Hades | Marca de Hades | DECISIONS 2026-12-01 | |
+| Venom Claw | Garra venenosa | DECISIONS 2026-12-01 | |
+| Death Spell | Hechizo de muerte | DECISIONS 2026-12-01 | |
+| Blood Boil | Ebullición de sangre | DECISIONS 2026-12-01 | |
+| Fury Rage | Furia desatada | DECISIONS 2026-12-01 | |
+| Time Slip | Salto temporal | DECISIONS 2026-12-01 | |
+| Temptation | Tentación | DECISIONS 2026-12-01 | |
+| Abyss | Abismo | DECISIONS 2026-12-01 | |
+| Ruby Fist | Puño rubí | DECISIONS 2026-12-01 | |
+| Phoenix Wing | Ala de fénix | DECISIONS 2026-12-01 | |
+| Demonic Gaze | Mirada demoníaca | DECISIONS 2026-12-01 | |
+| Fallen Angel | Ángel caído | DECISIONS 2026-12-01 | |
+| Spirit Rage | Furia espiritual | DECISIONS 2026-12-01 | |
+| Demonic Illusion | Ilusión demoníaca | DECISIONS 2026-12-01 | |
+| Swarm | Enjambre | DECISIONS 2026-12-01 | |
+| Column of Light | Columna de luz | DECISIONS 2026-12-01 | |
+| Shadow Rain | Lluvia de sombras | DECISIONS 2026-12-01 | |
+| Dark Omen | Mal presagio | DECISIONS 2026-12-01 | |
+| White Light | Luz blanca | DECISIONS 2026-12-01 | |
+| Tremors | Temblor | DECISIONS 2026-12-01 | |
+| Relief Goods | Suministros de emergencia | DECISIONS 2026-12-01 | |
+| Amalthea | Amaltea | DECISIONS 2026-12-01 | |
+| Armor failure | Fallo de blindaje | DECISIONS 2026-12-01 | |
+| Focus Ether atk | Concentra Atq. etérico | DECISIONS 2026-12-01 | |
+| Focus Phys atk | Concentra Atq. Fís. | DECISIONS 2026-12-01 | |
+| Engine stop | Motor detenido | DECISIONS 2026-12-01 | |
+| HP reverse | Inversión de HP | DECISIONS 2026-12-01 | |
+| HP drain | Absorción de HP | DECISIONS 2026-12-01 | |
+| EP drain | Absorción de EP | DECISIONS 2026-12-01 | |
+| Pilot sleep | Piloto dormido | DECISIONS 2026-12-01 | |
+| Push to the rear row | Empuja a la fila trasera | DECISIONS 2026-12-01 | |
+| Beam Shield | Escudo láser | DECISIONS 2026-12-01 | |
+| Strategic positioning | Posicionamiento estratégico | DECISIONS 2026-12-01 | |
+
 ### Rótulos de menú
 
 Palabras sueltas de los menús, el combate y Xeno Card que también salen como palabras comunes en los diálogos («All», «Fire», «Hand»). Valen en los menús, el combate y las cartas; en un diálogo se traducen según el sentido. `loc.py` no las comprueba solo (la cabecera no empieza por «Inglés»): los lotes de interfaz, combate y cartas las consultan aquí.

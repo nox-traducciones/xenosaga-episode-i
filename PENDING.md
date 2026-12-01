@@ -8,6 +8,8 @@ Formato: `- [ ] \`clave\` (rol, motivo): «fragmento» → «propuesta». Por qu
 
 Se deciden al ver la pantalla.
 
+- [ ] `think/` (orquestador, T-3): algunas etiquetas del original usan letras de ancho completo («Ｓ», «Ｅ», por ejemplo en «Mark of Hades» y «Shadow Rain»), y la traducción las pasó a letras normales. → ver que la alineación del combate no cambie. Por qué: se nota solo en pantalla.
+
 - [ ] `think/think020#0294` y siguientes (traductor, E-42): «saved to memory» → «Guardado en memoria: {1E:XX}», con el icono al final. → ver qué muestra el icono. Por qué: sin verlo no se sabe a qué sustantivo acompaña.
 
 - [ ] `sed/umn/0009`, `sed/umn/0006` (traductor, T-3): recuadros de menú rehechos (el de «Palabras clave», más ancho) y renglones largos, dentro del ancho de cada correo. → ver que se dibujen bien. Por qué: el ancho se comprobó fuera del juego.
@@ -20,11 +22,10 @@ Se deciden al ver la pantalla.
 
 ## De los lotes
 
-- [ ] `think/` (orquestador, G-): la letra «S» de las etiquetas («Hyper-rocket Launcher P/S», «E/B/S») no se sabe a qué tipo corresponde. → mirarlo en el juego o en el tutorial del combate; si es la inicial de un tipo, adaptarla como las demás (DECISIONS 2026-12-01). Por qué: sin saberlo no se puede adaptar.
+- [ ] `think/` (orquestador, G-): la letra «S» de las etiquetas («Hyper-rocket Launcher P/S», «E/B/S») no se sabe a qué tipo corresponde (la llevan los ataques que causan un estado: ¿«Special» o «Status»?). → mirarlo en el juego o en el tutorial del combate; si es la inicial de un tipo, adaptarla como las demás (DECISIONS 2026-12-01). Por qué: sin saberlo no se puede adaptar.
 
 - [ ] `enemy/carddata/` (traductor, G-): términos de Xeno Card fuera del glosario, provisionales: nombres de carta («Shion en traje de baño», «Niño civil», «Mujer civil», «Guardia de seguridad», «Realian (hombre)/(mujer)», «Realian del gobierno», «Serie 100»), armas («Sable», «Cañón», «Escudo», «Traje de combate», «Lanzamisiles», «Pistola», «Cohete», «Anteojos», «Tercer Armamento»; «Rifle» y «Aird» igual) y reglas («costo», «campo de batalla», «derribada», «autoguiados», «un turno sí y otro no»); las letras de tipo H, R, M, G quedan igual. → fijarlos en el glosario o cambiarlos. Por qué: el glosario no los tiene.
 
-- [ ] `think/` (traductor, G-): nombres de ataques y enemigos fuera del glosario, provisionales: «Hyper-rocket Launcher» → «Hipercohetes», «Cerebration» → «Cerebración», «Relief Goods» → «Suministros de emergencia», «Rocket Blaster» → «Cohete explosivo», «Hell Pyre» → «Pira infernal», «Tremors» → «Temblor», y otros del lote combate-001. → fijarlos en el glosario o cambiarlos. Por qué: el glosario no los tiene.
 
 
 
