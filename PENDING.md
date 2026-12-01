@@ -109,6 +109,15 @@ Lote escenas-006, decisiones sin regla (ya guardadas en `translation/`):
 - [ ] `vda/scene/SCE02029`, `SCE02030`, `SCE02040A` (traductor, revisor): líneas sin hablante. SCE02030:2361, 1949 y 2204 se atribuyeron a Shion; SCE02040A:1926 y 2013 usan «contigo» sin saber a quién le habla; varias de SCE02029 quedaron sin segunda persona para no elegir. → ver en el juego quién dice cada una. Por qué: el trato depende de quién habla.
 - [ ] `vda/scene/SCE02031#SCE02031:0730` (corrector, E-12): «cerillos» es más mexicano que neutro («fósforos» o «cerillas» en otros países). → decidir. Por qué: E-12 y E-13 no lo cubren.
 
+Lote escenas-008, decisiones sin regla (ya guardadas en `translation/`):
+
+- [ ] `mpeg2/scene/SCE03029`, `SCE03025`, `SCE03041`, otras (traductor): tratos sin ficha. Lapis y Shion se tratan de usted; Shelley trata de usted a Jr.; Margulis tutea a Albedo y Albedo a Jr.; Allen y chaos se tutean, igual que chaos y Shion; Helmer y Gaignun se tutean. Varias líneas sin hablante (SCE03025, SCE03041, SCE03051:2075) dependen del contexto para el trato. → confirmar. Por qué: sin ficha o sin hablante.
+- [ ] `mpeg2/scene/` (traductor): términos sin glosario. «unidad de inmersión» y «unidad de inmersión simple»; «Sistema de Armas Humanoide Anti-Gnosis KP-X»; «Nivel de protección AAA»; «pulso de oscilación»; «las Kirschwasser»; «los Zohar del Durandal» (SCE03014 y SCE03016 dicen «la Durandal»: falta fijar el género de la nave); «Núm. 0097». → pasar al glosario y unificar el género de Durandal. Por qué: no están en el glosario.
+- [ ] `mpeg2/scene/SCE03027#SCE03027:2517` (traductor): figura como de Nephilim, pero se tradujo como si hablara Elly. `SCE03051:2065` («You're damn right!») → «Tienes toda la razón», aunque el japonés dice otra cosa. → confirmar. Por qué: hablante o sentido dudoso.
+- [ ] `mpeg2/scene/SCE03025#SCE03025:2931` y `SCE03027:2482` (traductor, E-40): dos plurales genéricos en masculino. → decidir. Por qué: E-40.
+- [ ] `mpeg2/scene/SCE03031B#SCE03031B:1519` (validador, E-52): aviso `falta_apertura` falso: la frase empieza en el subtítulo anterior (SCE03031B:1966), que lleva el «¿». → aceptar el aviso o cambiar el corte. Por qué: el chequeo no ve frases repartidas entre subtítulos.
+- [ ] Puntos suspensivos a media frase sin espacio después (traductor): E-54 solo prohíbe el espacio antes. → decidir si se exige el espacio después. Por qué: sería una regla nueva.
+
 ## De las fichas
 
 - [ ] `mpeg2/scene/SCE03009B#SCE03009B:1346` (perfilador, E-23): la cita de película del inglés no es la del japonés. Se sigue el inglés; queda para las líneas delicadas de esa escena.
