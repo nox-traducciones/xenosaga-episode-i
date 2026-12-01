@@ -1,45 +1,45 @@
 {
- "updated": "2026-11-30",
- "status": "preparation",
- "stage": "Piloto",
+ "updated": "2026-12-01",
+ "status": "translation",
+ "stage": "Traducción (Otros)",
  "version": null,
  "lines": 15466,
- "done": 0,
+ "done": 1236,
  "sections": [
   {
    "name": "Interfaz",
    "lines": 2156,
-   "done": 0,
+   "done": 175,
    "common": true
   },
   {
    "name": "Campo",
    "lines": 7846,
-   "done": 0,
+   "done": 323,
    "common": false
   },
   {
    "name": "Escenas",
    "lines": 2354,
-   "done": 0,
+   "done": 118,
    "common": false
   },
   {
    "name": "U.M.N.",
    "lines": 1873,
-   "done": 0,
+   "done": 305,
    "common": false
   },
   {
    "name": "Combate",
    "lines": 941,
-   "done": 0,
+   "done": 197,
    "common": false
   },
   {
    "name": "Cartas",
    "lines": 296,
-   "done": 0,
+   "done": 118,
    "common": false
   }
  ],
@@ -77,14 +77,14 @@
   {
    "n": 5,
    "name": "Piloto",
-   "state": "pending",
+   "state": "done",
    "note": null
   },
   {
    "n": 6,
    "name": "Traducción",
-   "state": "pending",
-   "note": null
+   "state": "in_progress",
+   "note": "8,0 %"
   },
   {
    "n": 7,

@@ -1,0 +1,64 @@
+{"key": "endou/mapex#desc.00", "es": "Pieza de chatarra que parece que podría servir."}
+{"key": "endou/mapex#desc.01", "es": "Pieza de chatarra que se parece un poco a un dragón."}
+{"key": "endou/mapex#desc.02", "es": "Pieza de chatarra que parece formar parte de un conjunto."}
+{"key": "endou/mapex#desc.03", "es": "Aumenta 10% la tasa de obtención de objetos raros"}
+{"key": "endou/mapex#desc.04", "es": "□○○, △○○ Permite Técnica x2"}
+{"key": "endou/mapex#desc.05", "es": "Evita «Golpe crítico»"}
+{"key": "endou/mapex#desc.06", "es": "Pieza de chatarra que parece tener muchos usos distintos."}
+{"key": "endou/mapex#desc.07", "es": "Pieza de chatarra que parece formar parte de un conjunto."}
+{"key": "endou/mapex#desc.08", "es": "Pieza de chatarra que parece tener muchos usos distintos."}
+{"key": "endou/mapex#desc.09", "es": "Impulso +1 al inicio del combate"}
+{"key": "endou/mapex#desc.10", "es": "Reduce 20% el daño de tipo H"}
+{"key": "endou/mapex#desc.11", "es": "«Confusión» contra tipos B y G"}
+{"key": "endou/mapex#desc.12", "es": "Aumenta 10% la tasa de contraataque"}
+{"key": "endou/mapex#desc.13", "es": "Aumenta 25% la velocidad"}
+{"key": "endou/mapex#desc.14", "es": "Consumo de EP 1/2"}
+{"key": "endou/mapex#desc.15", "es": "Aumenta 50% el Atq. Fís."}
+{"key": "endou/mapex#desc.16", "es": "Arma legendaria aclamada como el arma de fuego definitiva"}
+{"key": "endou/mapex#desc.17", "es": "Reduce 20% el daño de tipo R"}
+{"key": "endou/mapex#desc.18", "es": "Ataque de ala invencible. Se invoca durante el combate."}
+{"key": "endou/mapex#desc.19", "es": "Ataque de hoja de acero. Se invoca durante el combate."}
+{"key": "endou/mapex#desc.20", "es": "Segmento de unión. No se puede invocar durante el combate."}
+{"key": "endou/mapex#desc.21", "es": "Tanque ultrapesado. Se invoca durante el combate."}
+{"key": "endou/mapex#desc.22", "es": "Robot gigante indestructible. Se invoca durante el combate."}
+{"key": "endou/mapex#nombre.00", "es": "Pieza de robot: cabeza"}
+{"key": "endou/mapex#nombre.01", "es": "Pieza de robot: torso"}
+{"key": "endou/mapex#nombre.02", "es": "Pieza de robot: pierna derecha"}
+{"key": "endou/mapex#nombre.03", "es": "Anillo ladrón"}
+{"key": "endou/mapex#nombre.04", "es": "Destructor doble"}
+{"key": "endou/mapex#nombre.05", "es": "Placa antitrauma"}
+{"key": "endou/mapex#nombre.06", "es": "Pieza de robot: brazo derecho"}
+{"key": "endou/mapex#nombre.07", "es": "Pieza de robot: pierna izquierda"}
+{"key": "endou/mapex#nombre.08", "es": "Pieza de robot: brazo izquierdo"}
+{"key": "endou/mapex#nombre.09", "es": "Módulo de Impulso"}
+{"key": "endou/mapex#nombre.10", "es": "Capa・Hielo"}
+{"key": "endou/mapex#nombre.11", "es": "Vara Martillo W"}
+{"key": "endou/mapex#nombre.12", "es": "Corazón samurái"}
+{"key": "endou/mapex#nombre.13", "es": "Zapatos veloces"}
+{"key": "endou/mapex#nombre.14", "es": "Anillo de ángel"}
+{"key": "endou/mapex#nombre.15", "es": "Estimulante DX"}
+{"key": "endou/mapex#nombre.16", "es": "BLOOD9"}
+{"key": "endou/mapex#nombre.17", "es": "Capa・Rayo"}
+{"key": "endou/mapex#nombre.18", "es": "Seraphim Bird"}
+{"key": "endou/mapex#nombre.19", "es": "Throni Blade"}
+{"key": "endou/mapex#nombre.20", "es": "Kelbim Dragon"}
+{"key": "endou/mapex#nombre.21", "es": "Dominion Tank"}
+{"key": "endou/mapex#nombre.22", "es": "Erde Káiser"}
+{"key": "endou/mapex#lugar.00", "es": "Fundación\nAzotea de la posada"}
+{"key": "endou/mapex#lugar.01", "es": "Colonia Muelle\nSótano de la tienda de chatarra"}
+{"key": "endou/mapex#lugar.02", "es": "Fundación\nTintorería 1F"}
+{"key": "endou/mapex#lugar.03", "es": "Pleroma\nCamino al santuario 2F"}
+{"key": "endou/mapex#lugar.04", "es": "Encéfalo\nCerca de la salida del metro del parque"}
+{"key": "endou/mapex#lugar.05", "es": "Proto Merkabah\nSala de control"}
+{"key": "endou/mapex#lugar.06", "es": "Woglinde\nFrente al Sargento Swaine"}
+{"key": "endou/mapex#lugar.07", "es": "Elsa\nPasillo B2F"}
+{"key": "endou/mapex#lugar.08", "es": "Nave Catedral\nLaboratorio de investigación 3F"}
+{"key": "endou/mapex#lugar.09", "es": "Simulador de KOS-MOS\nInterior del edificio 1F"}
+{"key": "endou/mapex#lugar.10", "es": "Acorazado U-TIC\nSala de soldados"}
+{"key": "endou/mapex#lugar.11", "es": "Song of Nephilim\nSegunda Torre 3F"}
+{"key": "endou/mapex#lugar.12", "es": "Nave Catedral\nAlmacén del departamento 1F"}
+{"key": "endou/mapex#lugar.13", "es": "Elsa\nCubierta de la catapulta"}
+{"key": "endou/mapex#lugar.14", "es": "Encéfalo\nCerca de la boletería del metro"}
+{"key": "endou/mapex#lugar.15", "es": "Woglinde\nPasillo a la sala de comunicaciones"}
+{"key": "endou/mapex#lugar.16", "es": "Proto Merkabah\nLaboratorio de investigación 43F"}
+{"key": "endou/mapex#lugar.17", "es": "Woglinde\nPasillo al camarote de Shion"}

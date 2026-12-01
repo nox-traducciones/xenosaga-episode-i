@@ -175,6 +175,8 @@ Las propuestas del terminólogo, aprobadas en bloque [DECISIONS 2026-11-30].
 | Mr. King | señor King | DECISIONS 2026-11-30 | Grupo «Mr.». |
 | Mommy | mami | DECISIONS 2026-11-30 | Cómo nombra MOMO a su madre; infantil, como el inglés. |
 | Daddy | papi | DECISIONS 2026-11-30 | Cómo nombra MOMO a su padre. |
+| Roger | Recibido | DECISIONS 2026-12-01 | respuesta por radio (escenas, combate). |
+| Affirmative | Afirmativo | DECISIONS 2026-12-01 | respuesta militar (escenas); no se confunde con «Entendido». |
 
 #### Organizaciones
 
@@ -223,6 +225,7 @@ Las propuestas del terminólogo, aprobadas en bloque [DECISIONS 2026-11-30].
 | UM Fund | Fondo UM | DECISIONS 2026-11-30 | «Fund» es lenguaje común (correos de inversiones del U.M.N.). |
 | Seraphim Sisters | Seraphim Sisters | DECISIONS 2026-11-30 | nombre artístico de un grupo musical; se deja como marca. |
 | Shelley & Mary Fan Club | Club de Fans de Shelley y Mary | DECISIONS 2026-11-30 | nombre descriptivo. |
+| Small Munitions Group | Grupo de Armamento Ligero | DECISIONS 2026-12-01 | unidad de la Segunda División de I+D (correo de la U.M.N.). |
 
 #### Lugares
 
@@ -251,6 +254,14 @@ Las propuestas del terminólogo, aprobadas en bloque [DECISIONS 2026-11-30].
 | Realian Infirmary | Enfermería de Realians | DECISIONS 2026-11-30 | Grupo «Rótulos de lugar». |
 | Miltia Park | Parque de Miltia | DECISIONS 2026-11-30 | Grupo «Rótulos de lugar». |
 | Wells' Aliens | los marcianos de Wells | DECISIONS 2026-11-30 | referencia a H. G. Wells; en español se conocen como «los marcianos» (*La guerra de los mundos*). |
+| Foundation | Fundación | DECISIONS 2026-12-01 | zona (rótulos de las salas de los segmentos), como «Fundación Kukai». |
+| Roof of the Inn | Azotea de la posada | DECISIONS 2026-12-01 | rótulo de lugar. |
+| Cleaners | Tintorería | DECISIONS 2026-12-01 | rótulo de lugar. |
+| U-TIC Battleship | Acorazado U-TIC | DECISIONS 2026-12-01 | rótulo de lugar. |
+| Department Warehouse | Almacén del departamento | DECISIONS 2026-12-01 | rótulo de lugar. |
+| Catapult Deck | Cubierta de la catapulta | DECISIONS 2026-12-01 | rótulo de lugar. |
+| Subway Ticket Booth | boletería del metro | DECISIONS 2026-12-01 | rótulo de lugar («Near Subway Ticket Booth» → «Cerca de la boletería del metro»). |
+| Shion's Quarters | camarote de Shion | DECISIONS 2026-12-01 | rótulo de lugar en la Woglinde. |
 
 #### Términos de la serie
 
@@ -283,6 +294,15 @@ Las propuestas del terminólogo, aprobadas en bloque [DECISIONS 2026-11-30].
 | Snake Charmer | Encantador de Serpientes | DECISIONS 2026-11-30 | alias de un hacker en los correos del U.M.N.; lenguaje común. |
 | Psychology and Alchemy | Psicología y alquimia | DECISIONS 2026-11-30 | libro real de C. G. Jung con título publicado en español (base de datos del U.M.N.). |
 | Environmental Simulator | Simulador de entornos | DECISIONS 2026-11-30 | Forma larga del EVS («EVS (Simulador de entornos)»); la sigla queda. `max` 23 en el menú de la U.M.N. |
+| Objective Mode | Modo Objetivo | DECISIONS 2026-12-01 | modo de una prueba de combate (escenas); nombre de función, con mayúsculas. |
+| A-LINE | A-LINE | DECISIONS 2026-12-01 | queda en inglés (escenas). |
+| Type-G | Type-G | DECISIONS 2026-12-01 | drones de prueba («Type-G drones» → «drones Type-G»); queda en inglés porque suena más tecnológico. |
+| VS Transmit Generator | Generador de Transmisión VS | DECISIONS 2026-12-01 | equipo experimental (correo de la U.M.N.). |
+| imaginary machine | máquina imaginaria | DECISIONS 2026-12-01 | U.M.N.; también «imaginary processor» → «procesador imaginario». |
+| cluster | clúster | DECISIONS 2026-12-01 | U.M.N. («imaginary machine cluster» → «clúster de máquinas imaginarias»). |
+| Mainframe | computadora central | DECISIONS 2026-12-01 | escenas. |
+| Aoi Kunoichi | Aoi Kunoichi | DECISIONS 2026-12-01 | nombre propio (U.M.N.). |
+| Guncon | Guncon | DECISIONS 2026-12-01 | nombre propio de un periférico (U.M.N.). |
 
 #### Nombres de personaje con palabras comunes
 
@@ -449,6 +469,7 @@ Las propuestas del terminólogo, aprobadas en bloque [DECISIONS 2026-11-30].
 | R1 Button | botón R1 | DECISIONS 2026-11-30 | Grupo «Memory Card y botones». |
 | Directional Button | botones de dirección | DECISIONS 2026-11-30 | Grupo «Memory Card y botones». |
 | save point | punto de guardado | DECISIONS 2026-11-30 | diálogos y descripciones de objetos («Save Points only»). |
+| Main Menu | Menú | DECISIONS 2026-12-01 | U.M.N. |
 
 #### Objetos
 
@@ -512,6 +533,7 @@ Las propuestas del terminólogo, aprobadas en bloque [DECISIONS 2026-11-30].
 | Driller Game | Driller Game | DECISIONS 2026-11-30 | Nombre del minijuego de perforación; queda en inglés por el guiño a *Mr. Driller* («¿Terminar el Driller Game?»). |
 | Mr. Driller | Mr. Driller | DECISIONS 2026-11-30 | Como pide Holgar que lo llamen; título de un juego real de Namco. |
 | Drill Key | Llave del taladro | DECISIONS 2026-11-30 | Objeto de evento del minijuego (`max` 39). |
+| Robot Part | Pieza de robot | DECISIONS 2026-12-01 | «Robot Part(s) Head/Body/Right Arm/Left Arm/Right Leg/Left Leg» → «Pieza de robot: cabeza / torso / brazo derecho / brazo izquierdo / pierna derecha / pierna izquierda», también en los objetos de evento (máx. 29 a 35 bytes). |
 
 #### Xeno Card
 
@@ -542,6 +564,18 @@ Las propuestas del terminólogo, aprobadas en bloque [DECISIONS 2026-11-30].
 | event block | bloqueo de evento | DECISIONS 2026-11-30 | Grupo «Reglas de Xeno Card». |
 | 2-Player Battle | Duelo de 2 jugadores | DECISIONS 2026-11-30 | Grupo «Modos de Xeno Card». |
 | 2P Battle | Duelo 2P | DECISIONS 2026-11-30 | Grupo «Modos de Xeno Card». |
+| Swim Suit Shion | Shion en traje de baño | DECISIONS 2026-12-01 | nombre de carta; igual «Swim Suit MOMO» → «MOMO en traje de baño». |
+| Civilian Child | Niño civil | DECISIONS 2026-12-01 | nombre de carta. |
+| Civilian Boy | Chico civil | DECISIONS 2026-12-01 | nombre de carta. |
+| Civilian Female | Mujer civil | DECISIONS 2026-12-01 | nombre de carta. |
+| Civilian Male | Hombre civil | DECISIONS 2026-12-01 | nombre de carta. |
+| Security Guard | Guardia de seguridad | DECISIONS 2026-12-01 | nombre de carta. |
+| Realian Male | Realian (hombre) | DECISIONS 2026-12-01 | nombre de carta; «Realian Female» → «Realian (mujer)». |
+| Combat Realian M | Realian de combate (hombre) | DECISIONS 2026-12-01 | nombre de carta; «Combat Realian F» → «Realian de combate (mujer)». La palabra entera, porque «M» ya es una letra de tipo. |
+| Gov't Realian | Realian del gobierno | DECISIONS 2026-12-01 | nombre de carta. |
+| 100 Series | Serie 100 | DECISIONS 2026-12-01 | nombre de carta. |
+| Third Armament | Tercer Armamento | DECISIONS 2026-12-01 | nombre de carta. |
+| H, R, M, G | H, R, M, G | DECISIONS 2026-12-01 | letras de tipo de las cartas (Humano, Realian, Mec, Gnosis): coinciden con el español y quedan igual. |
 
 #### Técnicas y éteres nombrados en diálogos
 
@@ -585,6 +619,68 @@ Las propuestas del terminólogo, aprobadas en bloque [DECISIONS 2026-11-30].
 | Gremlin | Gremlin | DECISIONS 2026-11-30 | Grupo «Enemigos con nombre común». |
 | Bugbear | Bugbear | DECISIONS 2026-11-30 | Grupo «Enemigos con nombre común». |
 
+#### Ataques enemigos y efectos del combate
+
+Nombres de los ataques enemigos y de sus efectos (`think/`), del piloto. «Demonic Gaze - Mist» → «Mirada demoníaca: Niebla».
+
+| Inglés | Español | Fuente | Nota |
+|---|---|---|---|
+| Hyper-rocket Launcher | Hipercohetes | DECISIONS 2026-12-01 | |
+| Hyper-grenade | Hipergranada | DECISIONS 2026-12-01 | |
+| Rapid Beam Gun | Pistola láser rápida | DECISIONS 2026-12-01 | |
+| Laser Rifle | Rifle láser | DECISIONS 2026-12-01 | |
+| Sonic Shot | Disparo sónico | DECISIONS 2026-12-01 | |
+| Sonic Buster | Destructor sónico | DECISIONS 2026-12-01 | |
+| Rocket Blaster | Cohete explosivo | DECISIONS 2026-12-01 | |
+| Heart Shot Punch | Puñetazo al corazón | DECISIONS 2026-12-01 | |
+| Gambler | Tahúr | DECISIONS 2026-12-01 | |
+| Soul Crusher | Triturador de almas | DECISIONS 2026-12-01 | |
+| Steel Press | Prensa de acero | DECISIONS 2026-12-01 | |
+| Steel Crusher | Triturador de acero | DECISIONS 2026-12-01 | |
+| Cerebration | Cerebración | DECISIONS 2026-12-01 | |
+| Bloodlust | Sed de sangre | DECISIONS 2026-12-01 | |
+| Power Sword | Espada de poder | DECISIONS 2026-12-01 | |
+| Speed Sword | Espada veloz | DECISIONS 2026-12-01 | |
+| Ice Brand | Filo de hielo | DECISIONS 2026-12-01 | |
+| Necrolatry | Necrolatría | DECISIONS 2026-12-01 | |
+| Hell Pyre | Pira infernal | DECISIONS 2026-12-01 | |
+| Demon's Blood | Sangre de demonio | DECISIONS 2026-12-01 | |
+| Cursed Chain | Cadena maldita | DECISIONS 2026-12-01 | |
+| Blood of Hades | Sangre de Hades | DECISIONS 2026-12-01 | |
+| Mark of Hades | Marca de Hades | DECISIONS 2026-12-01 | |
+| Venom Claw | Garra venenosa | DECISIONS 2026-12-01 | |
+| Death Spell | Hechizo de muerte | DECISIONS 2026-12-01 | |
+| Blood Boil | Ebullición de sangre | DECISIONS 2026-12-01 | |
+| Fury Rage | Furia desatada | DECISIONS 2026-12-01 | |
+| Time Slip | Salto temporal | DECISIONS 2026-12-01 | |
+| Temptation | Tentación | DECISIONS 2026-12-01 | |
+| Abyss | Abismo | DECISIONS 2026-12-01 | |
+| Ruby Fist | Puño rubí | DECISIONS 2026-12-01 | |
+| Phoenix Wing | Ala de fénix | DECISIONS 2026-12-01 | |
+| Demonic Gaze | Mirada demoníaca | DECISIONS 2026-12-01 | |
+| Fallen Angel | Ángel caído | DECISIONS 2026-12-01 | |
+| Spirit Rage | Furia espiritual | DECISIONS 2026-12-01 | |
+| Demonic Illusion | Ilusión demoníaca | DECISIONS 2026-12-01 | |
+| Swarm | Enjambre | DECISIONS 2026-12-01 | |
+| Column of Light | Columna de luz | DECISIONS 2026-12-01 | |
+| Shadow Rain | Lluvia de sombras | DECISIONS 2026-12-01 | |
+| Dark Omen | Mal presagio | DECISIONS 2026-12-01 | |
+| White Light | Luz blanca | DECISIONS 2026-12-01 | |
+| Tremors | Temblor | DECISIONS 2026-12-01 | |
+| Relief Goods | Suministros de emergencia | DECISIONS 2026-12-01 | |
+| Amalthea | Amaltea | DECISIONS 2026-12-01 | |
+| Armor failure | Fallo de blindaje | DECISIONS 2026-12-01 | |
+| Focus Ether atk | Concentra Atq. etérico | DECISIONS 2026-12-01 | |
+| Focus Phys atk | Concentra Atq. Fís. | DECISIONS 2026-12-01 | |
+| Engine stop | Motor detenido | DECISIONS 2026-12-01 | |
+| HP reverse | Inversión de HP | DECISIONS 2026-12-01 | |
+| HP drain | Absorción de HP | DECISIONS 2026-12-01 | |
+| EP drain | Absorción de EP | DECISIONS 2026-12-01 | |
+| Pilot sleep | Piloto dormido | DECISIONS 2026-12-01 | |
+| Push to the rear row | Empuja a la fila trasera | DECISIONS 2026-12-01 | |
+| Beam Shield | Escudo láser | DECISIONS 2026-12-01 | |
+| Strategic positioning | Posicionamiento estratégico | DECISIONS 2026-12-01 | |
+
 ### Rótulos de menú
 
 Palabras sueltas de los menús, el combate y Xeno Card que también salen como palabras comunes en los diálogos («All», «Fire», «Hand»). Valen en los menús, el combate y las cartas; en un diálogo se traducen según el sentido. `loc.py` no las comprueba solo (la cabecera no empieza por «Inglés»): los lotes de interfaz, combate y cartas las consultan aquí.
@@ -599,6 +695,15 @@ Palabras sueltas de los menús, el combate y Xeno Card que también salen como p
 | Dock | Muelle | DECISIONS 2026-11-30 | Grupo «Zonas del Durandal». |
 | Forest | Bosque | DECISIONS 2026-11-30 | Grupo «Rótulos de lugar». |
 | Church | Iglesia | DECISIONS 2026-11-30 | Grupo «Rótulos de lugar». |
+| Lab | Lab. | DECISIONS 2026-12-01 | pantalla de guardado (`endou/savemap`), abreviado como el original; máx. 32 bytes. |
+| ShionRm. | Hab. Shion | DECISIONS 2026-12-01 | pantalla de guardado. |
+| CrewQtr | Cam. tripul. | DECISIONS 2026-12-01 | pantalla de guardado. |
+| ComCtr | Ctro. Com. | DECISIONS 2026-12-01 | pantalla de guardado. |
+| CmdCtr | Ctro. Mando | DECISIONS 2026-12-01 | pantalla de guardado. |
+| Enc. | Encéf. | DECISIONS 2026-12-01 | pantalla de guardado. |
+| U-TIC BS | Acor. U-TIC | DECISIONS 2026-12-01 | pantalla de guardado. |
+| P.M. | P. Miltia | DECISIONS 2026-12-01 | pantalla de guardado (Miltia Park). |
+| Respite | Descanso | DECISIONS 2026-12-01 | pantalla de guardado. |
 
 #### Términos de la serie
 
@@ -621,7 +726,7 @@ Palabras sueltas de los menús, el combate y Xeno Card que también salen como p
 | Speed | Velocidad | DECISIONS 2026-11-30 | Grupo «Estadísticas». |
 | Vitality | Vitalidad | DECISIONS 2026-11-30 | Grupo «Estadísticas». |
 | KO | KO | DECISIONS 2026-11-30 | Grupo «KO». estados, accesorios y mensajes del combate; «KO» es de uso común en español. |
-| Slash | Corte | DECISIONS 2026-11-30 | Grupo «Tipos de ataque». descripciones de armas, técnicas y éteres («Single/Line/Pierce»). «Beam» → «Láser» para que «Rayo» quede para Lightning. Las letras de daño («B-type, L-type, I-type, F-type») pasarían a «L, R, H, F»; las etiquetas de los ataques enemigos (`think`: «E/B», «E/L», «E/F», «E/I», «E/Sp», «P», «S») se adaptarían igual (E = Éter, P = Físico). Abreviaturas del combate («Slsh, Prce, Hit, Beam, Sprt, Ltng, Fire, Ice», 4 letras) → «Cort., Perf., Golpe, Láser, Esp., Rayo, Fuego, Hielo» (ancho sin medir, T-3). |
+| Slash | Corte | DECISIONS 2026-11-30 | Grupo «Tipos de ataque». descripciones de armas, técnicas y éteres («Single/Line/Pierce»). «Beam» → «Láser» para que «Rayo» quede para Lightning. Las letras de daño se adaptan [DECISIONS 2026-12-01]: «B-type, L-type, I-type, F-type» → «de tipo L, R, H, F» (Láser, Rayo, Hielo, Fuego), y las etiquetas de los ataques enemigos (`think`), igual: «E/B» → «E/L», «E/L» → «E/R», «E/I» → «E/H», «E/F» → «E/F», «E/Sp» → «E/Esp»; E = Éter y P = Físico quedan; «S» («P/S», «E/B/S») queda igual hasta saber qué tipo es (PENDING.md). Abreviaturas del combate («Slsh, Prce, Hit, Beam, Sprt, Ltng, Fire, Ice», 4 letras) → «Cort., Perf., Golpe, Láser, Esp., Rayo, Fuego, Hielo» (ancho sin medir, T-3). |
 | Pierce | Perforación | DECISIONS 2026-11-30 | Grupo «Tipos de ataque». |
 | Hit | Golpe | DECISIONS 2026-11-30 | Grupo «Tipos de ataque». |
 | Beam | Láser | DECISIONS 2026-11-30 | Grupo «Tipos de ataque». |
@@ -693,6 +798,22 @@ Palabras sueltas de los menús, el combate y Xeno Card que también salen como p
 | Exhibition | Exhibición | DECISIONS 2026-11-30 | Grupo «Modos de Xeno Card». menú, ayuda y correo. |
 | Tournament | Torneo | DECISIONS 2026-11-30 | Grupo «Modos de Xeno Card». |
 | Tutorial | Tutorial | DECISIONS 2026-11-30 | Grupo «Modos de Xeno Card». |
+| Saber | Sable | DECISIONS 2026-12-01 | arma (carta). |
+| Cannon | Cañón | DECISIONS 2026-12-01 | arma (carta). |
+| Shield | Escudo | DECISIONS 2026-12-01 | arma (carta). |
+| Battle Suit | Traje de combate | DECISIONS 2026-12-01 | arma (carta). |
+| Missile Pod | Lanzamisiles | DECISIONS 2026-12-01 | arma (carta). |
+| Handgun | Pistola | DECISIONS 2026-12-01 | arma (carta). |
+| Rocket | Cohete | DECISIONS 2026-12-01 | arma (carta). |
+| Eyeglasses | Anteojos | DECISIONS 2026-12-01 | arma (carta); E-12. |
+| Aird | Aird | DECISIONS 2026-12-01 | arma (carta); queda igual, como «Rifle». |
+| cost | costo | DECISIONS 2026-12-01 | regla de Xeno Card («without cost» → «sin costo»). |
+| battlefield | campo de batalla | DECISIONS 2026-12-01 | regla de Xeno Card; «field» → «campo». |
+| downed | derribada | DECISIONS 2026-12-01 | regla de Xeno Card (concuerda con «carta»). |
+| penetrate | atraviesan | DECISIONS 2026-12-01 | regla de Xeno Card («The attacks of this card penetrate»). |
+| homing | autoguiados | DECISIONS 2026-12-01 | regla de Xeno Card («homing attacks» → «ataques autoguiados»). |
+| spread | dispersión | DECISIONS 2026-12-01 | regla de Xeno Card («Converts attack to spread»). |
+| every other battle phase | una fase de batalla sí y otra no | DECISIONS 2026-12-01 | regla de Xeno Card. |
 
 #### Técnicas y éteres nombrados en diálogos
 
