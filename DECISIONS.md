@@ -22,3 +22,4 @@ Lo que el usuario decidió, con fecha, para no volver a discutirlo. Una regla de
 - **2026-12-01** Glosario, ataques enemigos y efectos del combate del piloto: se aprueban las propuestas, con «Gambler» → «Tahúr», «Focus Ether/Phys atk» → «Concentra Atq. etérico/Atq. Fís.» y «Engine stop» → «Motor detenido» (GLOSSARY.md).
 - **2026-12-01** Glosario, términos de Xeno Card del piloto (nombres de carta, armas y reglas): se aprueban como están; las letras de tipo H, R, M, G quedan igual porque coinciden con el español (GLOSSARY.md).
 - **2026-12-01** Los `#XX` del original que son letras con tilde (`#20`–`#3F`, como la é de «resumé» o la ä de «Dämmerung») no se conservan: el español escribe sus letras normales y `hooks.py` les pone el código (TECH.md, T-1 y T-5). Los `#XX` que son símbolos o botones siguen quedando.
+- **2026-12-01** PENDING.md se anota en cada lote y se resuelve con el usuario al terminar todos los lotes de una sección, no entre lote y lote.
