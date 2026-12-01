@@ -8,6 +8,8 @@ Formato: `- [ ] \`clave\` (rol, motivo): «fragmento» → «propuesta». Por qu
 
 Se deciden al ver la pantalla.
 
+- [ ] `sed/umn/0009`, `sed/umn/0006` (traductor, T-3): recuadros de menú rehechos (el de «Palabras clave», más ancho) y renglones largos, dentro del ancho de cada correo. → ver que se dibujen bien. Por qué: el ancho se comprobó fuera del juego.
+
 - [ ] `vda/scene/SCE01001`, `vda/scene/SCE01002` (traductor, T-3): algunas frases se reparten en dos o más subtítulos, con el corte del original (por ejemplo SCE01001:1752/2477 y SCE01002:0618/0662). → ver cómo se leen en pantalla. Por qué: el orden del español puede no calzar con el corte.
 
 - [ ] `exe/OV01`, `exe/SLUS_204` (técnico, fuente): ver en prueba-6, cuando toque pasar por un combate o un menú, que los comandos del combate y los títulos de los menús muestran bien las letras con tilde y la ñ (las de los títulos son nuevas, dibujadas para el juego; los títulos no tienen ¿ ¡ ? !, así que en la pseudo esos signos repiten la letra anterior). Por qué: el arreglo se comprobó fuera del juego.
@@ -15,6 +17,9 @@ Se deciden al ver la pantalla.
 - [ ] `enemy/carddata/card` (técnico, fuente): las cartas escriben «@» por la coma y «#» por el apóstrofo (el adaptador ya los cambia), y «$» parece forzar un renglón. No se vio en el juego si su fuente tiene las letras españolas ni si «$» es un salto. → mirarlo en Xeno Card cuando se llegue, con una ISO de prueba. Por qué: si la fuente no tiene tildes, pasa lo mismo que con el combate.
 
 ## De los lotes
+
+- [ ] `sed/umn/` (traductor, E-30): trato en los correos de personajes sin ficha (Miyuki, Ange Roppa, Boris): provisional, tú a Shion; la tienda de 0009 le habla de usted («señorita Uzuki»). → confirmar (Ange Roppa podría ir de usted, por el tono formal). Por qué: ninguna ficha lo cubre.
+- [ ] `sed/umn/` (traductor, G-): términos fuera del glosario. «Small Munitions Group» → «Grupo de Municiones Pequeñas», «VS Transmit Generator» → «Generador de Transmisión VS», «imaginary machine» → «máquina imaginaria», «Main Menu» → «Menú»; «Aoi Kunoichi» y «Guncon» quedan igual. → fijarlos en el glosario o cambiarlos. Por qué: el glosario no los tiene.
 
 - [ ] `vda/scene/SCE01002` (traductor, E-30): los operadores sin nombre no tienen ficha. Provisional: le hablan de usted a Allen (el japonés usa です/ます y el inglés dice «sir»). → confirmar. Por qué: ninguna ficha lo cubre.
 - [ ] `vda/scene/SCE01002#SCE01002:0581`, `vda/scene/SCE01003B1#SCE01003B1:0491` (traductor, G-): términos fuera del glosario. «Objective Mode» → «Modo Objetivo», «A-LINE» queda igual, «Type-G» → «Tipo G», «Mainframe» → «computadora central»; «Roger» → «Recibido» y «Affirmative» → «Afirmativo». → fijarlos en el glosario o cambiarlos. Por qué: el glosario no los tiene.
