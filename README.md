@@ -21,7 +21,7 @@ Todavía no hay una versión para descargar.
 
 | Sección | Líneas | Traducidas | Avance |
 |---|---:|---:|---:|
-| Campo | 7.846 | 1.236 | 15,8 % |
+| Campo | 7.846 | 1.512 | 19,3 % |
 | Escenas | 2.354 | 2.354 | 100,0 % |
 | U.M.N. | 1.873 | 318 | 17,0 % |
 | Combate | 941 | 197 | 20,9 % |
