@@ -3,12 +3,13 @@
   "platform": "PS2",
   "platform_long": "PlayStation 2",
   "game_version": "USA (SLUS-20469)",
-  "translated_from": "Inglés oficial",
-  "untranslated": "",
+  "translated_from": "Inglés",
+  "untranslated": [],
   "owner": "Monolith Soft",
   "tagline": "Un RPG de ciencia ficción en el que la humanidad, dispersa por la galaxia, enfrenta a los Gnosis.",
-  "requirements": "",
+  "requirements": [],
   "install": [],
+  "uninstall": [],
   "downloads": [],
   "igdb": 1227
 }
