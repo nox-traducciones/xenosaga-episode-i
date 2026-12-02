@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "status": "translation",
  "stage": "Traducción (Otros)",
  "version": null,
  "lines": 15466,
- "done": 3772,
+ "done": 4337,
  "sections": [
   {
    "name": "Interfaz",
    "lines": 2156,
-   "done": 193,
+   "done": 202,
    "common": true
   },
   {
    "name": "Campo",
    "lines": 7846,
-   "done": 415,
+   "done": 970,
    "common": false
   },
   {
@@ -27,7 +27,7 @@
   {
    "name": "U.M.N.",
    "lines": 1873,
-   "done": 317,
+   "done": 318,
    "common": false
   },
   {
@@ -84,7 +84,7 @@
    "n": 6,
    "name": "Traducción",
    "state": "in_progress",
-   "note": "24,4 %"
+   "note": "28,0 %"
   },
   {
    "n": 7,
