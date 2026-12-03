@@ -1,2 +1,19 @@
 {"key": "small/scene/ST0241#ST0241:0560", "es": "Shion"}
+{"key": "small/scene/ST0241#ST0241:0608", "es": "¡Ahora puedo desbloquear la puerta!\n"}
+{"key": "small/scene/ST0241#ST0241:0566", "es": "Ah, aquí está...\n"}
+{"key": "small/scene/ST0241#ST0241:0635", "es": "Esta debería ser la sala.\n"}
+{"key": "small/scene/ST0241#ST0241:0595", "es": "A ver, para abrir esta puerta...\n"}
+{"key": "small/scene/ST0241#ST0241:0598", "es": "Parece que necesito una /[color(0x329bbe)]Llave de misión/[color(0x808080)] para abrir esta puerta.\n"}
+{"key": "small/scene/ST0241#ST0241:0589", "es": "No se abre desde este lado. Creo que está bloqueada.\n"}
+{"key": "small/scene/ST0241#ST0241:0599", "es": "Parece que no hay nada más.\n"}
+{"key": "small/scene/ST0241#ST0241:0637", "es": "¡Ah!\n"}
 {"key": "small/scene/ST0241#ST0241:0559", "es": "Allen"}
+{"key": "small/scene/ST0241#ST0241:0613", "es": "¡Por favor, inserte la /[color(0x329bbe)]Llave de misión/[color(0x808080)] en la ranura para tarjetas!"}
+{"key": "small/scene/ST0241#ST0241:0568", "es": "Jefa, ¡no solo hay objetos dentro de los contenedores!\n"}
+{"key": "small/scene/ST0241#ST0241:0634", "es": "Hay una puerta marcada con el número 10.\n"}
+{"key": "small/scene/ST0241#ST0241:0587", "es": "¡Se insertó la /[color(0x329bbe)]Llave de misión/[color(0x808080)]!\n"}
+{"key": "small/scene/ST0241#ST0241:0571", "es": "Se descubrió la Segment Address n.º 10."}
+{"key": "small/scene/ST0241#ST0241:0588", "es": "Está marcada como Segment Address n.º 10."}
+{"key": "small/scene/ST0241#ST0241:0621", "es": "Segment Address n.º 10, decodificación completada."}
+{"key": "small/scene/ST0241#ST0241:0558", "es": "¡/[color(0x329bbe)]Llave de misión/[color(0x808080)] obtenida!/[waitkey(64)]/[close()]"}
+{"key": "small/scene/ST0241#ST0241:0633", "es": "Se ha desactivado el bloqueo./[waitkey(64)]/[close()]"}
