@@ -1,1 +1,6 @@
+{"key": "small/scene/ST1059#ST1059:0488", "es": "Hay una ranura para tarjeta llave.\n"}
+{"key": "small/scene/ST1059#ST1059:0458", "es": "Parece que la puerta no se abrirá sin la tarjeta llave.\n"}
+{"key": "small/scene/ST1059#ST1059:0490", "es": "A menos que pases una /[color(0x329bbe)]Tarjeta U-TIC/[color(0x808080)] por el lector de tarjetas..."}
+{"key": "small/scene/ST1059#ST1059:0489", "es": "Hay una ranura para tarjeta llave. Parece que la /[color(0x329bbe)]Tarjeta U-TIC/[color(0x808080)] podría servir aquí."}
+{"key": "small/scene/ST1059#ST1059:0491", "es": "¿Usar la /[color(0x329bbe)]Tarjeta U-TIC/[color(0x808080)]?\n"}
 {"key": "small/scene/ST1059#ST1059:0492", "es": "Sí\nNo"}
