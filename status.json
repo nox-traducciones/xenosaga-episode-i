@@ -4,18 +4,18 @@
  "stage": "Traducción (Otros)",
  "version": null,
  "lines": 15466,
- "done": 5515,
+ "done": 6029,
  "sections": [
   {
    "name": "Interfaz",
    "lines": 2156,
-   "done": 202,
+   "done": 204,
    "common": true
   },
   {
    "name": "Campo",
    "lines": 7846,
-   "done": 2147,
+   "done": 2655,
    "common": false
   },
   {
@@ -27,13 +27,13 @@
   {
    "name": "U.M.N.",
    "lines": 1873,
-   "done": 319,
+   "done": 321,
    "common": false
   },
   {
    "name": "Combate",
    "lines": 941,
-   "done": 197,
+   "done": 199,
    "common": false
   },
   {
@@ -84,7 +84,7 @@
    "n": 6,
    "name": "Traducción",
    "state": "in_progress",
-   "note": "35,7 %"
+   "note": "39,0 %"
   },
   {
    "n": 7,
