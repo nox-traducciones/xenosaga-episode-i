@@ -1,4 +1,73 @@
+{"key": "small/scene/ST1080#ST1080:0492", "es": "Tripulante del Durandal 1"}
+{"key": "small/scene/ST1080#ST1080:0543", "es": "Me atacaron en cuanto entré a la habitación. Menos mal que este tipo era débil. Pero... por favor, tenga cuidado al entrar en una zona nueva."}
+{"key": "small/scene/ST1080#ST1080:0561", "es": "Parece que el puente de la nave de U-TIC está más allá de la puerta n.º 3. Pero nos la cerraron cuando intentamos irrumpir."}
+{"key": "small/scene/ST1080#ST1080:0562", "es": "Parece que se necesita la /[color(0x329bbe)]Tarjeta núm. 3/[color(0x808080)] para abrirla, pero no sé dónde se encuentra..."}
+{"key": "small/scene/ST1080#ST1080:0493", "es": "Tripulante del Durandal 2"}
+{"key": "small/scene/ST1080#ST1080:0541", "es": "No sé si los soldados de la nave de U-TIC son muy prevenidos o cobardes, pero tienden emboscadas y se esconden detrás de cualquier cosa."}
+{"key": "small/scene/ST1080#ST1080:0653", "es": "Hemos tenido muchos encuentros inesperados. No baje la guardia, joven amo."}
+{"key": "small/scene/ST1080#ST1080:0582", "es": "Caramba, este tipo me está dando dolor de cabeza. Este soldado sabe dónde está la tarjeta llave, pero se niega a hablar."}
+{"key": "small/scene/ST1080#ST1080:0536", "es": "Hola, joven amo. Disculpe, pero ahora mismo no puedo dejar lo que estoy haciendo. Parece que consiguió la tarjeta llave. Bien, bien."}
+{"key": "small/scene/ST1080#ST1080:0656", "es": "¿Qué? ¿Ese prisionero? Desapareció cuando aparté la vista un segundo."}
+{"key": "small/scene/ST1080#ST1080:0542", "es": "No creo que haya pedido más refuerzos; creo que simplemente se metió en una cápsula de escape y huyó."}
+{"key": "small/scene/ST1080#ST1080:0539", "es": "En este momento le estoy informando a Shelley que el joven amo se ha dirigido al puente."}
+{"key": "small/scene/ST1080#ST1080:0667", "es": "Sabe dónde está el puente, ¿verdad? Salga de esta sala, vaya al oeste por el quinto pasillo, y debería estar más allá de la puerta n.º 3."}
+{"key": "small/scene/ST1080#ST1080:0636", "es": "En cuanto esté listo, entre y tome el control del puente rápido. Nunca se sabe si podrían transferirse más flotas enemigas."}
 {"key": "small/scene/ST1080#ST1080:0488", "es": "..."}
+{"key": "small/scene/ST1080#ST1080:0540", "es": "Lamento no tener tiempo para darme la vuelta."}
+{"key": "small/scene/ST1080#ST1080:0657", "es": "¿Dónde está la /[color(0x329bbe)]Tarjeta núm. 3/[color(0x808080)]...? Se niega a hablar, incluso cuando le pregunto en un tono normal. ¡En momentos así, es importante preguntar con el corazón! ¿Le gustaría que le pregunte con amabilidad para facilitarle que responda?"}
+{"key": "small/scene/ST1080#ST1080:0533", "es": "Puede que no esté dispuesto a hablar, pero es importante tener corazón al interrogar. ¿Le gustaría que le pregunte con amabilidad?"}
+{"key": "small/scene/ST1080#ST1080:0660", "es": "¿Le gustaría intentar preguntarle otra vez con amabilidad y sin apuros?"}
+{"key": "small/scene/ST1080#ST1080:0659", "es": "¿Le gustaría intentar preguntarle una vez más para facilitarle la respuesta?"}
+{"key": "small/scene/ST1080#ST1080:0661", "es": "¿Le gustaría esperar un rato hasta que esté en condiciones de volver a hablar?"}
+{"key": "small/scene/ST1080#ST1080:0528", "es": "Parece que ya está listo para hablar. ¿Reanudamos?"}
+{"key": "small/scene/ST1080#ST1080:0555", "es": "Si sigue sin querer hablar después de preguntarle con calma, supongo que no nos queda más remedio que usar la fuerza física con él. Pero antes de intentar eso, ¿puedo probar a interrogarlo de una forma que le resulte fácil de entender?"}
+{"key": "small/scene/ST1080#ST1080:0557", "es": "Si se es demasiado amable, se aprovechará de usted. Hay que hablarle de modo que entienda la posición en la que está.\nPuedo preguntarle con un poco más de dureza, ¿verdad?"}
+{"key": "small/scene/ST1080#ST1080:0534", "es": "Sigue sin hablar. ¿Deberíamos preguntarle con más firmeza?"}
+{"key": "small/scene/ST1080#ST1080:0654", "es": "Tenemos que hacerlo hablar. Estamos perdiendo un tiempo valioso que no tenemos. ¿Está bien tratarlo con rudeza durante el interrogatorio?"}
+{"key": "small/scene/ST1080#ST1080:0563", "es": "No está funcionando. ¿Reanudamos el interrogatorio en cuanto se haya calmado?"}
+{"key": "small/scene/ST1080#ST1080:0635", "es": "¡Ah! Parece que está listo para hablar. ¡Reanudemos!"}
+{"key": "small/scene/ST1080#ST1080:0529", "es": "No me tomó en serio en absoluto. Creo que sería mejor esperar hasta que se calme."}
+{"key": "small/scene/ST1080#ST1080:0652", "es": "Eh, disculpe, pero ¿por casualidad sabría dónde está la /[color(0x329bbe)]Tarjeta núm. 3/[color(0x808080)]?"}
+{"key": "small/scene/ST1080#ST1080:0556", "es": "Si es posible... solo si es posible, por supuesto, pero ¿le importaría compartir esa información con nosotros? Lamento molestarlo así."}
+{"key": "small/scene/ST1080#ST1080:0663", "es": "Está siendo demasiado cruel. Quebrantarle el ánimo no hará que hable. Creo que lo mejor sería darle un poco de tiempo."}
+{"key": "small/scene/ST1080#ST1080:0531", "es": "No me está tomando en serio. Tal vez se lo pregunté con demasiada amabilidad. ¿Debería darle algo de tiempo antes de intentarlo de nuevo?"}
+{"key": "small/scene/ST1080#ST1080:0658", "es": "¿Sabría por casualidad dónde está la /[color(0x329bbe)]Tarjeta núm. 3/[color(0x808080)]? Tendremos toda clase de problemas si no la encontramos. ¿Podría decírnoslo, por favor? No haremos nada malo con ella."}
+{"key": "small/scene/ST1080#ST1080:0560", "es": "Parece que me apresuré un poco. Creo que sería mejor reanudar el interrogatorio más tarde."}
+{"key": "small/scene/ST1080#ST1080:0549", "es": "Pensé que las cosas iban bien, pero... debí haber sido más firme. Supongo que deberíamos reanudar el interrogatorio dentro de un rato."}
+{"key": "small/scene/ST1080#ST1080:0668", "es": "Parece que ya está algo cansado. Si nos dice dónde está la /[color(0x329bbe)]Tarjeta núm. 3/[color(0x808080)], este interrogatorio terminará. ¿Aún no tiene ganas de hablar?"}
+{"key": "small/scene/ST1080#ST1080:0637", "es": "¿Tal vez actué con demasiada dureza? Lo mejor será dejar pasar algo de tiempo."}
+{"key": "small/scene/ST1080#ST1080:0547", "es": "Pensé que estaba siendo lo bastante insistente. No hay de otra. Hay que tener paciencia y seguir intentándolo."}
+{"key": "small/scene/ST1080#ST1080:0664", "es": "Es usted una persona muy amable. Se le nota en la mirada. Cuando piensa en sus amigos heridos, la conciencia le impide decirnos dónde está la /[color(0x329bbe)]Tarjeta núm. 3/[color(0x808080)], ¿verdad? Lo entiendo. Esperaremos hasta que se sienta cómodo para decírnoslo."}
+{"key": "small/scene/ST1080#ST1080:0545", "es": "Al final dije lo que no debía. Parece que se cerró con nosotros. Seguramente debamos esperar a que se ponga de mejor humor."}
+{"key": "small/scene/ST1080#ST1080:0655", "es": "Contamos con usted, joven amo. Por favor, déjenos esto a nosotros y dese prisa en ir al puente."}
+{"key": "small/scene/ST1080#ST1080:0530", "es": "Es un completo insolente. Es porque usted fue demasiado amable."}
+{"key": "small/scene/ST1080#ST1080:0537", "es": "¡Oye, oye, oye!"}
+{"key": "small/scene/ST1080#ST1080:0666", "es": "¡Si sigues así, mi famoso «Puño de Hierro» va a darte un golpe crítico!"}
+{"key": "small/scene/ST1080#ST1080:0550", "es": "¡No se lo diré a nadie más! ¡Vamos, suéltalo todo antes de que salgas herido!"}
+{"key": "small/scene/ST1080#ST1080:0526", "es": "Genial, ahora está enfurruñado. Caramba... bueno, a este paso probablemente no nos hable si no lo dejamos solo un rato."}
+{"key": "small/scene/ST1080#ST1080:0535", "es": "¡No lo toma en serio porque usted es demasiado amable! Es nuestro prisionero, así que puede ser más insistente. Supongo que tendremos que dejarlo solo un rato."}
+{"key": "small/scene/ST1080#ST1080:0665", "es": "¿Estás sordo o qué? ¡¿No te dije que te apures a hablar?! ¡Dinos dónde está la /[color(0x329bbe)]Tarjeta núm. 3/[color(0x808080)] antes de que salgas herido!"}
+{"key": "small/scene/ST1080#ST1080:0532", "es": "Ahora está enfurruñado. Los soldados de U-TIC dan bastante lástima. Probablemente no hable en un rato."}
+{"key": "small/scene/ST1080#ST1080:0548", "es": "Pensé que tal vez hablaría, pero no hubo suerte. Supongo que deberíamos esperar un rato y luego preguntarle con más firmeza."}
+{"key": "small/scene/ST1080#ST1080:0551", "es": "Soy un tipo paciente, pero si no empiezas a hablar pronto, voy a dejar de ser amable."}
+{"key": "small/scene/ST1080#ST1080:0558", "es": "Si de verdad planeas no hablar, será mejor que decidas si prefieres conservar los codos o las rodillas."}
+{"key": "small/scene/ST1080#ST1080:0546", "es": "Le hablé un poco duro y mírelo. Tendremos que dejarlo solo un rato."}
+{"key": "small/scene/ST1080#ST1080:0581", "es": "Caramba, es porque usted fue demasiado amable con él al final. Si se lo hubiera dicho sin rodeos, habría hablado. Bueno, supongo que solo queda esperar e interrogarlo de nuevo."}
+{"key": "small/scene/ST1080#ST1080:0583", "es": "Se me está acabando la paciencia. Dinos dónde está la /[color(0x329bbe)]Tarjeta núm. 3/[color(0x808080)]. ¿Y bien? ¿Nos lo vas a decir o no? Ya es hora de dejar las cosas claras."}
+{"key": "small/scene/ST1080#ST1080:0500", "es": "Vaya, este tipo se niega a hablar hasta el final. Supongo que tendremos que ser persistentes."}
+{"key": "small/scene/ST1080#ST1080:0499", "es": "¡Muy bien! Ahora sabemos dónde están el puente y la tarjeta llave. ¡El resto queda en sus manos, joven amo!"}
 {"key": "small/scene/ST1080#ST1080:0494", "es": "Soldado"}
+{"key": "small/scene/ST1080#ST1080:0527", "es": "¡Ja! Como ya dije, ¡no van a sacar nada de mí!"}
+{"key": "small/scene/ST1080#ST1080:0491", "es": "¿La /[color(0x329bbe)]Tarjeta núm. 3/[color(0x808080)]? ¿Q-Quién sabe?"}
 {"key": "small/scene/ST1080#ST1080:0489", "es": "...\n"}
+{"key": "small/scene/ST1080#ST1080:0553", "es": "¡No voy a decirles nada de nada!"}
+{"key": "small/scene/ST1080#ST1080:0506", "es": "No sé."}
+{"key": "small/scene/ST1080#ST1080:0571", "es": "Como ya dije, ¡no van a sacar nada de mí!"}
+{"key": "small/scene/ST1080#ST1080:0521", "es": "Aunque lo supiera... no se lo diría."}
+{"key": "small/scene/ST1080#ST1080:0552", "es": "No voy a responder ninguna pregunta."}
+{"key": "small/scene/ST1080#ST1080:0650", "es": "La ubicación de la /[color(0x329bbe)]Tarjeta núm. 3/[color(0x808080)] es..."}
+{"key": "small/scene/ST1080#ST1080:0632", "es": "No, no puedo decírselo."}
+{"key": "small/scene/ST1080#ST1080:0544", "es": "Supongo que no tengo opción..."}
+{"key": "small/scene/ST1080#ST1080:0490", "es": "La /[color(0x329bbe)]Tarjeta núm. 3/[color(0x808080)] está en la habitación privada del comandante Margulis."}
+{"key": "small/scene/ST1080#ST1080:0651", "es": "Para llegar a su habitación, den toda la vuelta por el quinto pasillo. Está más allá del sexto pasillo."}
 {"key": "small/scene/ST1080#ST1080:0662", "es": "Sí\nNo"}
