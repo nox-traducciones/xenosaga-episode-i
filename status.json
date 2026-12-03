@@ -4,7 +4,7 @@
  "stage": "Traducción (Otros)",
  "version": null,
  "lines": 15466,
- "done": 4879,
+ "done": 5131,
  "sections": [
   {
    "name": "Interfaz",
@@ -15,7 +15,7 @@
   {
    "name": "Campo",
    "lines": 7846,
-   "done": 1512,
+   "done": 1764,
    "common": false
   },
   {
@@ -72,7 +72,7 @@
    "n": 4,
    "name": "Set de oro",
    "state": "done",
-   "note": "14 de 15 (oro-001)"
+   "note": "15 de 15 (oro-002)"
   },
   {
    "n": 5,
@@ -84,7 +84,7 @@
    "n": 6,
    "name": "Traducción",
    "state": "in_progress",
-   "note": "31,5 %"
+   "note": "33,2 %"
   },
   {
    "n": 7,
