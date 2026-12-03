@@ -48,9 +48,18 @@
 {"key": "small/scene/ST0520#ST0520:0835", "es": "Pero para usar un servicio, necesitarás el pasaporte de ese servicio en particular. ¡Buena suerte consiguiéndolos todos!"}
 {"key": "small/scene/ST0520#ST0520:0856", "es": "Oye, ¿conoces esa placa plateada de ahí?"}
 {"key": "small/scene/ST0520#ST0520:0963", "es": "Esa placa es una terminal de tienda en línea proporcionada por la Administración del U.M.N."}
+{"key": "small/scene/ST0520#ST0520:0834", "es": "Básicamente, al tocar esta placa puedes usar el servicio de compra en línea cuando quieras. Por supuesto, no puedes comprar nada sin dinero."}
+{"key": "small/scene/ST0520#ST0520:0850", "es": "¡Sal ahí fuera y gana mucho dinero!"}
 {"key": "small/scene/ST0520#ST0520:0861", "es": "¡Si esto aparece, es un error!"}
 {"key": "small/scene/ST0520#ST0520:0826", "es": "Advertencia"}
+{"key": "small/scene/ST0520#ST0520:0779", "es": "«¡¿Perdiste la cabeza?!\n"}
+{"key": "small/scene/ST0520#ST0520:0776", "es": " ¡¡Abrir esta escotilla durante\n"}
+{"key": "small/scene/ST0520#ST0520:0777", "es": " el vuelo está terminantemente prohibido!!\n"}
+{"key": "small/scene/ST0520#ST0520:0775", "es": " -El Gran Matthews»"}
+{"key": "small/scene/ST0520#ST0520:0972", "es": "¿Quieres ir a B1?"}
+{"key": "small/scene/ST0520#ST0520:0851", "es": "Yendo a B1."}
 {"key": "small/scene/ST0520#ST0520:0778", "es": "'Mapa de la nave\n"}
+{"key": "small/scene/ST0520#ST0520:0839", "es": "Ubicación actual: Pasillo de entrada'"}
 {"key": "small/scene/ST0520#ST0520:0968", "es": "¡¡Hay un correo para Shion!!"}
 {"key": "small/scene/ST0520#ST0520:0974", "es": "Sí\nNo"}
 {"key": "small/scene/ST0520#ST0520:0901", "es": "Leer el correo\nNo leer el correo"}
