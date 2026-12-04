@@ -1,4 +1,10 @@
 {"key": "small/scene/ST1862#ST1862$Mapunits:0129", "es": "Hangar"}
+{"key": "small/scene/ST1862#ST1862:0616", "es": "Por favor, ingrese el destino."}
+{"key": "small/scene/ST1862#ST1862:0563", "es": "Rumbo al parque."}
+{"key": "small/scene/ST1862#ST1862:0562", "es": "Rumbo a la zona de aislamiento."}
+{"key": "small/scene/ST1862#ST1862:0564", "es": "Rumbo a la zona residencial."}
+{"key": "small/scene/ST1862#ST1862:0560", "es": "Rumbo al puente."}
+{"key": "small/scene/ST1862#ST1862:0526", "es": "Se canceló el ingreso de destino."}
 {"key": "small/scene/ST1862#ST1862:0570", "es": "Está cerrado con llave."}
 {"key": "small/scene/ST1862#ST1862:0518", "es": "Temp Person"}
 {"key": "small/scene/ST1862#ST1862:0654", "es": "Estás frente a Song of Nephilim. 【temp】"}

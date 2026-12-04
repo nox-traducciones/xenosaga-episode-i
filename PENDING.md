@@ -252,5 +252,15 @@ Lote campo-014, aviso de `check` (sin cambios en `translation/`):
 
 - [ ] `small/scene/ST1742#ST1742:0677` (E-12, aviso «regional» por «venga»): «Por más gente que venga de la Fundación, el público del casino nunca cambia.». Parece un falso positivo: «venga» es un subjuntivo normal («por más gente que venga»), no la interjección regional. Se deja igual hasta que se decida si el control debe ignorar este uso.
 
+Lote campo-015, dudas sin regla (sin cambios en `translation/`):
+
+- [ ] `small/scene/ST1802#ST1802:0902`, `ST1780:0419`, `ST1780:0428`, `ST1800:1071` (trato): el japonés es cortés y el español tutea; no hay ficha ni decisión.
+- [ ] `small/scene/ST1801#ST1801:0557`: «¿Quién demonios eres?» podría ser plural.
+- [ ] `small/scene/ST1800#ST1800:0731`: «mover la nave» o «moverse por la nave».
+
 ## De las fichas
 
+
+### Lote campo-015 (2026-12-04)
+
+- [ ] `small/scene/ST1782#ST1782:0335` (reviewer, sin regla): «【provisional】» → «【temp】». Las demás líneas de este aviso, incluida la del mismo archivo, dejan 【temp】; conviene que el usuario decida una sola forma.
