@@ -1,2 +1,7 @@
+{"key": "small/scene/ST1490#ST1490:0554", "es": "Hay algo escrito en el ascensor. ¿Leerlo?\n"}
+{"key": "small/scene/ST1490#ST1490:0493", "es": "Información"}
+{"key": "small/scene/ST1490#ST1490:0556", "es": "Este ascensor se encuentra actualmente en modo de parada de emergencia.\n"}
+{"key": "small/scene/ST1490#ST1490:0540", "es": "Por favor, verifique la seguridad del área circundante y desactive los dispositivos de seguridad ubicados en cada piso si desea reactivarlo./[waitkey(64)]/[close()]"}
+{"key": "small/scene/ST1490#ST1490:0555", "es": "Hay un botón. ¿Presionarlo?"}
 {"key": "small/scene/ST1490#ST1490:0510", "es": "¿Ir al nivel inferior?"}
 {"key": "small/scene/ST1490#ST1490:0557", "es": "Sí\nNo"}
