@@ -2,14 +2,14 @@
 {"key": "small/scene/ST1220#ST1220:1078", "es": "Es imposible que vengan turistas a visitar un lugar abandonado por el gobierno. Además, aquí no hay ninguna atracción turística."}
 {"key": "small/scene/ST1220#ST1220:0936", "es": "Pero toda la gente de aquí es buena. Incluyéndome a mí, por supuesto."}
 {"key": "small/scene/ST1220#ST1220:1104", "es": "¡¿Qué?! ¿Están buscando a un soldado?"}
-{"key": "small/scene/ST1220#ST1220:1118", "es": "¡Tienen que estar bromeando! ¡No sé nada de ningún soldado inútil! Bueno, ni aunque lo supiera se los diría. Seguro está tirado muerto en algún callejón."}
+{"key": "small/scene/ST1220#ST1220:1118", "es": "¡Tienen que estar bromeando! ¡No sé nada de ningún soldado inútil! Bueno, ni aunque lo supiera se lo diría. Seguro está tirado muerto en algún callejón."}
 {"key": "small/scene/ST1220#ST1220:1022", "es": "¡Los funcionarios públicos y los militares son basura! ¡Basura! ¡¡No son mejores que la basura!!"}
 {"key": "small/scene/ST1220#ST1220:1011", "es": "Ah, hola. ¿Qué les parece esta colonia? ¿Encontraron algún lugar interesante?"}
 {"key": "small/scene/ST1220#ST1220:0933", "es": "De hecho, hace apenas unos días hubo un matón que hirió a varias personas. No hay mucho que ver en esta colonia, ¡pero emoción no falta!"}
 {"key": "small/scene/ST1220#ST1220:1106", "es": "¿Quiénes diablos son ustedes? Si necesitan tratamiento, tomen asiento y esperen su turno."}
 {"key": "small/scene/ST1220#ST1220:1039", "es": "Caramba, tal como está el mundo, hay tantos heridos. No tengo tiempo ni para descansar."}
 {"key": "small/scene/ST1220#ST1220:1114", "es": "¿Hablan de Luty?"}
-{"key": "small/scene/ST1220#ST1220:1112", "es": "Sí, pobre niña. Pero saben, su incapacidad para hablar es psicológica. Yo no puedo hacer nada al respecto."}
+{"key": "small/scene/ST1220#ST1220:1112", "es": "Sí, pobre niña. Pero, ¿saben?, su incapacidad para hablar es psicológica. Yo no puedo hacer nada al respecto."}
 {"key": "small/scene/ST1220#ST1220:1093", "es": "Bueno, primero habría que lograr que se abra."}
 {"key": "small/scene/ST1220#ST1220:0978", "es": "Si tuviera algo que le recuerde su hogar, su familia y cosas así, tal vez podríamos llegar a ella."}
 {"key": "small/scene/ST1220#ST1220:0942", "es": "Ahora que lo pienso, cuida con muchísimo esmero la planta en maceta de la sala de espera."}
@@ -17,7 +17,7 @@
 {"key": "small/scene/ST1220#ST1220:1083", "es": "Por desgracia, Ariadne ya no existe en este mundo."}
 {"key": "small/scene/ST1220#ST1220:0987", "es": "Del mismo modo, la Flor de Ariadne tampoco existe ya en este mundo. Por lo tanto, no podemos hacer nada."}
 {"key": "small/scene/ST1220#ST1220:0983", "es": "Sería imposible conseguir una /[color(0x329bbe)]Flor de Ariadne/[color(0x808080)] y hacerla florecer."}
-{"key": "small/scene/ST1220#ST1220:0955", "es": "Vaya, ¿alguien herido? ¿O alguien con una enfermedad grave? Aquí no hace falta nadie salvo los enfermos. ¡Vamos, fuera de aquí!"}
+{"key": "small/scene/ST1220#ST1220:0955", "es": "Vaya, ¿alguien herido? ¿O alguien con una enfermedad aguda? Aquí no hace falta nadie salvo los enfermos. ¡Vamos, fuera de aquí!"}
 {"key": "small/scene/ST1220#ST1220:1096", "es": "¿Qué pasa? ¡Si se meten con Luty, no se saldrán con la suya!"}
 {"key": "small/scene/ST1220#ST1220:1101", "es": "¿Qué? Ah, ¿no? Disculpen por eso."}
 {"key": "small/scene/ST1220#ST1220:1020", "es": "Pobrecita. Como ven, se ha encerrado por completo en sí misma."}
@@ -36,7 +36,7 @@
 {"key": "small/scene/ST1220#ST1220:1095", "es": "¿Qué pasa?"}
 {"key": "small/scene/ST1220#ST1220:1080", "es": "¡¿Chequeo de tos?!"}
 {"key": "small/scene/ST1220#ST1220:0969", "es": "Vaya, ustedes no son el doctor. Muy feo de su parte querer tomarle el pelo a un anciano."}
-{"key": "small/scene/ST1220#ST1220:1100", "es": "¿Qué? ¿No? ¿Cómo? ¿Un guante? ¿Se me cayó mi guante por ahí?"}
+{"key": "small/scene/ST1220#ST1220:1100", "es": "¿Qué? ¿No? ¿Cómo? ¿Un guante? ¿Se me cayó un guante por ahí?"}
 {"key": "small/scene/ST1220#ST1220:0971", "es": "Jo, jo, jo, está bien, tengo muchos de repuesto."}
 {"key": "small/scene/ST1220#ST1220:1102", "es": "¿Qué? ¿Tampoco es eso? ¿Que coma un guante y tosa en un rincón?"}
 {"key": "small/scene/ST1220#ST1220:1003", "es": "¿Y por qué diablos querría yo hacer algo así? ¡Ustedes sí que dicen tonterías!"}
@@ -62,7 +62,7 @@
 {"key": "small/scene/ST1220#ST1220:0920", "es": "//Niña."}
 {"key": "small/scene/ST1220#ST1220:0926", "es": "Shion"}
 {"key": "small/scene/ST1220#ST1220:0963", "es": "Hola."}
-{"key": "small/scene/ST1220#ST1220:0912", "es": "...¡¿?!"}
+{"key": "small/scene/ST1220#ST1220:0912", "es": "¡¿...?!"}
 {"key": "small/scene/ST1220#ST1220:0965", "es": "Aquí tienes un regalo. ¿Lo cuidas por mí? Debería brotar una flor muy linda."}
 {"key": "small/scene/ST1220#ST1220:0953", "es": "Le diste una /[color(0x329bbe)]Semilla de flor/[color(0x808080)]."}
 {"key": "small/scene/ST1220#ST1220:0954", "es": "Buena suerte."}

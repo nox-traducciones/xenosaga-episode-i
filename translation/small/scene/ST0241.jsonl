@@ -14,6 +14,6 @@
 {"key": "small/scene/ST0241#ST0241:0587", "es": "¡Se insertó la /[color(0x329bbe)]Llave de misión/[color(0x808080)]!\n"}
 {"key": "small/scene/ST0241#ST0241:0571", "es": "Se descubrió la Segment Address n.º 10."}
 {"key": "small/scene/ST0241#ST0241:0588", "es": "Está marcada como Segment Address n.º 10."}
-{"key": "small/scene/ST0241#ST0241:0621", "es": "Segment Address n.º 10, decodificación completada."}
+{"key": "small/scene/ST0241#ST0241:0621", "es": "Segment Address n.º 10: decodificación completada."}
 {"key": "small/scene/ST0241#ST0241:0558", "es": "¡/[color(0x329bbe)]Llave de misión/[color(0x808080)] obtenida!/[waitkey(64)]/[close()]"}
 {"key": "small/scene/ST0241#ST0241:0633", "es": "Se ha desactivado el bloqueo./[waitkey(64)]/[close()]"}

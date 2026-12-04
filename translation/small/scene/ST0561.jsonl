@@ -32,6 +32,6 @@
 {"key": "small/scene/ST0561#ST0561:0408", "es": "Mmm... todas las comprobaciones dan normal."}
 {"key": "small/scene/ST0561#ST0561:0409", "es": "Mmmm, no parece haber nada mal."}
 {"key": "small/scene/ST0561#ST0561:0416", "es": "¡Si esto aparece, es un error!"}
-{"key": "small/scene/ST0561#ST0561:0401", "es": "Se ha descubierto Segment Address n.º 14."}
-{"key": "small/scene/ST0561#ST0561:0418", "es": "Está marcado como Segment Address n.º 14."}
-{"key": "small/scene/ST0561#ST0561:0458", "es": "Segment Address n.º 14, decodificación completada."}
+{"key": "small/scene/ST0561#ST0561:0401", "es": "Se descubrió la Segment Address n.º 14."}
+{"key": "small/scene/ST0561#ST0561:0418", "es": "Está marcada como Segment Address n.º 14."}
+{"key": "small/scene/ST0561#ST0561:0458", "es": "Segment Address n.º 14: decodificación completada."}
