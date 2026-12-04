@@ -327,6 +327,27 @@ Lote campo-018, decidido sin regla (informe del traductor y los revisores):
 - [ ] `ST0530:0698`, `ST0531:0489`, `ST0536:0697` (E-61): «pasaporte» donde el glosario usa «Pase».
 - [ ] `ST2090:0463` (y `ST2091:0436`): parece línea de depuración (T-6).
 
+Lote campo-019, líneas delicadas (solución provisional, ya guardada en `translation/`):
+
+- [ ] `small/scene/ST2110#ST2110:3259` (delicadas, E-1, E-20, E-23): «Use the Vaporizer Plug-in to blast away the clutter in the factory. Bam, bam, bam!!» → «¡Usen el Complemento vaporizador para volar los trastos de la fábrica! ¡¡Pum, pum, pum!!» (la del traductor, sin cambios). Por qué: «¡Pum!» es la onomatopeya común en español para un disparo o una explosión. Repetida tres veces, hace lo mismo que *Bam, bam, bam!!*: el Profesor imita, entusiasmado, cómo el complemento revienta lo que estorba. «Volar» se usa aquí como «hacer explotar» («volaron el puente»). El habla de anciano del japonés («じゃ», «ワシ») no se imita, porque el inglés no la marca (E-1) y el Profesor no tiene ficha (E-21). El nombre va según el glosario. Alternativa: «Usen el Complemento vaporizador para volar los trastos de la fábrica. ¡¡Bum, bum, bum!!», con el punto del original en la primera frase y «bum», que suena a una explosión más grande.
+- [ ] `small/scene/ST2110#ST2110:2468` y `2374` (delicadas, E-20, E-23, E-61): el Profesor dice que quitarle el título al Ayudante Scott es como recortar su propio nombre. En japonés, «ハカセ» pasa a «ハカ» y a «ハ»; en inglés, *Professor* pasa a *Profe* y a *Pro*.
+  - `2468`: «Calling Assistant Scott just Scott would be like calling me Profe or Pro!» → «¡Llamar al Ayudante Scott solo Scott sería como llamarme a mí Profe o Pro!» (la del traductor, sin cambios).
+  - `2374`: «And since I am neither Profe nor Pro, Assistant Scott is Assistant Scott!!» → «¡¡Y como yo no soy ni Profe ni Pro, el Ayudante Scott es el Ayudante Scott!!» (la del traductor, sin cambios).
+  - Por qué: en español el recorte sale igual, sílaba a sílaba (Pro-fe-sor → Profe → Pro), y con las mismas palabras que el inglés. Además, como «Profe» es la forma familiar de «profesor» en todo el mundo hispano, la comparación se entiende mejor que en inglés: «Profe» es a «Profesor» lo que «Scott» es a «Ayudante Scott», un trato sin título. «Pro» lleva el recorte al absurdo, como «ハ» en japonés. El chiste es que el razonamiento no se sostiene, y así lo comentan los demás (`3210`).
+  - Alternativa: con comillas, «...como llamarme a mí «Profe» o «Pro»!» y «...ni «Profe» ni «Pro»...», para que se lea claro que son nombres recortados. El inglés no las usa (E-58), pero el japonés sí («『ハカ』»).
+- [ ] `small/scene/ST2110#ST2110:3339` (delicadas, E-1, E-20, E-22): «You stupid tattletale!!» → «¡¡Estúpido acusón!!» (la del traductor, sin cambios). Por qué: «acusón» es el insulto infantil para quien va con el cuento, como *tattletale*, y se entiende en todo el mundo hispano (el diccionario de la RAE no lo marca como regional). «Estúpido» tiene que quedar, porque Scott lo retoma en la línea siguiente (`3176`, «¿Acaba de llamarme estúpido?») y en las dos de abajo. El japonés inventa otro insulto («言い付け星人», algo como «extraterrestre acusador»), pero se sigue el inglés (E-1). Alternativa: «¡¡Soplón estúpido!!», que se usa en todas partes, aunque suena más a delator de la policía que a pelea infantil.
+- [ ] `small/scene/ST2110#ST2110:2762` y `3340` (delicadas, E-20, E-23, E-2): Scott le devuelve el insulto al Profesor, pero doble. En japonés, «バカ» pasa a «バカバカ», que en `3340` suena parecido a «ハカセ»; en inglés, *stupid* pasa a *stupid stupid*. En `3340` repite el insulto que acaba de inventar.
+  - `2762`: «If I'm stupid, then you're stupid stupid!!» → «¡¡Si yo soy estúpido, entonces usted es estúpido al cuadrado!!». Antes: «¡¡Si yo soy estúpido, entonces usted es estúpido estúpido!!».
+  - `3340`: «You stupid, stupid professor!» → «¡Profesor estúpido al cuadrado!». Antes: «¡Estúpido, estúpido profesor!».
+  - Por qué: en español no se dice «estúpido estúpido», sin coma, y parece una errata. «Tonto al cuadrado» es una forma corriente de redoblar un insulto, de pelea de patio de escuela, y «al cuadrado» es justo «estúpido dos veces», lo mismo que el *stupid stupid* del inglés. Conserva la lógica absurda del condicional (si yo soy estúpido, usted lo es el doble), que es lo que comentan los demás después (`2298`). En `3340` vuelve el mismo insulto, como en el inglés y el japonés, para que se note que Scott usa lo que acaba de inventar. Se mantiene «estúpido» por `3176`, y Scott le sigue hablando de usted.
+  - Alternativa: «¡¡Si yo soy estúpido, entonces usted es el doble de estúpido!!» y, en `3340`, dejar «¡Estúpido, estúpido profesor!», donde la repetición hace de «doble».
+
+Lote campo-019, decidido sin regla (informe del traductor y los revisores):
+
+- [ ] Tratos en `small/scene/ST2110`: el Profesor usa «ustedes» con el grupo y tú con quien le responde a solas; Scott, usted al Profesor; Ziggy y Jr. tutean a Scott.
+- [ ] Términos sin glosario: «recompensa especial», «chatarrería», «empeñar», «subordinados», «símbolo de estatus», «onda beta», «el Ayudante Scott».
+- [ ] `ST2110:3213` (E-13): aviso «harto» en «estoy harto de»; parece falso.
+
 ## De las fichas
 
 
