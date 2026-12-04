@@ -21,9 +21,9 @@
 {"key": "small/scene/ST0550#ST0550:0545", "es": "Operando cubierta deslizante. Los trabajadores dentro de su rango de movimiento deben retirarse a una zona segura de inmediato."}
 {"key": "small/scene/ST0550#ST0550:0584", "es": "Hay un interruptor de la cubierta deslizante."}
 {"key": "small/scene/ST0550#ST0550:0517", "es": "¡Si esto aparece, es un error!"}
-{"key": "small/scene/ST0550#ST0550:0501", "es": "Se ha descubierto Segment Address n.º 8."}
-{"key": "small/scene/ST0550#ST0550:0520", "es": "Está marcado como Segment Address n.º 8."}
-{"key": "small/scene/ST0550#ST0550:0569", "es": "Segment Address n.º 8, decodificación completada."}
+{"key": "small/scene/ST0550#ST0550:0501", "es": "Se descubrió la Segment Address n.º 8."}
+{"key": "small/scene/ST0550#ST0550:0520", "es": "Está marcada como Segment Address n.º 8."}
+{"key": "small/scene/ST0550#ST0550:0569", "es": "Segment Address n.º 8: decodificación completada."}
 {"key": "small/scene/ST0550#ST0550:0583", "es": "La cubierta deslizante está bloqueada actualmente y no puede operarse."}
 {"key": "small/scene/ST0550#ST0550:0518", "es": "Para operar la cubierta deslizante, se necesita una /[color(0x329bbe)]Llave de desbloqueo/[color(0x808080)]."}
 {"key": "small/scene/ST0550#ST0550:0549", "es": "Desbloqueando la cubierta deslizante."}

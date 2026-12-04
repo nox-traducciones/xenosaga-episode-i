@@ -14,8 +14,8 @@
 {"key": "small/scene/ST1080#ST1080:0636", "es": "En cuanto esté listo, entre y tome el control del puente rápido. Nunca se sabe si podrían transferirse más flotas enemigas."}
 {"key": "small/scene/ST1080#ST1080:0488", "es": "..."}
 {"key": "small/scene/ST1080#ST1080:0540", "es": "Lamento no tener tiempo para darme la vuelta."}
-{"key": "small/scene/ST1080#ST1080:0657", "es": "¿Dónde está la /[color(0x329bbe)]Tarjeta núm. 3/[color(0x808080)]...? Se niega a hablar, incluso cuando le pregunto en un tono normal. ¡En momentos así, es importante preguntar con el corazón! ¿Le gustaría que le pregunte con amabilidad para facilitarle que responda?"}
-{"key": "small/scene/ST1080#ST1080:0533", "es": "Puede que no esté dispuesto a hablar, pero es importante tener corazón al interrogar. ¿Le gustaría que le pregunte con amabilidad?"}
+{"key": "small/scene/ST1080#ST1080:0657", "es": "¿Dónde está la /[color(0x329bbe)]Tarjeta núm. 3/[color(0x808080)]...? Se niega a hablar, incluso cuando le pregunto en un tono normal. ¡En momentos así, es importante preguntar con el corazón! ¿Le gustaría que le preguntara con amabilidad para facilitarle que responda?"}
+{"key": "small/scene/ST1080#ST1080:0533", "es": "Puede que no esté dispuesto a hablar, pero es importante tener corazón al interrogar. ¿Le gustaría que le preguntara con amabilidad?"}
 {"key": "small/scene/ST1080#ST1080:0660", "es": "¿Le gustaría intentar preguntarle otra vez con amabilidad y sin apuros?"}
 {"key": "small/scene/ST1080#ST1080:0659", "es": "¿Le gustaría intentar preguntarle una vez más para facilitarle la respuesta?"}
 {"key": "small/scene/ST1080#ST1080:0661", "es": "¿Le gustaría esperar un rato hasta que esté en condiciones de volver a hablar?"}
@@ -36,7 +36,7 @@
 {"key": "small/scene/ST1080#ST1080:0549", "es": "Pensé que las cosas iban bien, pero... debí haber sido más firme. Supongo que deberíamos reanudar el interrogatorio dentro de un rato."}
 {"key": "small/scene/ST1080#ST1080:0668", "es": "Parece que ya está algo cansado. Si nos dice dónde está la /[color(0x329bbe)]Tarjeta núm. 3/[color(0x808080)], este interrogatorio terminará. ¿Aún no tiene ganas de hablar?"}
 {"key": "small/scene/ST1080#ST1080:0637", "es": "¿Tal vez actué con demasiada dureza? Lo mejor será dejar pasar algo de tiempo."}
-{"key": "small/scene/ST1080#ST1080:0547", "es": "Pensé que estaba siendo lo bastante insistente. No hay de otra. Hay que tener paciencia y seguir intentándolo."}
+{"key": "small/scene/ST1080#ST1080:0547", "es": "Pensé que estaba siendo lo bastante insistente. No hay más remedio. Hay que tener paciencia y seguir intentándolo."}
 {"key": "small/scene/ST1080#ST1080:0664", "es": "Es usted una persona muy amable. Se le nota en la mirada. Cuando piensa en sus amigos heridos, la conciencia le impide decirnos dónde está la /[color(0x329bbe)]Tarjeta núm. 3/[color(0x808080)], ¿verdad? Lo entiendo. Esperaremos hasta que se sienta cómodo para decírnoslo."}
 {"key": "small/scene/ST1080#ST1080:0545", "es": "Al final dije lo que no debía. Parece que se cerró con nosotros. Seguramente debamos esperar a que se ponga de mejor humor."}
 {"key": "small/scene/ST1080#ST1080:0655", "es": "Contamos con usted, joven amo. Por favor, déjenos esto a nosotros y dese prisa en ir al puente."}

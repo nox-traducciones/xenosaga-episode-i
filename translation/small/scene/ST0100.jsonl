@@ -54,8 +54,8 @@
 {"key": "small/scene/ST0100#ST0100:0923", "es": "Uf, ¿cuánto más me va a hacer esperar? Dijo que la esperara frente al tablero de información, ¡y ni siquiera se ha molestado en aparecer!"}
 {"key": "small/scene/ST0100#ST0100:0870", "es": "Maldición, mi descanso casi se acaba."}
 {"key": "small/scene/ST0100#ST0100:0868", "es": "¿Será que no le caigo bien?"}
-{"key": "small/scene/ST0100#ST0100:0806", "es": "'Mapa de la nave\n"}
-{"key": "small/scene/ST0100#ST0100:0869", "es": "Ubicación actual: Pasillo 4'"}
+{"key": "small/scene/ST0100#ST0100:0806", "es": "«Mapa de la nave\n"}
+{"key": "small/scene/ST0100#ST0100:0869", "es": "Ubicación actual: Pasillo 4»"}
 {"key": "small/scene/ST0100#ST0100:0862", "es": "Bah, no te preocupes, las reglas son simples. Es solo un juego de persecución."}
 {"key": "small/scene/ST0100#ST0100:1009", "es": "Vamos a tratar de atraparte, ¿de acuerdo?"}
 {"key": "small/scene/ST0100#ST0100:0858", "es": "Lo único que tienes que hacer es agarrar el objeto que está detrás de nosotros sin que te atrapemos, ¡y ganas!"}
@@ -77,7 +77,7 @@
 {"key": "small/scene/ST0100#ST0100:1010", "es": "Bueno, salvo quizá tú, señorita Vector..."}
 {"key": "small/scene/ST0100#ST0100:0871", "es": "Se descubrió la Segment Address n.º 7."}
 {"key": "small/scene/ST0100#ST0100:0909", "es": "Está marcada como Segment Address n.º 7."}
-{"key": "small/scene/ST0100#ST0100:0958", "es": "Se decodificó la Segment Address n.º 7."}
+{"key": "small/scene/ST0100#ST0100:0958", "es": "Segment Address n.º 7: decodificación completada."}
 {"key": "small/scene/ST0100#ST0100:0891", "es": "¡Oye, Shion!"}
 {"key": "small/scene/ST0100#ST0100:0939", "es": "¡Aquí, aquí! ¡Aquí mismo!"}
 {"key": "small/scene/ST0100#ST0100:0932", "es": "Ah, es el sargento Swaine."}

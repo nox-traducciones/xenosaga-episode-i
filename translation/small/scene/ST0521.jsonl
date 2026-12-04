@@ -7,7 +7,7 @@
 {"key": "small/scene/ST0521#ST0521:0806", "es": "Mmm, me parece bien. ¡Buena suerte! Bueno, ¡adiós!"}
 {"key": "small/scene/ST0521#ST0521:0830", "es": "N-No, no es eso. Es decir, mis esfuerzos..."}
 {"key": "small/scene/ST0521#ST0521:0843", "es": "Eh, mmm, jefa, en realidad..."}
-{"key": "small/scene/ST0521#ST0521:0875", "es": "¡Lo siento, luego! ¿Sí?"}
+{"key": "small/scene/ST0521#ST0521:0875", "es": "¡Lo siento, luego! ¡¿Sí?!"}
 {"key": "small/scene/ST0521#ST0521:0837", "es": "Ay, jefa..."}
 {"key": "small/scene/ST0521#ST0521:0834", "es": "¡Ah, jefa! Eh, mmm, yo... es decir, no quiero hacerla sentir mal..."}
 {"key": "small/scene/ST0521#ST0521:0841", "es": "Ah, perdón, pero tengo prisa. Hablemos luego."}
@@ -33,7 +33,7 @@
 {"key": "small/scene/ST0521#ST0521:0919", "es": "Probablemente no entenderías una explicación detallada, así que te lo explicaré en términos sencillos."}
 {"key": "small/scene/ST0521#ST0521:0848", "es": "Además de la antigua función de guardado, también puede activar varios simuladores de entornos."}
 {"key": "small/scene/ST0521#ST0521:0906", "es": "La Administración del U.M.N. ofrece actualmente cuatro tipos de salas de juegos. También tiene campos de batalla basados en datos de combate registrados. Hay muchas formas de jugar con él, así que échale un vistazo."}
-{"key": "small/scene/ST0521#ST0521:0785", "es": "Pero para usar un servicio, necesitarás el pasaporte de ese servicio en particular. ¡Buena suerte consiguiéndolos todos!"}
+{"key": "small/scene/ST0521#ST0521:0785", "es": "Pero para usar un servicio, necesitarás el pase de ese servicio en particular. ¡Buena suerte consiguiéndolos todos!"}
 {"key": "small/scene/ST0521#ST0521:0805", "es": "Oye, ¿conoces esa placa plateada de ahí?"}
 {"key": "small/scene/ST0521#ST0521:0903", "es": "Esa placa es una terminal de tienda en línea proporcionada por la Administración del U.M.N."}
 {"key": "small/scene/ST0521#ST0521:0784", "es": "Básicamente, al tocar esta placa puedes usar el servicio de compra en línea cuando quieras. Por supuesto, no puedes comprar nada sin dinero."}
@@ -43,8 +43,8 @@
 {"key": "small/scene/ST0521#ST0521:0918", "es": "No es posible salir de la nave en este momento."}
 {"key": "small/scene/ST0521#ST0521:0916", "es": "¿Quieres ir a B1?"}
 {"key": "small/scene/ST0521#ST0521:0802", "es": "Yendo a B1."}
-{"key": "small/scene/ST0521#ST0521:0729", "es": "'Mapa de la nave\n"}
-{"key": "small/scene/ST0521#ST0521:0788", "es": "Ubicación actual: Pasillo de entrada'"}
+{"key": "small/scene/ST0521#ST0521:0729", "es": "«Mapa de la nave\n"}
+{"key": "small/scene/ST0521#ST0521:0788", "es": "Ubicación actual: Pasillo de entrada»"}
 {"key": "small/scene/ST0521#ST0521:0773", "es": "Hammer"}
 {"key": "small/scene/ST0521#ST0521:0914", "es": "¿Qué pasa? Ah, ¿extrañó verme? No se preocupe, el Elsa está ahora bajo órdenes de espera, así que puede venir a verme cuando quiera."}
 {"key": "small/scene/ST0521#ST0521:0915", "es": "¿Qué ocurre? ¿Quiere ir a algún lado? Entonces será mejor que se lo diga al capitán. Ah, pero asegúrese de que no le cobren de más."}
@@ -62,7 +62,7 @@
 {"key": "small/scene/ST0521#ST0521:0920", "es": "¡Sí! Ya estoy bien."}
 {"key": "small/scene/ST0521#ST0521:0907", "es": "Entonces pongámonos a hacerle mantenimiento a KOS-MOS, ¿le parece?\n"}
 {"key": "small/scene/ST0521#ST0521:0775", "es": "Advertencia"}
-{"key": "small/scene/ST0521#ST0521:0730", "es": "'¡Imbécil!\n"}
+{"key": "small/scene/ST0521#ST0521:0730", "es": "«¡Imbécil!\n"}
 {"key": "small/scene/ST0521#ST0521:0728", "es": " ¡Está cerrado por la emergencia!\n"}
 {"key": "small/scene/ST0521#ST0521:0727", "es": " -El Gran Matthews»"}
 {"key": "small/scene/ST0521#ST0521:0909", "es": "¿Desbloquear?"}

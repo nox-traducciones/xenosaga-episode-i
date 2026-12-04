@@ -277,6 +277,11 @@ Lote campo-016, decidido sin regla y avisos (informe del traductor y los revisor
 - [ ] `ST1845:0534` (E-40): «la hija» se dedujo del contexto; confirmar.
 - [ ] Avisos de `check` que parecen falsos: «vale» en «más vale» (`ST1805:0741`, `ST1860:0551`, `ST1862:0655`).
 
+Segunda revisión de campo-006 y 011 (sin cambios en `translation/` por estos puntos):
+
+- [ ] `ST0160:1435` (E-12): «Gafas de cazador» sigue el glosario, pero E-12 pide evitar «gafas».
+- [ ] GLOSSARY.md tiene dos formas para *Environmental Simulator*: «Simulador de entornos» y «Simulador de entorno».
+
 ## De las fichas
 
 
