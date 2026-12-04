@@ -252,5 +252,34 @@ Lote campo-014, aviso de `check` (sin cambios en `translation/`):
 
 - [ ] `small/scene/ST1742#ST1742:0677` (E-12, aviso «regional» por «venga»): «Por más gente que venga de la Fundación, el público del casino nunca cambia.». Parece un falso positivo: «venga» es un subjuntivo normal («por más gente que venga»), no la interjección regional. Se deja igual hasta que se decida si el control debe ignorar este uso.
 
+Lote campo-015, dudas sin regla (sin cambios en `translation/`):
+
+- [ ] `small/scene/ST1802#ST1802:0902`, `ST1780:0419`, `ST1780:0428`, `ST1800:1071` (trato): el japonés es cortés y el español tutea; no hay ficha ni decisión.
+- [ ] `small/scene/ST1801#ST1801:0557`: «¿Quién demonios eres?» podría ser plural.
+- [ ] `small/scene/ST1800#ST1800:0731`: «mover la nave» o «moverse por la nave».
+
+Lote campo-016, líneas delicadas (solución provisional, ya guardada en `translation/`):
+
+- [ ] `small/scene/ST1802#ST1802:0961` (y su copia idéntica `ST1803:0808`) (delicadas, E-40, E-2): «You look pretty quick to fight too.» → «Parece que tú también te lanzas a pelear enseguida.». Antes: «Tú también pareces de los que enseguida se lanzan a pelear.». Por qué: lo dice un exguardaespaldas justo antes de proponer hacer equipo (`0781`), como un cumplido entre gente dura. «Quick to fight» (en japonés, «喧嘩っ早い») es «el que se lanza a pelear enseguida», no «el que tiene ganas de pelear», y así lo leyó el traductor. El cambio es solo de género: «de los que» marcaba en masculino a quien escucha, y no se sabe quién va al frente del grupo en esta zona (el mismo archivo tiene líneas para Jr. y otras para «los amigos del joven amo»). La nueva forma es neutra y conserva «too», «look» y «quick». Alternativa: dejar la del traductor si en el juego se confirma que aquí siempre se le habla a Jr.
+- [ ] `small/scene/ST1842#ST1842:0531` (delicadas, E-1, E-23): «Hey! Little guy, come over here...» → «¡Oye! Chiquito, ven aquí...» (la del traductor, sin cambios). Por qué: por el registro del japonés, parece la anciana despistada de la zona, que llama a quien se le acerca como a su mascota (la línea siguiente, `0576`, lo confirma). El japonés («ちびかい？») puede leerse como el nombre de la mascota, pero el inglés lo resolvió como apelativo y se sigue el inglés (E-1). «Chiquito» funciona igual en los dos sentidos: suena a llamar a una mascota y hace eco con «capitancito», el apodo de Jr. en esta misma zona. Alternativa: «¡Oh! ¿Eres tú, Chiquito? Ven aquí...», como nombre de mascota según el japonés, si se decide apoyarse en él.
+- [ ] `small/scene/ST1842#ST1842:0576` (delicadas, E-20, E-2, E-53): «No, not woof. Meow, right?! Meow!» → «No, «guau» no. ¡¿Es «miau», verdad?! ¡«Miau»!». Antes: «No, «guau» no. ¡¿«Miau», no?! ¡Miau!». Por qué: el chiste (corregirle a alguien el sonido, como si fuera un gato) funciona igual con las onomatopeyas españolas y no depende de a quién le habla. Se cambió el «no» final de la pregunta por «verdad», porque con «No, «guau» no» quedaban tres «no» seguidos, y las comillas ahora marcan los tres sonidos por igual (antes el último iba sin ellas). Se conserva el «?!» del original (E-53). El inglés no usa comillas (E-58), pero aquí «guau» y «miau» se mencionan como palabras y el juego no tiene cursiva; el japonés también las encierra en «『』». Alternativa: «No, «guau» no. ¡Se dice «miau»! ¡«Miau»!», más natural como corrección, pero sin la pregunta del original.
+- [ ] `small/scene/ST1843#ST1843:0583`, `0582`, `0575`, `0581`, `0576`, `0502`, `0580`, `0584` (delicadas, E-1, E-2, E-56): consigna que Axle grita repartida en ocho líneas, con la vocal final alargada en cada una. Se sigue el orden del inglés (E-1), que difiere del japonés, y en español se lee como una sola frase: «Nosotros, el equipo de seguridad, por la presente juramos que lo daremos todo por el Durandal. El principio del equipo de seguridad es auxiliar a cualquiera que esté en aprietos». Cada línea conserva su «!!» como en el original (E-53).
+  - Cambian solo `0575` y `0581`: «That we will give our aaall!! / To the Durandaaal!!» → «¡¡Que lo daremos tooodo!!» / «¡¡Por el Durandaaal!!». Antes: «¡¡Que lo entregaremos tooodo!!» / «¡¡Al Durandaaal!!». «Darlo todo por» es la frase hecha para «give our all» (esforzarse al máximo); «entregarlo todo al» sonaba a entregar cosas.
+  - Sin cambios: `0583` «¡¡Nosotros, el equipo de seguridaaad!!», `0582` «¡¡Por la presente juramooos!!» (lo pomposo es parte del chiste: en `0508` y `0585` dicen que el líder se esfuerza demasiado), `0576` «¡¡El principio del equipo de seguridaaad!!», `0502` «¡¡Eeees!!», `0580` «¡¡Auxiliar a cualquieraaa!!» y `0584` «¡¡Que esté en aprieeetos!!».
+  - El aviso «vosotros» (E-11) de `0583` y `0576` es un falso positivo: «seguridaaad», con las vocales alargadas, ya no coincide con la excepción de «-dad» del chequeo.
+  - Alternativa: «¡¡Juramos solemnementeee!!» en `0582`, si «por la presente» suena demasiado a documento legal; o dejar «entregaremos» / «Al Durandal», que está más cerca del japonés («捧げる», ofrendar).
+- [ ] `small/scene/ST1843#ST1843:0532` (delicadas, E-1, E-21, E-23): «Oh, you're my type! Wanna get some coffee with me sometime?» → «¡Ay, eres mi tipo! ¿Quieres ir a tomar un café conmigo algún día?» (la del traductor, sin cambios). Por qué: en japonés, la niña que habla pronuncia mal, como un niño pequeño («アタチ», «いっちょ», «ちない»), pero el inglés no lo marca y se sigue el inglés (E-1, E-21). Tampoco se agrega lo que el original no tiene (E-23). Alternativa: marcar el habla infantil cambiando la «r» por la «l», la forma más reconocible en español («¡Ay, eles mi tipo! ¿Quieles il a tomal un café conmigo algún día?»). En ese caso habría que cambiar también `ST1843:0500`, de la misma niña («¡Vine aquí a buscal novio!...»), que no es delicada y hoy está sin marcar.
+
+Lote campo-016, decidido sin regla y avisos (informe del traductor y los revisores):
+
+- [ ] Tratos en `small/scene/ST1820` a `ST1862`: guardias, personal y mecánicos, de usted a Jr. y a los visitantes; guardaespaldas, niños, Axle y testigo tutean; Riggs de usted a Jr. en `ST1843:0508` y tutea en `ST1842:0633`; usted entre compañeros en `ST1840:0527`.
+- [ ] Términos sin glosario: «equipo/personal/unidad de seguridad», «zona de lanzaderas», «sala de observación», «armería», «V.I.P.», «Alerta de seguridad nivel AAA», rótulos «Estación del...».
+- [ ] `ST1845:0534` (E-40): «la hija» se dedujo del contexto; confirmar.
+- [ ] Avisos de `check` que parecen falsos: «vale» en «más vale» (`ST1805:0741`, `ST1860:0551`, `ST1862:0655`).
+
 ## De las fichas
 
+
+### Lote campo-015 (2026-12-04)
+
+- [ ] `small/scene/ST1782#ST1782:0335` (reviewer, sin regla): «【provisional】» → «【temp】». Las demás líneas de este aviso, incluida la del mismo archivo, dejan 【temp】; conviene que el usuario decida una sola forma.

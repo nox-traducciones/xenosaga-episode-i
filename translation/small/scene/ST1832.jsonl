@@ -1,2 +1,23 @@
+{"key": "small/scene/ST1832#ST1832$Mapunits:0130", "es": "Zona de Aislamiento"}
+{"key": "small/scene/ST1832#ST1832:0495", "es": "Por favor, ingrese el destino."}
+{"key": "small/scene/ST1832#ST1832:0450", "es": "Rumbo al muelle."}
+{"key": "small/scene/ST1832#ST1832:0453", "es": "Rumbo a la zona residencial."}
+{"key": "small/scene/ST1832#ST1832:0449", "es": "Rumbo al puente."}
+{"key": "small/scene/ST1832#ST1832:0451", "es": "Rumbo al hangar."}
+{"key": "small/scene/ST1832#ST1832:0452", "es": "Rumbo al parque."}
+{"key": "small/scene/ST1832#ST1832:0425", "es": "Se canceló el ingreso de destino."}
+{"key": "small/scene/ST1832#ST1832:0511", "es": "Esta zona está segura."}
+{"key": "small/scene/ST1832#ST1832:0432", "es": "No se preocupe por esta zona. Por favor, vaya a rescatar la Fundación."}
+{"key": "small/scene/ST1832#ST1832:0424", "es": "Detrás de esa puerta hay un almacén de secretos importantes."}
+{"key": "small/scene/ST1832#ST1832:0516", "es": "No se puede pasar por esta zona sin permiso del señor Gaignun o del joven amo."}
+{"key": "small/scene/ST1832#ST1832:0454", "es": "Hola, señor. No hay ninguna actividad inusual. Puede estar tranquilo."}
+{"key": "small/scene/ST1832#ST1832:0512", "es": "¿Cuál es la situación en la Fundación?"}
+{"key": "small/scene/ST1832#ST1832:0496", "es": "Por favor, avísenos si hay algo que podamos hacer."}
+{"key": "small/scene/ST1832#ST1832:0513", "es": "Usted es V.I.P., ¿correcto? Pase, por favor."}
+{"key": "small/scene/ST1832#ST1832:0494", "es": "No se preocupe, por favor. Pase lo que pase, ¡defenderemos esta puerta con nuestra vida!"}
+{"key": "small/scene/ST1832#ST1832:0462", "es": "Joven amo, por favor, continúe con sus propias tareas."}
 {"key": "small/scene/ST1832#ST1832:0420", "es": "Temp Person"}
+{"key": "small/scene/ST1832#ST1832:0514", "es": "Estás frente a Kukai. 【temp】"}
 {"key": "small/scene/ST1832#ST1832:0515", "es": "Estás frente a Song of Nephilim. 【temp】"}
+{"key": "small/scene/ST1832#ST1832:0384", "es": "'Estación Zona de Aislamiento'"}
+{"key": "small/scene/ST1832#ST1832:0431", "es": "Muelle\nZona Residencial\nPuente\nHangar\nParque\nCancelar"}

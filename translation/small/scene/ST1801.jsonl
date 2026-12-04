@@ -1,8 +1,33 @@
 {"key": "small/scene/ST1801#ST1801$Mapunits:0126", "es": "Muelle"}
+{"key": "small/scene/ST1801#ST1801:0596", "es": "Por favor, ingrese el destino."}
+{"key": "small/scene/ST1801#ST1801:0554", "es": "Rumbo a la zona residencial."}
+{"key": "small/scene/ST1801#ST1801:0550", "es": "Rumbo al puente."}
+{"key": "small/scene/ST1801#ST1801:0551", "es": "Rumbo al hangar."}
+{"key": "small/scene/ST1801#ST1801:0553", "es": "Rumbo al parque."}
+{"key": "small/scene/ST1801#ST1801:0552", "es": "Rumbo a la zona de aislamiento."}
+{"key": "small/scene/ST1801#ST1801:0523", "es": "Se canceló el ingreso de destino."}
+{"key": "small/scene/ST1801#ST1801:0555", "es": "¿Mm...? ¿Qué quieres?"}
+{"key": "small/scene/ST1801#ST1801:0615", "es": "¡Este no es lugar para que gente como ustedes ande vagando!"}
+{"key": "small/scene/ST1801#ST1801:0520", "es": "Según las comunicaciones con el cuartel general, parece que algunas personas de esta nave se han escapado."}
 {"key": "small/scene/ST1801#ST1801:0472", "es": "¡¡!!"}
+{"key": "small/scene/ST1801#ST1801:0618", "es": "¡¡Ustedes deben de ser...!!"}
+{"key": "small/scene/ST1801#ST1801:0557", "es": "¡¿Mm?! ¡¿Quién demonios eres?!"}
 {"key": "small/scene/ST1801#ST1801:0513", "es": "Shion"}
+{"key": "small/scene/ST1801#ST1801:0562", "es": "Parece que lo bloquearon desde adentro."}
+{"key": "small/scene/ST1801#ST1801:0560", "es": "Estoy casi segura de que el Elsa tiene un elevador de carga."}
 {"key": "small/scene/ST1801#ST1801:0514", "es": "Ziggy"}
+{"key": "small/scene/ST1801#ST1801:0556", "es": "¿Mm? ¿Lo cerraron desde adentro? ¿Cuál es el otro lugar por el que se puede entrar al Elsa...?"}
 {"key": "small/scene/ST1801#ST1801:0515", "es": "chaos"}
+{"key": "small/scene/ST1801#ST1801:0609", "es": "Así que lo cerraron desde adentro."}
+{"key": "small/scene/ST1801#ST1801:0559", "es": "Si no me equivoco, una vez el capitán y yo bajamos carga desde el hangar de transferencia de suministros del techo."}
+{"key": "small/scene/ST1801#ST1801:0616", "es": "¡Quizá podamos entrar al Elsa si usamos eso!"}
 {"key": "small/scene/ST1801#ST1801:0512", "es": "MOMO"}
+{"key": "small/scene/ST1801#ST1801:0592", "es": "¿Oh? ¡¡Veo una cubierta al otro lado que conecta con el techo del Elsa!!"}
 {"key": "small/scene/ST1801#ST1801:0511", "es": "Jr."}
+{"key": "small/scene/ST1801#ST1801:0563", "es": "¡¿Lo cerraron desde adentro?!"}
+{"key": "small/scene/ST1801#ST1801:0614", "es": "¡Tiene que haber alguna forma de entrar al Elsa!"}
+{"key": "small/scene/ST1801#ST1801:0568", "es": "Parece que desde aquí se puede llegar al techo del Elsa. ¿Saltar al otro lado?"}
+{"key": "small/scene/ST1801#ST1801:0473", "es": "'Estación Zona del Muelle\n"}
+{"key": "small/scene/ST1801#ST1801:0521", "es": "Zona de embarque para vuelos directos a la Fundación'"}
+{"key": "small/scene/ST1801#ST1801:0598", "es": "Zona Residencial\nPuente\nHangar\nParque\nZona de Aislamiento\nCancelar"}
 {"key": "small/scene/ST1801#ST1801:0617", "es": "Sí\nNo"}

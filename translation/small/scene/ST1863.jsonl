@@ -1,4 +1,17 @@
 {"key": "small/scene/ST1863#ST1863$Mapunits:0129", "es": "Hangar"}
+{"key": "small/scene/ST1863#ST1863:0538", "es": "Por favor, ingrese el destino."}
+{"key": "small/scene/ST1863#ST1863:0497", "es": "Rumbo al parque."}
+{"key": "small/scene/ST1863#ST1863:0496", "es": "Rumbo a la zona de aislamiento."}
+{"key": "small/scene/ST1863#ST1863:0495", "es": "Rumbo al muelle."}
+{"key": "small/scene/ST1863#ST1863:0498", "es": "Rumbo a la zona residencial."}
+{"key": "small/scene/ST1863#ST1863:0494", "es": "Rumbo al puente."}
+{"key": "small/scene/ST1863#ST1863:0469", "es": "Se canceló el ingreso de destino."}
+{"key": "small/scene/ST1863#ST1863:0499", "es": "¡Hola, señor! ¡Nadie ha entrado en la armería durante mi guardia!"}
+{"key": "small/scene/ST1863#ST1863:0563", "es": "¿Qué pasa?\n"}
+{"key": "small/scene/ST1863#ST1863:0507", "es": "¡Joven amo! ¡Por fin logramos reparar su A.G.W.S.!"}
 {"key": "small/scene/ST1863#ST1863:0502", "es": "Está cerrado con llave."}
+{"key": "small/scene/ST1863#ST1863:0562", "es": "Usaste la /[color(0x329bbe)]Llave de la armería/[color(0x808080)]."}
 {"key": "small/scene/ST1863#ST1863:0465", "es": "Temp Person"}
 {"key": "small/scene/ST1863#ST1863:0539", "es": "Justo antes del último nivel. 【temp】"}
+{"key": "small/scene/ST1863#ST1863:0423", "es": "'Estación del Hangar'"}
+{"key": "small/scene/ST1863#ST1863:0536", "es": "Parque\nZona de Aislamiento\nMuelle\nZona Residencial\nPuente\nCancelar"}
