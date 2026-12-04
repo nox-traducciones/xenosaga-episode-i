@@ -15,7 +15,7 @@
 {"key": "small/scene/ST0160#ST0160:1352", "es": "¡Si tienes éxito, recibirás un regalo especial! La misión no es muy difícil si usas la cabeza."}
 {"key": "small/scene/ST0160#ST0160:1524", "es": "El límite de tiempo es de 120 segundos, pero puedes mover el taladro todas las veces que quieras."}
 {"key": "small/scene/ST0160#ST0160:1510", "es": "La misión consiste en destruir todas las cajas en ese tiempo. Aunque destruyas todas las cajas, no superarás la misión hasta que el soporte del taladro vuelva a su posición inicial, así que ten cuidado. Un verdadero perforador se asegura de terminar por completo la tarea."}
-{"key": "small/scene/ST0160#ST0160:1353", "es": "Si tienes éxito, recibirás un regalo especial. La precisión es fundamental: los fallos perjudican mucho. Los errores te costarán caro."}
+{"key": "small/scene/ST0160#ST0160:1353", "es": "Si tienes éxito, recibirás un regalo especial. La precisión es fundamental: los fallos son perjudiciales. Los errores te costarán caro."}
 {"key": "small/scene/ST0160#ST0160:1527", "es": "El límite de tiempo es de 90 segundos, pero puedes mover el taladro todas las veces que quieras. En ese tiempo, dales a los demonios blancos en movimiento..."}
 {"key": "small/scene/ST0160#ST0160:1228", "es": "Hollyanna"}
 {"key": "small/scene/ST0160#ST0160:1361", "es": "¡¡Se llama Bunnie!!"}
@@ -100,7 +100,7 @@
 {"key": "small/scene/ST0160#ST0160:1570", "es": "¡No has usado la /[color(0x329bbe)]Llave del taladro/[color(0x808080)] que conseguiste! ¡Presiona el botón ○ frente a cualquier puerta DRILL!"}
 {"key": "small/scene/ST0160#ST0160:1508", "es": "La caja con un lazo dice: «¡Premio espectacular dentro!»."}
 {"key": "small/scene/ST0160#ST0160:1500", "es": "¡Esa puerta no se abre sin una /[color(0x329bbe)]Llave del taladro/[color(0x808080)]! ¡El premio es tuyo si tienes una /[color(0x329bbe)]Llave del taladro/[color(0x808080)]!"}
-{"key": "small/scene/ST0160#ST0160:1544", "es": "¿Y bien? ¿Diste en el blanco? Recoge los objetos que hayan salido, porque se limpiarán antes de la siguiente partida."}
+{"key": "small/scene/ST0160#ST0160:1544", "es": "¿Y bien? ¿Diste en el blanco? Recoge los objetos que hayan salido, porque se retirarán antes de la siguiente partida."}
 {"key": "small/scene/ST0160#ST0160:1330", "es": "¡¿Oye, oye, ya te vas?! Supongo que apasionarse por perforar ya no está de moda, ¿eh? Vuelve a jugar..."}
 {"key": "small/scene/ST0160#ST0160:1448", "es": "Disculpe. Esa todavía no está lista. Por favor, seleccione otra misión."}
 {"key": "small/scene/ST0160#ST0160:1229", "es": "Anciano jubilado"}
