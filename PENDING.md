@@ -248,5 +248,9 @@ Lote campo-012, líneas delicadas (solución provisional, ya guardada en `transl
   - `ST1710:0694`: «Little Master, what kind of brain does a banana have?» → «Joven amo, ¿qué clase de cabeza tiene un chorlito?» (sin cambios).
   - Alternativas: «cabeza de alcornoque» («¡La hermana mayor Mary me llamó cabeza de alcornoque!» / «Joven amo, ¿qué clase de cabeza tiene un alcornoque?»), donde *alcornoque* es un árbol y literalmente carece de cabeza —como un plátano de cerebro—, aunque el modismo suena más peninsular y menos extendido en América; o «cabeza de melón» («¡La hermana mayor Mary me llamó cabeza de melón!» / «Joven amo, ¿qué clase de cabeza tiene un melón?»), fruta sin cabeza, aunque es menos fijo como modismo y en algunos países puede leerse como «cabezón».
 
+Lote campo-014, aviso de `check` (sin cambios en `translation/`):
+
+- [ ] `small/scene/ST1742#ST1742:0677` (E-12, aviso «regional» por «venga»): «Por más gente que venga de la Fundación, el público del casino nunca cambia.». Parece un falso positivo: «venga» es un subjuntivo normal («por más gente que venga»), no la interjección regional. Se deja igual hasta que se decida si el control debe ignorar este uso.
+
 ## De las fichas
 
