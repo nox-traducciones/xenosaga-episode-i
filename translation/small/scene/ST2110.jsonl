@@ -114,15 +114,265 @@
 {"key": "small/scene/ST2110#ST2110:2266", "es": "(Qué insistente es...)\n"}
 {"key": "small/scene/ST2110#ST2110:2617", "es": "Está bien, si encontramos esas piezas de robot, ¡te las traeremos!"}
 {"key": "small/scene/ST2110#ST2110:2297", "es": "(Qué anciano tan insistente.)\n"}
+{"key": "small/scene/ST2110#ST2110:3083", "es": "Recibido. Si encontramos esas piezas de robot, te las traeremos."}
+{"key": "small/scene/ST2110#ST2110:2268", "es": "(Mmm, es un poco insistente.)\n"}
+{"key": "small/scene/ST2110#ST2110:2363", "es": "¡Está bien! Si encontramos piezas de robot, ¡se las traeremos!"}
+{"key": "small/scene/ST2110#ST2110:3258", "es": "Entendido. Sin embargo, las órdenes de Shion tendrán prioridad. Si eso le resulta aceptable, buscaremos las piezas de robot."}
+{"key": "small/scene/ST2110#ST2110:2264", "es": "(Es bastante insistente.)\n"}
+{"key": "small/scene/ST2110#ST2110:2999", "es": "¡Está bien! Si encontramos piezas de robot, ¡se las traeremos!"}
+{"key": "small/scene/ST2110#ST2110:2296", "es": "(Qué tipo tan insistente.)\n"}
+{"key": "small/scene/ST2110#ST2110:2616", "es": "Está bien, si encontramos piezas de robot, ¡te las traeremos!"}
+{"key": "small/scene/ST2110#ST2110:2790", "es": "¡¡Es una promesa!!"}
+{"key": "small/scene/ST2110#ST2110:3007", "es": "¡Uy, casi se me olvida decirlo! ¡Algunas piezas de robot no sirven de nada por sí solas!"}
+{"key": "small/scene/ST2110#ST2110:2789", "es": "¡Me ayudaría que volvieran aquí cada vez que encuentren piezas de robot!"}
+{"key": "small/scene/ST2110#ST2110:2487", "es": "Volver aquí cada vez... Está bien."}
+{"key": "small/scene/ST2110#ST2110:2424", "es": "Por cierto, ¿cómo te llamas?"}
+{"key": "small/scene/ST2110#ST2110:2486", "es": "Volver aquí cada vez. Entendido."}
+{"key": "small/scene/ST2110#ST2110:2426", "es": "Por cierto, ¿cómo te llamas?"}
+{"key": "small/scene/ST2110#ST2110:2484", "es": "Volver aquí cada vez, ¿eh? Está bien."}
+{"key": "small/scene/ST2110#ST2110:3299", "es": "¿Cuál es su nombre?"}
+{"key": "small/scene/ST2110#ST2110:2745", "es": "¿Entonces debo volver aquí cada vez? Está bien."}
+{"key": "small/scene/ST2110#ST2110:2485", "es": "Volver aquí cada vez. Está bien, qué remedio."}
+{"key": "small/scene/ST2110#ST2110:2422", "es": "Por cierto, viejo, ¿tienes nombre?"}
+{"key": "small/scene/ST2110#ST2110:2332", "es": "Profesor"}
 {"key": "small/scene/ST2110#ST2110:2961", "es": "¿Yo?"}
+{"key": "small/scene/ST2110#ST2110:3019", "es": "¡Profesor!"}
+{"key": "small/scene/ST2110#ST2110:3024", "es": "¡Profesor! ¡¡Encontramos lo que querías!!"}
+{"key": "small/scene/ST2110#ST2110:3022", "es": "¡Profesor! ¡Encontramos piezas de robot!"}
+{"key": "small/scene/ST2110#ST2110:3277", "es": "Localizamos algunas piezas de robot."}
+{"key": "small/scene/ST2110#ST2110:3270", "es": "Trajimos unas piezas de robot que encontramos."}
+{"key": "small/scene/ST2110#ST2110:3273", "es": "¡¡Encontramos piezas de robot, así que las trajimos!!"}
+{"key": "small/scene/ST2110#ST2110:3272", "es": "¡Encontramos piezas de robot, así que te las trajimos!"}
+{"key": "small/scene/ST2110#ST2110:3285", "es": "¡¡Vaya!! ¡¿Ya encontraron algunas?!"}
+{"key": "small/scene/ST2110#ST2110:3248", "es": "¡¡Esto es mucho más rápido de lo que había previsto!!"}
+{"key": "small/scene/ST2110#ST2110:2965", "es": "¿Mucho más rápido de lo que habías previsto? ¡Nos costó mucho trabajo, para que sepas!"}
+{"key": "small/scene/ST2110#ST2110:3335", "es": "¡Nos lo prometiste! Nos vas a dar una recompensa especial, ¿verdad?"}
+{"key": "small/scene/ST2110#ST2110:3279", "es": "¡Nos topamos con bastantes dificultades, pero logramos encontrarlas!"}
+{"key": "small/scene/ST2110#ST2110:3338", "es": "Nos lo prometió. Nos va a dar una recompensa especial, ¿verdad?"}
+{"key": "small/scene/ST2110#ST2110:2749", "es": "Fui construida para cumplir fielmente mis misiones."}
+{"key": "small/scene/ST2110#ST2110:2979", "es": "Ahora, por favor, entréguenos la recompensa especial, según lo acordado."}
+{"key": "small/scene/ST2110#ST2110:2787", "es": "Fue fácil."}
+{"key": "small/scene/ST2110#ST2110:2978", "es": "Ahora, veamos esa recompensa especial, según lo acordado."}
+{"key": "small/scene/ST2110#ST2110:3280", "es": "¡Nos esforzamos mucho!"}
+{"key": "small/scene/ST2110#ST2110:3168", "es": "Entonces... eh, ¿cuál es la recompensa especial que prometió...?"}
+{"key": "small/scene/ST2110#ST2110:3336", "es": "Lo dices como si las hubiéramos conseguido fácilmente, ¡pero fue bastante difícil!"}
+{"key": "small/scene/ST2110#ST2110:2981", "es": "Bueno, ¿dónde está la recompensa especial que acordamos? Más te vale dárnosla como prometiste."}
+{"key": "small/scene/ST2110#ST2110:2998", "es": "¿Eh? ¿De qué se trata esto?"}
+{"key": "small/scene/ST2110#ST2110:2292", "es": "(Uf, se está haciendo el tonto...)\n"}
+{"key": "small/scene/ST2110#ST2110:2362", "es": "¡Muy bien, entonces! ¡Se cancela el trato!"}
+{"key": "small/scene/ST2110#ST2110:2758", "es": "Estoy segura de que estas piezas se venderían a buen precio en una chatarrería."}
+{"key": "small/scene/ST2110#ST2110:2299", "es": "(¿Por qué se hace el tonto?)\n"}
+{"key": "small/scene/ST2110#ST2110:2746", "es": "Entiendo."}
+{"key": "small/scene/ST2110#ST2110:2796", "es": "Es una pena que tengamos que vender estas raras piezas de robot a una chatarrería."}
+{"key": "small/scene/ST2110#ST2110:3321", "es": "Está incumpliendo el contrato."}
+{"key": "small/scene/ST2110#ST2110:3261", "es": "De acuerdo. Venderemos estas piezas de robot a una chatarrería."}
+{"key": "small/scene/ST2110#ST2110:3322", "es": "Rompiste nuestro acuerdo."}
+{"key": "small/scene/ST2110#ST2110:2742", "es": "Entiendo. Venderemos estas piezas de robot a una chatarrería."}
+{"key": "small/scene/ST2110#ST2110:3308", "es": "¿Qué? ¿Estaba mintiendo?"}
+{"key": "small/scene/ST2110#ST2110:2743", "es": "Entiendo... Entonces les regalaremos estas piezas de robot a quienes las quieran."}
+{"key": "small/scene/ST2110#ST2110:2705", "es": "¡Oye! ¡¿Nos engañaste?!"}
+{"key": "small/scene/ST2110#ST2110:2988", "es": "Bueno... iremos a malvender estas piezas de robot en una chatarrería o algo así."}
+{"key": "small/scene/ST2110#ST2110:3264", "es": "¡Esperen, esperen! ¡Solo era una bromita!"}
+{"key": "small/scene/ST2110#ST2110:2417", "es": "Pero el asunto es que..."}
+{"key": "small/scene/ST2110#ST2110:2421", "es": "¿Pero?"}
 {"key": "small/scene/ST2110#ST2110:2342", "es": "¿?"}
+{"key": "small/scene/ST2110#ST2110:3332", "es": "¿Tiene más exigencias?"}
+{"key": "small/scene/ST2110#ST2110:3243", "es": "¿Hay más?"}
+{"key": "small/scene/ST2110#ST2110:2420", "es": "Pero... ¿pero qué?"}
+{"key": "small/scene/ST2110#ST2110:3296", "es": "¡¿Qué pasa, viejo?! ¡¿Todavía quieres algo?!"}
+{"key": "small/scene/ST2110#ST2110:3222", "es": "¡¡La fábrica está tan sucia que no me dan ganas de trabajar!!"}
+{"key": "small/scene/ST2110#ST2110:2734", "es": "Tengo un pequeño favor que pedirles. ¿Pueden ayudarme a limpiar la fábrica?"}
+{"key": "small/scene/ST2110#ST2110:2698", "es": "¿Ayudarte? ¡¿Nos vas a poner a trabajar más?!"}
+{"key": "small/scene/ST2110#ST2110:2697", "es": "¿Ayudarlo? ¿Qué quiere que hagamos?"}
+{"key": "small/scene/ST2110#ST2110:2478", "es": "¿Limpiar la fábrica? ¿Estaría bien que usara mi propio método?"}
+{"key": "small/scene/ST2110#ST2110:2479", "es": "¿Limpiar? No me molesta ayudar, si no te importa lo que pase."}
+{"key": "small/scene/ST2110#ST2110:2480", "es": "¿Limpiar? ¿Qué debo limpiar?"}
+{"key": "small/scene/ST2110#ST2110:2481", "es": "¡¿Limpiar?! ¡¿Qué diablos se supone que limpiemos?!"}
+{"key": "small/scene/ST2110#ST2110:3337", "es": "Ustedes tienen un Connection Gear, ¿no?"}
+{"key": "small/scene/ST2110#ST2110:3259", "es": "¡Usen el Complemento vaporizador para volar los trastos de la fábrica! ¡¡Pum, pum, pum!!"}
+{"key": "small/scene/ST2110#ST2110:2763", "es": "Si hacen eso por mí, no habrá quien detenga mi creatividad..."}
+{"key": "small/scene/ST2110#ST2110:2267", "es": "(Qué egocéntrico es...)\n"}
 {"key": "small/scene/ST2110#ST2110:2364", "es": "¡¡Muy bien!!"}
+{"key": "small/scene/ST2110#ST2110:2415", "es": "¡¡Pero a cambio, te vamos a exigir que cumplas tu promesa!!"}
+{"key": "small/scene/ST2110#ST2110:2265", "es": "(Es muy grosero...)\n"}
+{"key": "small/scene/ST2110#ST2110:2414", "es": "Pero a cambio, vamos a exigirle que cumpla su promesa."}
+{"key": "small/scene/ST2110#ST2110:3260", "es": "De acuerdo."}
+{"key": "small/scene/ST2110#ST2110:2416", "es": "Pero, por favor, asegúrese de no incumplir nuestro acuerdo."}
 {"key": "small/scene/ST2110#ST2110:3257", "es": "Entendido."}
+{"key": "small/scene/ST2110#ST2110:2413", "es": "Pero a cambio, cobraremos nuestra compensación."}
+{"key": "small/scene/ST2110#ST2110:3017", "es": "¡Por favor, cumpla su promesa!"}
+{"key": "small/scene/ST2110#ST2110:3286", "es": "Bueno, ¡supongo que no hay remedio!"}
+{"key": "small/scene/ST2110#ST2110:2419", "es": "¡Pero más te vale cumplir tu promesa!"}
+{"key": "small/scene/ST2110#ST2110:2984", "es": "¡¡Por supuesto!! ¡¡Las mentiras y el café demasiado dulce son las dos cosas que más odio!!"}
+{"key": "small/scene/ST2110#ST2110:2750", "es": "¡¡Transformaré las piezas de robot que trajeron en una recompensa especial!!"}
+{"key": "small/scene/ST2110#ST2110:2997", "es": "¿Eh? Este lugar parece más animado."}
+{"key": "small/scene/ST2110#ST2110:2715", "es": "Mmm. Este lugar parece algo más animado."}
+{"key": "small/scene/ST2110#ST2110:3241", "es": "Hay un ligero cambio en el entorno."}
+{"key": "small/scene/ST2110#ST2110:2720", "es": "¿Mmm? Todo parece más alegre de lo habitual."}
+{"key": "small/scene/ST2110#ST2110:2996", "es": "¿Eh? Algo parece diferente de lo habitual."}
+{"key": "small/scene/ST2110#ST2110:2721", "es": "¡¿Mmm?! ¡Hoy definitivamente está más animado!"}
+{"key": "small/scene/ST2110#ST2110:2629", "es": "¡¡Qué bien que se dieron cuenta!!"}
+{"key": "small/scene/ST2110#ST2110:2358", "es": "¡¡Resulta que ahora tengo un ayudante!!"}
+{"key": "small/scene/ST2110#ST2110:2369", "es": "¿Un ayudante?"}
+{"key": "small/scene/ST2110#ST2110:2368", "es": "¿Un ayudante...?"}
+{"key": "small/scene/ST2110#ST2110:2391", "es": "¿Ayudante?"}
+{"key": "small/scene/ST2110#ST2110:2392", "es": "¡¿Ayudante?!"}
+{"key": "small/scene/ST2110#ST2110:2381", "es": "¡¡Argh!! ¡¿No sabes lo que es un ayudante?!"}
+{"key": "small/scene/ST2110#ST2110:2367", "es": "¡¡Un ayudante es el símbolo de estatus de un científico genial!!"}
+{"key": "small/scene/ST2110#ST2110:3233", "es": "¡Por fin ha llegado la hora de dejar mi huella en el universo!"}
+{"key": "small/scene/ST2110#ST2110:2717", "es": "Mmm... ¿dejar tu huella...?"}
+{"key": "small/scene/ST2110#ST2110:2741", "es": "Ya veo. Dejar su huella en el universo..."}
+{"key": "small/scene/ST2110#ST2110:2958", "es": "¿Dejar su huella en el universo...?"}
+{"key": "small/scene/ST2110#ST2110:2711", "es": "Mmm, ¿dejar tu huella en el universo? Vaya, ¡qué ambicioso nos saliste!"}
+{"key": "small/scene/ST2110#ST2110:3298", "es": "¡¿Qué es esto?! ¡¿Qué actitud es esa?!"}
+{"key": "small/scene/ST2110#ST2110:3165", "es": "¿Y a qué vinieron hoy?"}
+{"key": "small/scene/ST2110#ST2110:2995", "es": "Ah, es cierto. ¡Encontramos más piezas de robot!"}
+{"key": "small/scene/ST2110#ST2110:2992", "es": "Ah, cierto. ¡Encontramos más piezas de robot!"}
+{"key": "small/scene/ST2110#ST2110:3276", "es": "Localizamos más piezas de robot."}
+{"key": "small/scene/ST2110#ST2110:3269", "es": "Trajimos más piezas de robot que encontramos."}
+{"key": "small/scene/ST2110#ST2110:2989", "es": "¡Ay! Se me olvidaba. ¡¡Volvimos a encontrar piezas de robot, así que las trajimos!!"}
+{"key": "small/scene/ST2110#ST2110:2990", "es": "¡Ah! ¡Es cierto! ¡¡Encontramos piezas de robot, así que las trajimos!!"}
+{"key": "small/scene/ST2110#ST2110:3288", "es": "Vaya, vaya... Ustedes son bastante buenos."}
+{"key": "small/scene/ST2110#ST2110:3278", "es": "¡Tenemos que mostrarle esto también al Ayudante Scott!"}
+{"key": "small/scene/ST2110#ST2110:2701", "es": "¡Oye! ¡¡Ayudante Scott!!"}
 {"key": "small/scene/ST2110#ST2110:2324", "es": "Ayudante Scott"}
+{"key": "small/scene/ST2110#ST2110:3319", "es": "Sí, ¿qué pasa, Profesor?"}
+{"key": "small/scene/ST2110#ST2110:3245", "es": "¡¡Estos son mis fieles subordinados, y por orden mía están reuniendo piezas de robot!!"}
+{"key": "small/scene/ST2110#ST2110:2780", "es": "¡Parece que hoy han traído una nueva pieza de robot!"}
+{"key": "small/scene/ST2110#ST2110:3312", "es": "¡Vaya! ¿Así que ustedes son los subordinados del profesor?"}
+{"key": "small/scene/ST2110#ST2110:2313", "es": "...Está bien, si así quiere llamarnos."}
+{"key": "small/scene/ST2110#ST2110:3162", "es": "¿Y cómo debo llamarte? ¿Puedo llamarte solo Scott?"}
+{"key": "small/scene/ST2110#ST2110:2320", "es": "...Dejémoslo así por ahora.\n"}
+{"key": "small/scene/ST2110#ST2110:3160", "es": "¿Y cómo debemos llamarlo? ¿Estaría bien solo Scott?"}
+{"key": "small/scene/ST2110#ST2110:2500", "es": "Actualmente, mi única comandante es Shion, pero, por favor, considérenos como tales para guardar las apariencias."}
+{"key": "small/scene/ST2110#ST2110:2425", "es": "Por cierto, ¿cuál es su nombre? Si no tiene un rango específico, me referiré a usted simplemente como Scott."}
+{"key": "small/scene/ST2110#ST2110:3281", "es": "Dejemos que el anciano diga lo que quiera."}
+{"key": "small/scene/ST2110#ST2110:3161", "es": "¿Y cómo te llamamos? ¿Está bien solo Scott?"}
+{"key": "small/scene/ST2110#ST2110:2730", "es": "No recuerdo haberme convertido en subordinada del profesor..."}
+{"key": "small/scene/ST2110#ST2110:3163", "es": "¿Y cómo debo llamarlo? ¿Está bien Scott?"}
+{"key": "small/scene/ST2110#ST2110:3225", "es": "Este tipo sí que dice lo que le da la gana."}
+{"key": "small/scene/ST2110#ST2110:3164", "es": "¿Y cómo debemos llamarte? ¿Está bien Scott?"}
+{"key": "small/scene/ST2110#ST2110:3317", "es": "Sí, por favor, llámenme como quieran."}
+{"key": "small/scene/ST2110#ST2110:2971", "es": "¡¡No!! ¡¡El Ayudante Scott es el Ayudante Scott!!"}
+{"key": "small/scene/ST2110#ST2110:2468", "es": "¡Llamar al Ayudante Scott solo Scott sería como llamarme a mí Profe o Pro!"}
+{"key": "small/scene/ST2110#ST2110:2374", "es": "¡¡Y como yo no soy ni Profe ni Pro, el Ayudante Scott es el Ayudante Scott!!"}
+{"key": "small/scene/ST2110#ST2110:3320", "es": "Sí, sí, está bien. Por cierto, ¿hoy también vas a modificarnos las piezas de robot?"}
+{"key": "small/scene/ST2110#ST2110:2759", "es": "Y-Ya veo. Por cierto, ¿hoy también nos va a modificar las piezas de robot?"}
+{"key": "small/scene/ST2110#ST2110:3210", "es": "Ese fue un argumento ilógico. No tiene sentido seguir discutiendo este asunto."}
+{"key": "small/scene/ST2110#ST2110:3271", "es": "Hoy vinimos a que se modifiquen más piezas de robot."}
+{"key": "small/scene/ST2110#ST2110:3244", "es": "No hay forma de razonar con este anciano."}
+{"key": "small/scene/ST2110#ST2110:3166", "es": "Entonces hoy también nos vas a modificar la pieza de robot, ¿correcto?"}
 {"key": "small/scene/ST2110#ST2110:2757", "es": "Perdón..."}
+{"key": "small/scene/ST2110#ST2110:2423", "es": "Por cierto, vinimos a que modificaran más piezas de robot."}
+{"key": "small/scene/ST2110#ST2110:2365", "es": "¡Está bien, está bien!"}
+{"key": "small/scene/ST2110#ST2110:3167", "es": "Entonces nos vas a modificar más piezas de robot, ¿no?"}
+{"key": "small/scene/ST2110#ST2110:3316", "es": "¡¡Sí!! ¡¡Así es!!"}
+{"key": "small/scene/ST2110#ST2110:3237", "es": "¡Entonces vamos! ¡¡Ayudante Scott!!"}
+{"key": "small/scene/ST2110#ST2110:3211", "es": "¡Eso fue la gota que derramó el vaso!"}
 {"key": "small/scene/ST2110#ST2110:2343", "es": "¡¿?!"}
+{"key": "small/scene/ST2110#ST2110:3303", "es": "¡¿Qué pasa?!"}
+{"key": "small/scene/ST2110#ST2110:2504", "es": "¡¿Pasó algo?!"}
+{"key": "small/scene/ST2110#ST2110:3242", "es": "Parece haber un alboroto. ¿Qué ocurrió?"}
+{"key": "small/scene/ST2110#ST2110:2795", "es": "Hay bastante escándalo aquí. ¿Pasa algo?"}
 {"key": "small/scene/ST2110#ST2110:2253", "es": "¡¡!!"}
 {"key": "small/scene/ST2110#ST2110:2503", "es": "¿Pasó algo?"}
+{"key": "small/scene/ST2110#ST2110:2695", "es": "¡Je, miren cómo se ponen! ¡¿Qué pasó?! ¿Quieren que les eche una mano yo también?"}
+{"key": "small/scene/ST2110#ST2110:3295", "es": "¡¿Que qué pasó?! ¡¡Es apenas un ayudante y se atreve a desafiarme a mí, el profesor!!"}
+{"key": "small/scene/ST2110#ST2110:2740", "es": "¡¡Dije lo que dije porque me preocupo por usted!!"}
+{"key": "small/scene/ST2110#ST2110:2703", "es": "¡Oigan! ¿Qué fue lo que pasó?"}
+{"key": "small/scene/ST2110#ST2110:2410", "es": "Cálmense los dos. ¡¡Por favor, cuéntennos qué pasó!!"}
+{"key": "small/scene/ST2110#ST2110:2777", "es": "Si explican la situación, quizá sea posible controlarla."}
+{"key": "small/scene/ST2110#ST2110:2411", "es": "¡Cálmense los dos! ¿Qué pasó?"}
+{"key": "small/scene/ST2110#ST2110:3018", "es": "¡¡Por favor, dejen de pelear!! ¿Pero qué está pasando?"}
+{"key": "small/scene/ST2110#ST2110:2593", "es": "¡Ya basta, los dos! ¿Qué diablos pasó?"}
+{"key": "small/scene/ST2110#ST2110:2388", "es": "¡Este Ayudante Scott ha olvidado su lugar como ayudante "}
+{"key": "small/scene/ST2110#ST2110:3395", "es": "y me está ordenando que deje de beber!"}
+{"key": "small/scene/ST2110#ST2110:3331", "es": "¡Ustedes hablen con él y ayúdenme a ponerlo en su lugar!"}
+{"key": "small/scene/ST2110#ST2110:2747", "es": "Yo lo admiraba, Profesor. Pero últimamente, ¡lo único que hace es beber todo el día!"}
+{"key": "small/scene/ST2110#ST2110:3333", "es": "¡¡No ha hecho ninguna investigación!!"}
+{"key": "small/scene/ST2110#ST2110:2319", "es": "...Definitivamente, el profesor está equivocado."}
+{"key": "small/scene/ST2110#ST2110:2315", "es": "...Creo que claramente el profesor es quien está equivocado."}
+{"key": "small/scene/ST2110#ST2110:3256", "es": "Dadas las circunstancias, hay un 82,256% de probabilidad de que la culpa sea del profesor."}
+{"key": "small/scene/ST2110#ST2110:2317", "es": "...Por donde se mire, ¿no es el profesor el culpable?"}
+{"key": "small/scene/ST2110#ST2110:2731", "es": "No conozco todos los detalles, pero por lo que he oído, me parece que la culpa es del profesor."}
+{"key": "small/scene/ST2110#ST2110:2708", "es": "¡Oye, oye! ¡Por donde se mire, aquí el culpable eres tú, viejo!"}
+{"key": "small/scene/ST2110#ST2110:3293", "es": "¡¿Qué?! ¿Tú le das la razón?"}
+{"key": "small/scene/ST2110#ST2110:2630", "es": "¡¡Grrr!! ¡¡Es culpa tuya por decir incoherencias, Ayudante Scott!!"}
+{"key": "small/scene/ST2110#ST2110:3339", "es": "¡¡Estúpido acusón!!"}
+{"key": "small/scene/ST2110#ST2110:3176", "es": "¿Estúpido? ¿Acaba de llamarme estúpido?"}
+{"key": "small/scene/ST2110#ST2110:2762", "es": "¡¡Si yo soy estúpido, entonces usted es estúpido al cuadrado!!"}
+{"key": "small/scene/ST2110#ST2110:3340", "es": "¡Profesor estúpido al cuadrado!"}
+{"key": "small/scene/ST2110#ST2110:2295", "es": "(Eh... los dos son bastante parecidos.)"}
+{"key": "small/scene/ST2110#ST2110:2261", "es": "(...)"}
+{"key": "small/scene/ST2110#ST2110:2294", "es": "(Esto es tan absurdo que no hay palabras.)"}
+{"key": "small/scene/ST2110#ST2110:2269", "es": "(No creo que eso ayude a la situación...)"}
+{"key": "small/scene/ST2110#ST2110:2298", "es": "(¡¿Qué?! ¡Su razonamiento no tiene ningún sentido!)"}
+{"key": "small/scene/ST2110#ST2110:2975", "es": "¡¡Ahora sí me enojé!! ¡¡Ahora estoy muy, muy enojado!!"}
+{"key": "small/scene/ST2110#ST2110:3343", "es": "¡¡Quedas despedido!!"}
+{"key": "small/scene/ST2110#ST2110:3213", "es": "¡Por mí está bien! ¡Estoy harto de ser su ayudante!"}
+{"key": "small/scene/ST2110#ST2110:3334", "es": "¡Vaya a disfrutar de su licor! Bueno, ¡¡con su permiso!!"}
+{"key": "small/scene/ST2110#ST2110:2986", "es": "Ay, ay... El Ayudante Scott se fue, Profesor. ¿Seguro que no quieres detenerlo?"}
+{"key": "small/scene/ST2110#ST2110:2389", "es": "El Ayudante Scott se fue. Quizá debió detenerlo."}
+{"key": "small/scene/ST2110#ST2110:2497", "es": "Considerando su importancia y la baja probabilidad de que regrese por su cuenta, le recomiendo que intente detenerlo."}
+{"key": "small/scene/ST2110#ST2110:2692", "es": "Se fue. ¿Seguro que no necesitas detenerlo?"}
+{"key": "small/scene/ST2110#ST2110:2390", "es": "El Ayudante Scott se fue. ¿No debería detenerlo?"}
+{"key": "small/scene/ST2110#ST2110:3255", "es": "Uy... ¡Ese chico se largó! ¿No deberías ir tras él?"}
+{"key": "small/scene/ST2110#ST2110:2836", "es": "¡Déjenlo en paz! ¡¡Ya volverá llorando!!"}
+{"key": "small/scene/ST2110#ST2110:2693", "es": "Me suplicará: «¡Profesor, por favor, perdóneme!». Pero lo más importante: hoy trajeron más piezas de robot, ¿no? ¡¡Me pondré a trabajar en ellas de inmediato!!"}
+{"key": "small/scene/ST2110#ST2110:3021", "es": "¡Profesor! ¡¡Por fin la conseguimos!! ¡¡La última pieza de robot!!"}
+{"key": "small/scene/ST2110#ST2110:3030", "es": "Profesor. Encontramos la última pieza de robot."}
+{"key": "small/scene/ST2110#ST2110:3031", "es": "Profesor. Hemos obtenido con éxito la última pieza de robot."}
+{"key": "small/scene/ST2110#ST2110:3027", "es": "Profesor, encontramos la última pieza de robot."}
+{"key": "small/scene/ST2110#ST2110:3023", "es": "¡Profesor! ¡¡Localizamos la última pieza de robot!!"}
+{"key": "small/scene/ST2110#ST2110:3002", "es": "¡Viejo! ¡¡Te trajimos la última pieza de robot!!"}
+{"key": "small/scene/ST2110#ST2110:3005", "es": "¡Oh! ¡Buen trabajo!"}
+{"key": "small/scene/ST2110#ST2110:2974", "es": "Ahora puedo completar el robot gigante que tanto he anhelado..."}
+{"key": "small/scene/ST2110#ST2110:2307", "es": "*Suspiro...*"}
+{"key": "small/scene/ST2110#ST2110:3330", "es": "No pareces muy alegre. ¿Es por lo que pasó con el Ayudante Scott?"}
+{"key": "small/scene/ST2110#ST2110:3329", "es": "No parece muy alegre. ¿Tiene algo que ver con el Ayudante Scott?"}
+{"key": "small/scene/ST2110#ST2110:2744", "es": "Percibo irregularidades en su onda beta. ¿Está preocupado por su ayudante?"}
+{"key": "small/scene/ST2110#ST2110:2712", "es": "Mmm, se te ve algo decaído. ¿Al final sí te preocupa ese joven?"}
+{"key": "small/scene/ST2110#ST2110:3028", "es": "Profesor, se ve bastante decaído. ¿Está preocupado por el Ayudante Scott?"}
+{"key": "small/scene/ST2110#ST2110:3304", "es": "¿Qué pasa, viejo? Estás muy callado."}
+{"key": "small/scene/ST2110#ST2110:3345", "es": "Todavía te preocupa ese chico, ¿verdad?"}
+{"key": "small/scene/ST2110#ST2110:3290", "es": "¡Qué! ¡¿De qué hablas?! ¡¡Ya me olvidé de ese ayudante malagradecido!!"}
+{"key": "small/scene/ST2110#ST2110:2964", "es": "¡Lo más importante: date prisa y entrega la última pieza de robot! ¡¡Completemos ese robot invencible con el que he soñado!!"}
+{"key": "small/scene/ST2110#ST2110:2714", "es": "Mmm. ¿Seguro que todo está bien?"}
+{"key": "small/scene/ST2110#ST2110:2713", "es": "Mmm. ¿Seguro que todo está bien?"}
+{"key": "small/scene/ST2110#ST2110:2838", "es": "Solo para confirmar su respuesta: ¿está seguro de que no desea iniciar la búsqueda del ayudante?"}
+{"key": "small/scene/ST2110#ST2110:2380", "es": "¿Seguro que no quieres buscar a ese joven?"}
+{"key": "small/scene/ST2110#ST2110:3033", "es": "Profesor... ¿De verdad está seguro de que no quiere buscar al Ayudante Scott?"}
+{"key": "small/scene/ST2110#ST2110:3328", "es": "No tienes que hacerte tanto el duro, ¿sabes?"}
+{"key": "small/scene/ST2110#ST2110:2489", "es": "Vamos, viejo, ¿de verdad te parece bien dejar solo a ese tipo?"}
+{"key": "small/scene/ST2110#ST2110:2775", "es": "¡No importa! ¡¡Vamos!! ¡¡Empecemos a trabajar!!"}
+{"key": "small/scene/ST2110#ST2110:3025", "es": "¡¡Profesor!! ¡¡Trajimos de vuelta al Ayudante Scott!!"}
+{"key": "small/scene/ST2110#ST2110:3325", "es": "Puedes cumplir tu sueño con él aquí, ¿verdad?"}
+{"key": "small/scene/ST2110#ST2110:3029", "es": "Profesor. ¡¡Encontramos al Ayudante Scott!!"}
+{"key": "small/scene/ST2110#ST2110:2905", "es": "¡¡Apresurémonos a cumplir su sueño!!"}
+{"key": "small/scene/ST2110#ST2110:3275", "es": "Hemos encontrado e inmovilizado al objetivo."}
+{"key": "small/scene/ST2110#ST2110:3268", "es": "¡Trajimos de vuelta a la persona que estabas esperando!"}
+{"key": "small/scene/ST2110#ST2110:3020", "es": "¡Profesor! Trajimos de vuelta al Ayudante Scott."}
+{"key": "small/scene/ST2110#ST2110:2976", "es": "Ahora puede cumplir su sueño, ¿verdad?"}
+{"key": "small/scene/ST2110#ST2110:3003", "es": "¡Viejo! ¡¡Trajimos a tu ayudante!!"}
+{"key": "small/scene/ST2110#ST2110:2904", "es": "¡Apurémonos a construir el robot gigante!"}
+{"key": "small/scene/ST2110#ST2110:3032", "es": "Profesor...\n"}
+{"key": "small/scene/ST2110#ST2110:2686", "es": "¡Ja! ¡¡Qué ganas de meterse en lo que no les importa!!"}
+{"key": "small/scene/ST2110#ST2110:3306", "es": "¿Qué? ¡No me parece justo que digas eso!"}
+{"key": "small/scene/ST2110#ST2110:2312", "es": "...Y yo que esperaba que se alegrara. Qué lástima."}
+{"key": "small/scene/ST2110#ST2110:2779", "es": "Parece que sería mejor soltarlo."}
+{"key": "small/scene/ST2110#ST2110:3215", "es": "Qué palabras tan duras."}
+{"key": "small/scene/ST2110#ST2110:2766", "es": "Si quieres, podríamos simplemente llevarlo de vuelta con nosotros a la Fundación."}
+{"key": "small/scene/ST2110#ST2110:3151", "es": "Que lo diga así..."}
+{"key": "small/scene/ST2110#ST2110:3454", "es": "me pone un poco triste."}
+{"key": "small/scene/ST2110#ST2110:2704", "es": "¡Oye! ¡Eso ya es pasarse un poco!"}
+{"key": "small/scene/ST2110#ST2110:3289", "es": "¡Bueno, como sea! Ven, Ayudante Scott. ¡Ocupa tu puesto, rápido!"}
+{"key": "small/scene/ST2110#ST2110:3274", "es": "¡¡Tenemos por delante un gran trabajo, de esos que solo se hacen una vez en la vida!!"}
+{"key": "small/scene/ST2110#ST2110:3262", "es": "E-Espera un momento. Eso no es justo para el Ayudante Scott."}
+{"key": "small/scene/ST2110#ST2110:2488", "es": "¡¡Por favor!! Eso no es justo para el Ayudante Scott."}
+{"key": "small/scene/ST2110#ST2110:2767", "es": "En este caso, no percibo ninguna necesidad de que el Ayudante Scott coopere con el profesor."}
+{"key": "small/scene/ST2110#ST2110:2371", "es": "Qué anciano sumamente grosero. ¿Todavía le vas a exigir cosas al Ayudante Scott?"}
+{"key": "small/scene/ST2110#ST2110:3216", "es": "Qué horrible. ¡Pensé que el profesor era una persona más amable!"}
+{"key": "small/scene/ST2110#ST2110:2506", "es": "¡No te creas tanto, viejo!"}
 {"key": "small/scene/ST2110#ST2110:2344", "es": "¿¿??"}
 {"key": "small/scene/ST2110#ST2110:3263", "es": "¡¡Espera un momento!!"}
 {"key": "small/scene/ST2110#ST2110:2328", "es": "King"}
