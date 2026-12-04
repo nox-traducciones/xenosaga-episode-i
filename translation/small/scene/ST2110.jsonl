@@ -373,7 +373,161 @@
 {"key": "small/scene/ST2110#ST2110:2371", "es": "Qué anciano sumamente grosero. ¿Todavía le vas a exigir cosas al Ayudante Scott?"}
 {"key": "small/scene/ST2110#ST2110:3216", "es": "Qué horrible. ¡Pensé que el profesor era una persona más amable!"}
 {"key": "small/scene/ST2110#ST2110:2506", "es": "¡No te creas tanto, viejo!"}
+{"key": "small/scene/ST2110#ST2110:3318", "es": "¡Sí, señor! ¡¡Recibido, Profesor!!"}
+{"key": "small/scene/ST2110#ST2110:2375", "es": "Y tú..."}
 {"key": "small/scene/ST2110#ST2110:2344", "es": "¿¿??"}
+{"key": "small/scene/ST2110#ST2110:2311", "es": "¿...?"}
+{"key": "small/scene/ST2110#ST2110:2316", "es": "...Me alegra que hayas vuelto."}
+{"key": "small/scene/ST2110#ST2110:2903", "es": "¡¡Vamos, Ayudante Scott!! ¡Inicia la transformación!"}
+{"key": "small/scene/ST2110#ST2110:2301", "es": "(Te hiciste todo un hombre en el poco tiempo que dejé de verte.)"}
+{"key": "small/scene/ST2110#ST2110:2293", "es": "(Esta Academia estará segura en manos del Ayudante Scott.)"}
+{"key": "small/scene/ST2110#ST2110:3001", "es": "¡¡Okey, Profesor!! ¡Activando transformación!"}
+{"key": "small/scene/ST2110#ST2110:2291", "es": "(Profesor, usted definitivamente es lo máximo.)"}
+{"key": "small/scene/ST2110#ST2110:2300", "es": "(¡Cuando usted más brilla es cuando construye robots!)"}
+{"key": "small/scene/ST2110#ST2110:2408", "es": "¡¡Contemplen!! Amor, valor, justicia, victoria, amistad, esfuerzo..."}
+{"key": "small/scene/ST2110#ST2110:3232", "es": "¡¡El símbolo de todas esas cosas, unido e invencible, la justicia absoluta, el «Erde Káiser»!!"}
+{"key": "small/scene/ST2110#ST2110:2991", "es": "¡Ah, solo para que lo sepan, el Erde Káiser es un Éter que solo Shion puede usar! ¡¡Ténganlo muy presente!!"}
+{"key": "small/scene/ST2110#ST2110:3236", "es": "¡¡Entonces, allá vamos!! ¡¡Inicia la transformación!!"}
+{"key": "small/scene/ST2110#ST2110:3253", "es": "¡¡Esas son las piezas de robot que trajeron!!"}
+{"key": "small/scene/ST2110#ST2110:3000", "es": "¡¡Okey!! ¡¡Activando transformación!!"}
+{"key": "small/scene/ST2110#ST2110:2725", "es": "¡¿Qué les parece?! ¡¡La superarma «Throni Blade» está terminada!!"}
+{"key": "small/scene/ST2110#ST2110:3282", "es": "¡Vamos a configurar esto como un Éter para Shion! ¡¡Invóquenlo durante un combate y harán volar a los enemigos!!"}
+{"key": "small/scene/ST2110#ST2110:2723", "es": "¡¿Qué les parece?! ¡¡El «Dominion Tank» está terminado!!"}
+{"key": "small/scene/ST2110#ST2110:2724", "es": "¡¿Qué les parece?! ¡¡La superarma «Seraphim Bird» está terminada!!"}
+{"key": "small/scene/ST2110#ST2110:3283", "es": "¡Vamos a configurar esto como una técnica etérica para Shion! ¡¡Invóquenlo durante un combate y harán volar a los enemigos!!"}
+{"key": "small/scene/ST2110#ST2110:2722", "es": "¡¿Qué les parece?! ¡¡El «Kelbim Dragon», una parte esencial del robot gigante, está terminado!!"}
+{"key": "small/scene/ST2110#ST2110:2837", "es": "¡Recuerden que el «Kelbim Dragon» es una pieza de unión del robot gigante, así que, por desgracia, no podrán invocarlo durante los combates!"}
+{"key": "small/scene/ST2110#ST2110:3557", "es": "♪Cuando en el campo de batalla se alce una llama, los de corazón malvado sin duda se desvanecerán en un instante..."}
+{"key": "small/scene/ST2110#ST2110:3231", "es": "¡¡El vendaval de acero que desgarra el espacio-tiempo, el «Throni Blade»!!"}
+{"key": "small/scene/ST2110#ST2110:3154", "es": "¿Ver otros mecas desarrollados?\n"}
+{"key": "small/scene/ST2110#ST2110:3555", "es": "♪Espíritus de dos colores que moran en el cuerpo de acero. ¡¡La justicia y el valor abaten al enemigo!!"}
+{"key": "small/scene/ST2110#ST2110:3223", "es": "¡¡El relámpago dorado que sacude la tierra, el «Dominion Tank»!!"}
+{"key": "small/scene/ST2110#ST2110:3554", "es": "♪Esperanza y paz, juradas por toda la eternidad. ¡¡Si alguien se atreve a mancillarlas, aparecerá a la velocidad de la luz para erradicar el mal!!"}
+{"key": "small/scene/ST2110#ST2110:3220", "es": "¡¡El ala sónica arrolladora, el «Seraphim Bird», ya está aquí!!"}
+{"key": "small/scene/ST2110#ST2110:3556", "es": "♪¡No hay tiempo para lágrimas! Lo que queremos es la sonrisa de los niños. ¡¡Recupera, recupera, recupera nuestra madre Tierra!!"}
+{"key": "small/scene/ST2110#ST2110:3224", "es": "¡¡El guardián de las eras, el «Kelbim Dragon»!!"}
+{"key": "small/scene/ST2110#ST2110:3553", "es": "♪¡¡Golpéalos con nuestro ardiente espíritu de lucha!! ¡¡Combate con el poder de la amistad!! ¡¡La fuerza es tu compañera!! ¡¡Avanza hacia el futuro con tu gran corazón!!"}
+{"key": "small/scene/ST2110#ST2110:2772", "es": "¡¡Invencible, indestructible, «Erde Káiser»!!"}
+{"key": "small/scene/ST2110#ST2110:2348", "es": "Una consola envejecida por el tiempo. Es un modelo bastante antiguo y no parece que se haya usado en mucho tiempo."}
+{"key": "small/scene/ST2110#ST2110:2323", "es": "Voz del Ayudante Scott"}
+{"key": "small/scene/ST2110#ST2110:2753", "es": "¡Le daré mantenimiento para la próxima vez que nos visiten!"}
+{"key": "small/scene/ST2110#ST2110:3393", "es": "[Selección suprema del Profesor]\n"}
+{"key": "small/scene/ST2110#ST2110:2254", "es": "«Erde Káiser»"}
+{"key": "small/scene/ST2110#ST2110:3311", "es": "Cuando la computadora madre de la Academia de Robots Kukai detecta que alguien de corazón justo está en peligro, los cuatro mecas, «Throni Blade», «Dominion Tank», «Seraphim Bird» y «Kelbim Dragon», son transportados al campo de batalla desde el laboratorio del profesor y el Ayudante Scott, y llegan al combate como un solo robot gigante."}
+{"key": "small/scene/ST2110#ST2110:3209", "es": "¡¡Ese es el «Erde Káiser»!!"}
+{"key": "small/scene/ST2110#ST2110:3234", "es": "El tiempo que tardan los mecas en llegar al combate es de 0,04 nanosegundos."}
+{"key": "small/scene/ST2110#ST2110:3324", "es": "¡¡El proceso de transporte se puede comprobar durante el combate!!"}
+{"key": "small/scene/ST2110#ST2110:3392", "es": "[Selección suprema del Profesor]"}
+{"key": "small/scene/ST2110#ST2110:2255", "es": "«Erde Káiser» (dibujo conceptual del modelo completo)\n"}
+{"key": "small/scene/ST2110#ST2110:2781", "es": "Parece ser una colaboración entre el Ayudante Scott y el profesor. Su fuente de energía es, al parecer... los corazones bondadosos."}
+{"key": "small/scene/ST2110#ST2110:3390", "es": "[La mejor selección del Profesor]\n"}
+{"key": "small/scene/ST2110#ST2110:3011", "es": "Parte 1"}
+{"key": "small/scene/ST2110#ST2110:2773", "es": "Iron Man Unidad B-8 (1/1)\n"}
+{"key": "small/scene/ST2110#ST2110:2791", "es": "¡¡Es un tipo antiguo de meca,\n"}
+{"key": "small/scene/ST2110#ST2110:3507", "es": "así que no funciona sin control remoto!!"}
+{"key": "small/scene/ST2110#ST2110:2331", "es": "Voz del Profesor"}
+{"key": "small/scene/ST2110#ST2110:3552", "es": "♪¡¡B ocho, B ocho, Unidad B-8!!♪\n"}
+{"key": "small/scene/ST2110#ST2110:3344", "es": "¿Vas a pilotear la Unidad B-8?"}
+{"key": "small/scene/ST2110#ST2110:3254", "es": "¡¡El combate de hoy terminó!!"}
+{"key": "small/scene/ST2110#ST2110:2782", "es": "Debería funcionar con algunas reparaciones."}
+{"key": "small/scene/ST2110#ST2110:3228", "es": "La palanca del control remoto de la Unidad B-8\n"}
+{"key": "small/scene/ST2110#ST2110:3443", "es": "está oxidada y no se mueve."}
+{"key": "small/scene/ST2110#ST2110:3012", "es": "Parte 2"}
+{"key": "small/scene/ST2110#ST2110:2891", "es": "¡¡Káiser GO!! (1/2)"}
+{"key": "small/scene/ST2110#ST2110:3523", "es": "¡¿El ¡¡Káiser GO!! también?!"}
+{"key": "small/scene/ST2110#ST2110:2700", "es": "¡¡Allá vaaaamos!!\n"}
+{"key": "small/scene/ST2110#ST2110:2889", "es": "¡Káiseeeer, taladrooooo!"}
+{"key": "small/scene/ST2110#ST2110:2888", "es": "¡¡Káiseeeer, peeeechooo!!"}
+{"key": "small/scene/ST2110#ST2110:2890", "es": "¡¡Káiseeeer, pinzaaaas!!"}
+{"key": "small/scene/ST2110#ST2110:2893", "es": "¡¡Káiser, puñetaaaazo!!"}
+{"key": "small/scene/ST2110#ST2110:3389", "es": "[La mejor selección del Profesor]\n"}
+{"key": "small/scene/ST2110#ST2110:3218", "es": "¡¡Káiser GO!!\n"}
+{"key": "small/scene/ST2110#ST2110:3442", "es": "¡¡Está descansando!!"}
+{"key": "small/scene/ST2110#ST2110:2892", "es": "¡¡Káiser GO!! (1/2)\n"}
+{"key": "small/scene/ST2110#ST2110:3013", "es": "Parte 3"}
+{"key": "small/scene/ST2110#ST2110:3042", "es": "Rising Sun (1/2)"}
+{"key": "small/scene/ST2110#ST2110:2409", "es": "¡¡Cree en el Rising Sun!!\n"}
+{"key": "small/scene/ST2110#ST2110:3235", "es": "¡¡Ha llegado la hora del despertar!!\n"}
+{"key": "small/scene/ST2110#ST2110:2379", "es": "¿Vas a desplegar el Rising Sun en un combate real?"}
+{"key": "small/scene/ST2110#ST2110:2334", "es": "Voz del Profesor que por alguna razón suena femenina"}
+{"key": "small/scene/ST2110#ST2110:3026", "es": "Profesor, ¿me oyes?\n"}
+{"key": "small/scene/ST2110#ST2110:2603", "es": "¡¡El mal se acerca!!\n"}
+{"key": "small/scene/ST2110#ST2110:2628", "es": "¡¡Buena suerte!!"}
+{"key": "small/scene/ST2110#ST2110:3084", "es": "¡¡Recibido!!"}
+{"key": "small/scene/ST2110#ST2110:2699", "es": "¡¡Allá va el Rising Sun!!"}
+{"key": "small/scene/ST2110#ST2110:3044", "es": "Rising Sun, retirándose del combate."}
+{"key": "small/scene/ST2110#ST2110:3043", "es": "Rising Sun (1/2)\n"}
+{"key": "small/scene/ST2110#ST2110:3014", "es": "Parte 4"}
+{"key": "small/scene/ST2110#ST2110:2589", "es": "Element DX (1/3)"}
+{"key": "small/scene/ST2110#ST2110:3266", "es": "Ahora quieren pilotearlo, ¿verdad?"}
+{"key": "small/scene/ST2110#ST2110:3183", "es": "Espada de la justicia,\n"}
+{"key": "small/scene/ST2110#ST2110:3398", "es": "¡¡hoja del relámpago!!"}
+{"key": "small/scene/ST2110#ST2110:3040", "es": "Llamas al rojo vivo,\n"}
+{"key": "small/scene/ST2110#ST2110:3434", "es": "¡¡ala de fuego!!"}
+{"key": "small/scene/ST2110#ST2110:3169", "es": "Arroyo cristalino y sereno,\n"}
+{"key": "small/scene/ST2110#ST2110:3440", "es": "¡¡agua sanadora!!"}
+{"key": "small/scene/ST2110#ST2110:2778", "es": "Puede que sea solo una impresión mía,"}
+{"key": "small/scene/ST2110#ST2110:3400", "es": "pero ¡¡parece que el HP y el EP\n"}
+{"key": "small/scene/ST2110#ST2110:3397", "es": "se han recuperado!!"}
+{"key": "small/scene/ST2110#ST2110:2792", "es": "Está descansando para mañana."}
+{"key": "small/scene/ST2110#ST2110:2590", "es": "Element DX (1/3)\n"}
+{"key": "small/scene/ST2110#ST2110:2347", "es": "¡¡El sueño de todo hombre es un robot gigante!!"}
+{"key": "small/scene/ST2110#ST2110:3341", "es": "¡¿Entienden?! ¡¡Algunas piezas de robot no sirven de nada por sí solas!!"}
+{"key": "small/scene/ST2110#ST2110:2764", "es": "¡Si encuentran piezas de robot en alguna parte, me ayudaría que volvieran aquí cada vez!"}
+{"key": "small/scene/ST2110#ST2110:2793", "es": "Es solo que no me dan ganas de trabajar cuando estoy en un lugar sucio."}
+{"key": "small/scene/ST2110#ST2110:2469", "es": "¿No pueden limpiarlo un poco más?"}
+{"key": "small/scene/ST2110#ST2110:3015", "es": "¡¡Uf!! ¡¡Ya me están dando ganas de trabajar!!"}
+{"key": "small/scene/ST2110#ST2110:2482", "es": "¡Casi! ¡Caaasi! ¡¡Si este lugar estuviera un poco más limpio, encendería mi creatividad!!"}
+{"key": "small/scene/ST2110#ST2110:2627", "es": "¡Buen trabajo, muchachos! ¡¡Ahora puedo concentrarme en mi investigación!!"}
+{"key": "small/scene/ST2110#ST2110:2427", "es": "Por cierto, ustedes sí que tienen mucho tiempo libre."}
+{"key": "small/scene/ST2110#ST2110:2615", "es": "¡Por fin, el primer paso hacia nuestro sueño! ¡Voy a hacerlo! ¡Voy a hacerlo!"}
+{"key": "small/scene/ST2110#ST2110:2706", "es": "¡¡Oigan!! ¡¿Adónde van?! ¡Todavía no terminan de limpiar!"}
+{"key": "small/scene/ST2110#ST2110:3300", "es": "¡¿Y ahora qué?! ¡¿No quieren la recompensa especial?!"}
+{"key": "small/scene/ST2110#ST2110:2718", "es": "Mmm... ¿Dónde podrán estar las demás piezas de robot?"}
+{"key": "small/scene/ST2110#ST2110:3310", "es": "¡¡Cuando pienso en reunirlas todas, mi corazón canta!!"}
+{"key": "small/scene/ST2110#ST2110:3267", "es": "¡Avanzamos a paso firme hacia nuestra ambición! ¡Ah! ¿¿Seré un viejo codicioso??"}
+{"key": "small/scene/ST2110#ST2110:3309", "es": "Cuando tenga tiempo, pienso reparar los otros robots en los que ha estado trabajando el profesor."}
+{"key": "small/scene/ST2110#ST2110:3230", "es": "El profesor es un científico maravilloso, pero le gusta demasiado la botella. Pero todos tenemos defectos, ¿no?"}
+{"key": "small/scene/ST2110#ST2110:2728", "es": "¡Puedo hacer cualquier cosa yo solo! Siempre he podido. ¡¡No necesito al Ayudante Scott!!"}
+{"key": "small/scene/ST2110#ST2110:3004", "es": "Solo quedan unas pocas piezas de robot..."}
+{"key": "small/scene/ST2110#ST2110:2754", "es": "¡¡Me las arreglaré, incluso sin el Ayudante Scott!!"}
+{"key": "small/scene/ST2110#ST2110:2980", "es": "¡¡Con esto ya deberían estar todas las piezas de robot!!"}
+{"key": "small/scene/ST2110#ST2110:2622", "es": "Amistad y justicia. Yo sabía que la una nunca podría separarse de la otra."}
+{"key": "small/scene/ST2110#ST2110:2739", "es": "Le dije cosas feas al Ayudante Scott. ¿Qué estará haciendo ahora?"}
+{"key": "small/scene/ST2110#ST2110:3221", "es": "¿Que la fábrica está llena de trastos otra vez? Desde que se fue el Ayudante Scott, no me han dado ganas de limpiar."}
 {"key": "small/scene/ST2110#ST2110:3263", "es": "¡¡Espera un momento!!"}
+{"key": "small/scene/ST2110#ST2110:3287", "es": "¡¡Bueno, bueno, ahora que por fin están aquí los seis tipos de piezas de robot, me pondré a terminar el robot gigante!!"}
+{"key": "small/scene/ST2110#ST2110:2760", "es": "Si el Ayudante Scott no me hubiera desafiado, habría presenciado este momento histórico."}
+{"key": "small/scene/ST2110#ST2110:2987", "es": "¡¡En fin!! ¡¡Me olvidaré de él y empezaré!!"}
+{"key": "small/scene/ST2110#ST2110:2977", "es": "¡Ahora, miren bien! ¡Activando transformación!"}
+{"key": "small/scene/ST2110#ST2110:3291", "es": "¿Eh?"}
+{"key": "small/scene/ST2110#ST2110:3307", "es": "¿Qué? ¿Qué? ¿Qué?"}
+{"key": "small/scene/ST2110#ST2110:2314", "es": "...Lo sabía. Sabía que esto pasaría."}
+{"key": "small/scene/ST2110#ST2110:3229", "es": "¡¡Lo más importante para crear un robot gigante es el poder de la amistad!!"}
+{"key": "small/scene/ST2110#ST2110:2359", "es": "Después de pelear tanto con el Ayudante Scott, no soy digno de crear un robot gigante."}
+{"key": "small/scene/ST2110#ST2110:2902", "es": "¡Vamos, Ayudante Scott! ¡¡Inicia la transformación!!"}
+{"key": "small/scene/ST2110#ST2110:3294", "es": "¡¿Qué les parece?! ¡¡La encarnación de mi sueño!!"}
+{"key": "small/scene/ST2110#ST2110:3217", "es": "¡¡El Erde Káiser nunca perderá!!"}
+{"key": "small/scene/ST2110#ST2110:2694", "es": "¡¡Je, je, je, mis ambiciones no tienen fin!!"}
+{"key": "small/scene/ST2110#ST2110:2755", "es": "¡¡Voy a empezar a desarrollar el próximo robot gigante de inmediato!!"}
+{"key": "small/scene/ST2110#ST2110:2346", "es": "¡¡Pasaron muchas cosas entre el profesor y yo, pero al final él es un gran científico!!"}
+{"key": "small/scene/ST2110#ST2110:2751", "es": "¡¡Seguiré trabajando para él!!"}
+{"key": "small/scene/ST2110#ST2110:2761", "es": "Aunque, si pudiera decir solo una cosa, me gustaría que bebiera un poco menos."}
+{"key": "small/scene/ST2110#ST2110:2994", "es": "¡¡Ah, es cierto!! ¡Olvidé contarles sobre la consola central! ¡¡La arreglé, así que pueden usarla para ver los robots terminados!!"}
+{"key": "small/scene/ST2110#ST2110:3323", "es": "También pueden ver la letra de las canciones que el profesor compuso en vela toda la noche."}
+{"key": "small/scene/ST2110#ST2110:2993", "es": "¡¡Ah, es cierto!! ¡¡Olvidé contarles sobre la [Colección suprema del Profesor]!! ¡¡Les daré a los robots el mantenimiento debido para la próxima vez que vengan!!"}
+{"key": "small/scene/ST2110#ST2110:2373", "es": "¡Y una cosa más! ¡¡Preparé la consola central para que puedan ver en ella las piezas de robot que se han hecho hasta ahora!!"}
+{"key": "small/scene/ST2110#ST2110:3292", "es": "¡¿Eh?! ¿Qué? Ah, son ustedes. La última vez fue... bueno, ya saben. ¡Me vieron en un mal momento!"}
+{"key": "small/scene/ST2110#ST2110:2794", "es": "No es exactamente para devolverles el favor, pero escuché que esta fábrica los está ayudando con todo lo que necesitan, así que decidí ayudar yo también. ¡¡Por eso estoy aquí!!"}
 {"key": "small/scene/ST2110#ST2110:2328", "es": "King"}
+{"key": "small/scene/ST2110#ST2110:2735", "es": "Escuché que en este lugar andan trasteando con máquinas interesantes, así que pasé a ver..."}
+{"key": "small/scene/ST2110#ST2110:2786", "es": "¡¡Vaya que me sorprendió!!"}
+{"key": "small/scene/ST2110#ST2110:2765", "es": "¡¡Si uno tiene la habilidad para dar mantenimiento a estas máquinas, podría construir la máquina que quisiera!!"}
+{"key": "small/scene/ST2110#ST2110:2702", "es": "¡Oigan! ¡¡Voy a quedarme aquí un tiempo para robarle al viejo sus técnicas de ajuste!!"}
+{"key": "small/scene/ST2110#ST2110:2325", "es": "Callahan"}
+{"key": "small/scene/ST2110#ST2110:3227", "es": "Los miembros más jóvenes de la pandilla me preguntaron si quería trabajar en seguridad en el Durandal, pero... siento que me va mejor quedarme aquí a trastear con máquinas."}
+{"key": "small/scene/ST2110#ST2110:2378", "es": "¿Les va bien a los miembros más jóvenes de la pandilla?"}
+{"key": "small/scene/ST2110#ST2110:2774", "es": "Me trae recuerdos de cuando volaba por las autopistas de la Fundación en mi máquina..."}
+{"key": "small/scene/ST2110#ST2110:2738", "es": "Sin querer me enteré de la devoción del Ayudante Scott por el robot gigante."}
+{"key": "small/scene/ST2110#ST2110:2372", "es": "Y eso me hizo querer ayudar al Ayudante Scott."}
 {"key": "small/scene/ST2110#ST2110:3315", "es": "Sí\nNo"}
