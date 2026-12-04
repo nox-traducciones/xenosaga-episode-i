@@ -2,7 +2,13 @@
 {"key": "small/scene/ST1861#ST1861:0496", "es": "Por favor, ingrese el destino."}
 {"key": "small/scene/ST1861#ST1861:0460", "es": "Rumbo al parque."}
 {"key": "small/scene/ST1861#ST1861:0459", "es": "Rumbo a la zona de aislamiento."}
+{"key": "small/scene/ST1861#ST1861:0458", "es": "Rumbo al muelle."}
 {"key": "small/scene/ST1861#ST1861:0461", "es": "Rumbo a la zona residencial."}
 {"key": "small/scene/ST1861#ST1861:0457", "es": "Rumbo al puente."}
 {"key": "small/scene/ST1861#ST1861:0432", "es": "Se canceló el ingreso de destino."}
+{"key": "small/scene/ST1861#ST1861:0504", "es": "Alerta de seguridad nivel AAA.\n"}
+{"key": "small/scene/ST1861#ST1861:0446", "es": "Prohibido el paso a partir de este punto."}
 {"key": "small/scene/ST1861#ST1861:0464", "es": "Está cerrado con llave."}
+{"key": "small/scene/ST1861#ST1861:0511", "es": "Usaste la /[color(0x329bbe)]Llave de la armería/[color(0x808080)]."}
+{"key": "small/scene/ST1861#ST1861:0389", "es": "'Estación del Hangar'"}
+{"key": "small/scene/ST1861#ST1861:0494", "es": "Parque\nZona de Aislamiento\nMuelle\nZona Residencial\nPuente\nCancelar"}

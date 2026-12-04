@@ -2,9 +2,34 @@
 {"key": "small/scene/ST1862#ST1862:0616", "es": "Por favor, ingrese el destino."}
 {"key": "small/scene/ST1862#ST1862:0563", "es": "Rumbo al parque."}
 {"key": "small/scene/ST1862#ST1862:0562", "es": "Rumbo a la zona de aislamiento."}
+{"key": "small/scene/ST1862#ST1862:0561", "es": "Rumbo al muelle."}
 {"key": "small/scene/ST1862#ST1862:0564", "es": "Rumbo a la zona residencial."}
 {"key": "small/scene/ST1862#ST1862:0560", "es": "Rumbo al puente."}
 {"key": "small/scene/ST1862#ST1862:0526", "es": "Se canceló el ingreso de destino."}
+{"key": "small/scene/ST1862#ST1862:0525", "es": "¡Ay, joven amo! Por favor, trate este A.G.W.S. con un poco más de cuidado."}
+{"key": "small/scene/ST1862#ST1862:0649", "es": "¡¡No podemos seguir arreglándolo si lo vuelve a romper justo después de que lo reparamos!!"}
+{"key": "small/scene/ST1862#ST1862:0617", "es": "¡¡Por favor, póngase en nuestro lugar!!"}
+{"key": "small/scene/ST1862#ST1862:0524", "es": "¡Argh! El joven amo sí que es brusco pilotando. Su A.G.W.S. de última generación ya se está cayendo a pedazos."}
+{"key": "small/scene/ST1862#ST1862:0523", "es": "Y para colmo, exige que se repare meticulosamente, y siempre lo quiere de inmediato."}
+{"key": "small/scene/ST1862#ST1862:0607", "es": "Ah, ¿va a salir otra vez, joven amo? Entonces, por favor, use otro A.G.W.S."}
+{"key": "small/scene/ST1862#ST1862:0656", "es": "¡Su A.G.W.S. todavía no está en condiciones de usarse!"}
+{"key": "small/scene/ST1862#ST1862:0652", "es": "Cuando el joven amo usa un A.G.W.S., casi siempre se trata de una investigación peligrosa."}
+{"key": "small/scene/ST1862#ST1862:0628", "es": "Así que quienes le damos mantenimiento tenemos que poner el alma en ello."}
+{"key": "small/scene/ST1862#ST1862:0565", "es": "¡Hola, señor! ¡Nadie ha entrado en la armería durante mi guardia!"}
+{"key": "small/scene/ST1862#ST1862:0606", "es": "Ah, ¿joven amo? ¡No puede! No puede llevarse las armas así como así..."}
+{"key": "small/scene/ST1862#ST1862:0568", "es": "¡Es que siempre soy yo el que se mete en problemas!"}
+{"key": "small/scene/ST1862#ST1862:0566", "es": "¡Oigan! ¡¡Largo de aquí!!"}
+{"key": "small/scene/ST1862#ST1862:0641", "es": "¡¡Ahí dentro hay todo tipo de armas peligrosas!!"}
+{"key": "small/scene/ST1862#ST1862:0655", "es": "¡¡Más vale que no se acerquen aquí si no quieren salir lastimados!!"}
+{"key": "small/scene/ST1862#ST1862:0651", "es": "¿Qué pasa?\n"}
+{"key": "small/scene/ST1862#ST1862:0642", "es": "Esta es la armería. Este lugar no es asunto de los invitados."}
 {"key": "small/scene/ST1862#ST1862:0570", "es": "Está cerrado con llave."}
+{"key": "small/scene/ST1862#ST1862:0648", "es": "Usaste la /[color(0x329bbe)]Llave de la armería/[color(0x808080)]."}
+{"key": "small/scene/ST1862#ST1862:0599", "es": "Vaya, ¿por qué se meten en tiroteos una y otra vez?"}
+{"key": "small/scene/ST1862#ST1862:0650", "es": "Así no damos abasto con el mantenimiento."}
+{"key": "small/scene/ST1862#ST1862:0580", "es": "¡Joven amo! ¡Por fin logramos reparar su A.G.W.S.!"}
 {"key": "small/scene/ST1862#ST1862:0518", "es": "Temp Person"}
+{"key": "small/scene/ST1862#ST1862:0653", "es": "Estás frente a Kukai. 【temp】"}
 {"key": "small/scene/ST1862#ST1862:0654", "es": "Estás frente a Song of Nephilim. 【temp】"}
+{"key": "small/scene/ST1862#ST1862:0476", "es": "'Estación del Hangar'"}
+{"key": "small/scene/ST1862#ST1862:0614", "es": "Parque\nZona de Aislamiento\nMuelle\nZona Residencial\nPuente\nCancelar"}

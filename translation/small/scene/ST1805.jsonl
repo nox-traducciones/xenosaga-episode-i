@@ -1,10 +1,17 @@
 {"key": "small/scene/ST1805#ST1805$Mapunits:0152", "es": "Muelle"}
+{"key": "small/scene/ST1805#ST1805:0736", "es": "Actualmente, esta línea tiene suspendido todo el transporte, salvo hacia la zona residencial, para asegurar una ruta de evacuación."}
+{"key": "small/scene/ST1805#ST1805:0745", "es": "¿Desea ir a la zona residencial?"}
+{"key": "small/scene/ST1805#ST1805:0635", "es": "Rumbo a la zona residencial."}
 {"key": "small/scene/ST1805#ST1805:0602", "es": "Se canceló el ingreso de destino."}
+{"key": "small/scene/ST1805#ST1805:0706", "es": "La gente no está asimilando bien el hecho de que los Gnosis existen."}
 {"key": "small/scene/ST1805#ST1805:0638", "es": "Supongo que el hecho de que podamos mantener tanta calma en un momento\ncomo este demuestra que, después de todo, somos distintos de los humanos."}
 {"key": "small/scene/ST1805#ST1805:0639", "es": "¡Jamás pensé que algo pudiera asustarme!"}
 {"key": "small/scene/ST1805#ST1805:0599", "es": "Pero... pero, hombre, ¡¿qué son esos monstruos?!"}
 {"key": "small/scene/ST1805#ST1805:0608", "es": "¿Que si quiero volver a la Fundación? ¡Tienes que estar bromeando!"}
 {"key": "small/scene/ST1805#ST1805:0658", "es": "¡¡Ni loco voy a volver a donde están esos monstruos!!"}
+{"key": "small/scene/ST1805#ST1805:0595", "es": "Después de un incidente tan grande como este, ya no podemos ocultárselo a los civiles."}
+{"key": "small/scene/ST1805#ST1805:0645", "es": "Me preocupa lo que pasó,\n"}
+{"key": "small/scene/ST1805#ST1805:0757", "es": "pero me preocupa más lo que podría llegar a pasar."}
 {"key": "small/scene/ST1805#ST1805:0648", "es": "¡Y-Yo lo vi! La gente se puso completamente blanca justo delante de mis ojos.\n"}
 {"key": "small/scene/ST1805#ST1805:0596", "es": "Después de eso... d-después de eso..."}
 {"key": "small/scene/ST1805#ST1805:0747", "es": "¿Alguien que conoces? ¡¿Cómo voy a saberlo?!"}
@@ -13,6 +20,8 @@
 {"key": "small/scene/ST1805#ST1805:0644", "es": "Me preocupan las familias que quedaron separadas."}
 {"key": "small/scene/ST1805#ST1805:0641", "es": "Traté de llegar a mi familia, pero las calles de la zona de lanzaderas estaban cerradas, así que..."}
 {"key": "small/scene/ST1805#ST1805:0582", "es": "..."}
+{"key": "small/scene/ST1805#ST1805:0735", "es": "Esta zona se sellará pronto. Por favor, apresúrese hacia la zona residencial."}
+{"key": "small/scene/ST1805#ST1805:0684", "es": "¿Yo?"}
 {"key": "small/scene/ST1805#ST1805:0640", "es": "Pienso guiar a un lugar seguro a todas las personas que pueda de las que quedaron en la Fundación."}
 {"key": "small/scene/ST1805#ST1805:0738", "es": "Esos desgraciados... ¡e-entraron atravesando las paredes..."}
 {"key": "small/scene/ST1805#ST1805:0754", "es": "y por los pisos y los techos! No tenía adónde huir... y yo... yo..."}
@@ -20,14 +29,32 @@
 {"key": "small/scene/ST1805#ST1805:0737", "es": "Esta lanzadera es exclusiva para vuelos directos a la Fundación Kukai."}
 {"key": "small/scene/ST1805#ST1805:0744", "es": "¿Desea ir a la Fundación?"}
 {"key": "small/scene/ST1805#ST1805:0739", "es": "Entendido."}
+{"key": "small/scene/ST1805#ST1805:0597", "es": "Se emitió oficialmente un aviso de evacuación para la Fundación. Por favor, tenga mucho cuidado durante su estadía."}
 {"key": "small/scene/ST1805#ST1805:0740", "es": "Entendido. Esperamos volver a atenderle pronto."}
 {"key": "small/scene/ST1805#ST1805:0586", "es": "Shion"}
+{"key": "small/scene/ST1805#ST1805:0646", "es": "Me preocupa MOMO.\n"}
+{"key": "small/scene/ST1805#ST1805:0741", "es": "Más vale que la encontremos antes de volver al Elsa..."}
 {"key": "small/scene/ST1805#ST1805:0587", "es": "Ziggy"}
 {"key": "small/scene/ST1805#ST1805:0583", "es": "...\n"}
+{"key": "small/scene/ST1805#ST1805:0637", "es": "Me preocupa MOMO."}
 {"key": "small/scene/ST1805#ST1805:0588", "es": "chaos"}
+{"key": "small/scene/ST1805#ST1805:0649", "es": "Si no traemos a MOMO de vuelta con nosotros, quién sabe lo que dirá el capitán..."}
 {"key": "small/scene/ST1805#ST1805:0584", "es": "Jr."}
+{"key": "small/scene/ST1805#ST1805:0681", "es": "Vaya, qué fastidio."}
+{"key": "small/scene/ST1805#ST1805:0743", "es": "¿Dónde diablos se metió?"}
 {"key": "small/scene/ST1805#ST1805:0585", "es": "KOS-MOS"}
+{"key": "small/scene/ST1805#ST1805:0733", "es": "La búsqueda de MOMO tiene prioridad..."}
 {"key": "small/scene/ST1805#ST1805:0544", "es": "'Estación Zona del Muelle\n"}
 {"key": "small/scene/ST1805#ST1805:0598", "es": "Zona de embarque para vuelos directos a la Fundación'"}
+{"key": "small/scene/ST1805#ST1805:0647", "es": "Me preocupa MOMO desde que la dejamos en la Fundación."}
+{"key": "small/scene/ST1805#ST1805:0683", "es": "Quizá sea mejor que vayamos a buscarla."}
+{"key": "small/scene/ST1805#ST1805:0670", "es": "MOMO... ¿de verdad debimos dejarla sola?"}
+{"key": "small/scene/ST1805#ST1805:0707", "es": "Tal vez deberíamos ver cómo está."}
 {"key": "small/scene/ST1805#ST1805:0669", "es": "MOMO..."}
+{"key": "small/scene/ST1805#ST1805:0643", "es": "Me pregunto si estará bien sola. ¡Deberíamos ir a buscarla!"}
+{"key": "small/scene/ST1805#ST1805:0668", "es": "MOMO sigue en la Fundación."}
+{"key": "small/scene/ST1805#ST1805:0723", "es": "Estratégicamente, lo mejor sería ir a rescatar a MOMO antes de que la situación empeore."}
+{"key": "small/scene/ST1805#ST1805:0606", "es": "¡¡Maldición!!"}
+{"key": "small/scene/ST1805#ST1805:0651", "es": "Probablemente fue una mala decisión dejar a MOMO en la Fundación."}
+{"key": "small/scene/ST1805#ST1805:0742", "es": "¡Deberíamos ir a buscarla!"}
 {"key": "small/scene/ST1805#ST1805:0746", "es": "Sí\nNo"}

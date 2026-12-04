@@ -1,7 +1,23 @@
+{"key": "small/scene/ST1830#ST1830$Mapunits:0130", "es": "Zona de Aislamiento"}
 {"key": "small/scene/ST1830#ST1830:0502", "es": "Por favor, ingrese el destino."}
+{"key": "small/scene/ST1830#ST1830:0456", "es": "Rumbo al muelle."}
 {"key": "small/scene/ST1830#ST1830:0459", "es": "Rumbo a la zona residencial."}
 {"key": "small/scene/ST1830#ST1830:0455", "es": "Rumbo al puente."}
 {"key": "small/scene/ST1830#ST1830:0457", "es": "Rumbo al hangar."}
 {"key": "small/scene/ST1830#ST1830:0458", "es": "Rumbo al parque."}
 {"key": "small/scene/ST1830#ST1830:0432", "es": "Se canceló el ingreso de destino."}
+{"key": "small/scene/ST1830#ST1830:0490", "es": "Ah, joven amo.\n"}
+{"key": "small/scene/ST1830#ST1830:0488", "es": "¡Nada fuera de lo normal por ahora, señor!"}
+{"key": "small/scene/ST1830#ST1830:0431", "es": "Detrás de esa puerta hay un almacén de secretos importantes."}
+{"key": "small/scene/ST1830#ST1830:0521", "es": "No se puede pasar por esta zona sin permiso del señor Gaignun o del joven amo."}
+{"key": "small/scene/ST1830#ST1830:0491", "es": "Ah, ¡¿es usted V.I.P.?! ¡Le ruego que me disculpe!"}
+{"key": "small/scene/ST1830#ST1830:0466", "es": "Joven amo, ¿qué es lo que hay ahí dentro?"}
+{"key": "small/scene/ST1830#ST1830:0518", "es": "La verdad es que me inquieta tanto que me cuesta concentrarme en la guardia."}
+{"key": "small/scene/ST1830#ST1830:0522", "es": "Usted es V.I.P., ¿correcto? Pase, por favor."}
+{"key": "small/scene/ST1830#ST1830:0520", "es": "Usted viene con el joven amo, ¿correcto?"}
+{"key": "small/scene/ST1830#ST1830:0517", "es": "La niña que estaba con usted acaba de irse en el tren."}
+{"key": "small/scene/ST1830#ST1830:0511", "es": "Parecía un poco triste."}
+{"key": "small/scene/ST1830#ST1830:0461", "es": "Me preocuparía un poco dejarla sola."}
+{"key": "small/scene/ST1830#ST1830:0391", "es": "'Estación Zona de Aislamiento'"}
 {"key": "small/scene/ST1830#ST1830:0519", "es": "¡¡Hay un correo para Shion!!"}
+{"key": "small/scene/ST1830#ST1830:0438", "es": "Muelle\nZona Residencial\nPuente\nHangar\nParque\nCancelar"}

@@ -1,6 +1,10 @@
+{"key": "small/scene/ST1841#ST1841$Mapunits:0143", "es": "Zona Residencial"}
 {"key": "small/scene/ST1841#ST1841:0461", "es": "Por favor, ingrese el destino."}
 {"key": "small/scene/ST1841#ST1841:0426", "es": "Rumbo al puente."}
 {"key": "small/scene/ST1841#ST1841:0428", "es": "Rumbo al hangar."}
 {"key": "small/scene/ST1841#ST1841:0430", "es": "Rumbo al parque."}
 {"key": "small/scene/ST1841#ST1841:0429", "es": "Rumbo a la zona de aislamiento."}
+{"key": "small/scene/ST1841#ST1841:0427", "es": "Rumbo al muelle."}
 {"key": "small/scene/ST1841#ST1841:0404", "es": "Se canceló el ingreso de destino."}
+{"key": "small/scene/ST1841#ST1841:0364", "es": "'Estación Zona Residencial'"}
+{"key": "small/scene/ST1841#ST1841:0403", "es": "Puente\nHangar\nParque\nZona de Aislamiento\nMuelle\nCancelar"}

@@ -6,9 +6,12 @@
 {"key": "small/scene/ST1803#ST1803:0668", "es": "Rumbo al parque."}
 {"key": "small/scene/ST1803#ST1803:0667", "es": "Rumbo a la zona de aislamiento."}
 {"key": "small/scene/ST1803#ST1803:0638", "es": "Se canceló el ingreso de destino."}
+{"key": "small/scene/ST1803#ST1803:0798", "es": "Esta nave es exclusiva para vuelos directos a la Fundación Kukai."}
 {"key": "small/scene/ST1803#ST1803:0805", "es": "¿Desea ir a la Fundación?"}
 {"key": "small/scene/ST1803#ST1803:0801", "es": "Entendido. Que tenga una agradable estadía..."}
 {"key": "small/scene/ST1803#ST1803:0800", "es": "Entendido. Esperamos volver a atenderle pronto."}
+{"key": "small/scene/ST1803#ST1803:0797", "es": "Esta nave está viajando actualmente por el espacio vecino a la Fundación Kukai."}
+{"key": "small/scene/ST1803#ST1803:0766", "es": "Por favor, espere unos momentos para usar la lanzadera a la Fundación."}
 {"key": "small/scene/ST1803#ST1803:0794", "es": "Intentan reconstruir su ciudad otra vez, aunque quedó tan destrozada."}
 {"key": "small/scene/ST1803#ST1803:0793", "es": "Eso es lo que me gusta de los humanos."}
 {"key": "small/scene/ST1803#ST1803:0726", "es": "¿Joven amo? Siento que, con estas experiencias, me he acercado más a lo humano."}
@@ -16,8 +19,11 @@
 {"key": "small/scene/ST1803#ST1803:0809", "es": "Ustedes son un misterio para mí. Ayudan al joven amo incluso cuando no tienen nada que ganar."}
 {"key": "small/scene/ST1803#ST1803:0780", "es": "De algún modo, siento que también debo ayudar cuando veo que otras de la serie 100 tienen problemas."}
 {"key": "small/scene/ST1803#ST1803:0796", "es": "Sentir esto no está mal, ¿verdad?"}
+{"key": "small/scene/ST1803#ST1803:0748", "es": "¡A un lado, a un lado! "}
+{"key": "small/scene/ST1803#ST1803:0757", "es": "¡Vaya, pero si es el joven amo!"}
 {"key": "small/scene/ST1803#ST1803:0802", "es": "¡¿Qué haces aquí?!"}
 {"key": "small/scene/ST1803#ST1803:0812", "es": "¿Que creías que no quería volver a la Fundación?"}
+{"key": "small/scene/ST1803#ST1803:0813", "es": "¡Tienes que estar bromeando! ¡¿Cómo voy a abandonar así como así el lugar donde nació mi hijo?!"}
 {"key": "small/scene/ST1803#ST1803:0803", "es": "¿Qué pasa? ¡Parece que quieres decir algo!"}
 {"key": "small/scene/ST1803#ST1803:0811", "es": "¿Que me viste temblando de miedo cuando atacaron esos monstruos?"}
 {"key": "small/scene/ST1803#ST1803:0754", "es": "¡¡Tonterías!!"}
@@ -33,11 +39,38 @@
 {"key": "small/scene/ST1803#ST1803:0639", "es": "Capitán, ¿cree que mis viejos amigos me aceptarán?"}
 {"key": "small/scene/ST1803#ST1803:0683", "es": "Me han catalogado como un completo traidor."}
 {"key": "small/scene/ST1803#ST1803:0807", "es": "Sí, sí, sé lo difícil que es recuperar la confianza.\n"}
+{"key": "small/scene/ST1803#ST1803:0759", "es": "Uuuuuh...\n"}
+{"key": "small/scene/ST1803#ST1803:0674", "es": "Abandoné a mis amigos cuando hui de la Fundación, y ahora me da vergüenza volver."}
 {"key": "small/scene/ST1803#ST1803:0746", "es": "Tal vez me haga tripulante de esta nave..."}
 {"key": "small/scene/ST1803#ST1803:0792", "es": "Gracias a usted, pude confirmar que mi familia está a salvo."}
 {"key": "small/scene/ST1803#ST1803:0769", "es": "Ahora mismo, me paso los días trabajando en la restauración de la Fundación."}
 {"key": "small/scene/ST1803#ST1803:0688", "es": "Todo es gracias a usted, joven amo: incluso encontré un nuevo trabajo. No sé cómo expresarle mi gratitud."}
+{"key": "small/scene/ST1803#ST1803:0689", "es": "Se creía que la situación del tránsito en la Fundación era perfecta, pero..."}
+{"key": "small/scene/ST1803#ST1803:0847", "es": "de ahora en adelante planificaremos la ciudad tomando en cuenta rutas de evacuación de emergencia."}
+{"key": "small/scene/ST1803#ST1803:0749", "es": "¿Mi familia?\n"}
 {"key": "small/scene/ST1803#ST1803:0626", "es": "...\n"}
+{"key": "small/scene/ST1803#ST1803:0675", "es": "En realidad vivo a solas con mi gato."}
+{"key": "small/scene/ST1803#ST1803:0808", "es": "Parece que tú también te lanzas a pelear enseguida."}
+{"key": "small/scene/ST1803#ST1803:0672", "es": "¿Qué dices? ¿Quieres hacer equipo conmigo?"}
+{"key": "small/scene/ST1803#ST1803:0804", "es": "¿Qué? ¿Qué estoy haciendo?"}
+{"key": "small/scene/ST1803#ST1803:0679", "es": "Aunque no lo parezca, ¡yo era un guardaespaldas muy conocido en la Fundación!"}
+{"key": "small/scene/ST1803#ST1803:0670", "es": "¡Creo que volveré pronto!"}
+{"key": "small/scene/ST1803#ST1803:0783", "es": "Claro, me impresioné cuando aparecieron esos monstruos."}
+{"key": "small/scene/ST1803#ST1803:0636", "es": "¡¡Pero no puedo dejar que eso me tenga hundido para siempre!!"}
+{"key": "small/scene/ST1803#ST1803:0682", "es": "Me da mucha vergüenza lo que viste."}
+{"key": "small/scene/ST1803#ST1803:0634", "es": "Ah, bueno... al menos aprendí un poco de humildad con ese incidente."}
+{"key": "small/scene/ST1803#ST1803:0725", "es": "Joven amo, por favor, no se exija demasiado."}
+{"key": "small/scene/ST1803#ST1803:0685", "es": "Si algo le pasara, joven amo, yo... yo..."}
+{"key": "small/scene/ST1803#ST1803:0755", "es": "¡Oh! Ustedes son amigos del joven amo, ¿verdad?"}
+{"key": "small/scene/ST1803#ST1803:0764", "es": "Por favor, cuiden bien de él."}
+{"key": "small/scene/ST1803#ST1803:0686", "es": "¡Si dejan que le pase algo al joven amo, iré por ustedes!"}
+{"key": "small/scene/ST1803#ST1803:0756", "es": "¡¡Ah!! ¡Hola, Jr.! ¿Cuándo vas a jugar conmigo otra vez?"}
+{"key": "small/scene/ST1803#ST1803:0680", "es": "¡¡Yo también quiero pilotar una nave enorme como esta!!"}
+{"key": "small/scene/ST1803#ST1803:0637", "es": "Pero antes de eso, tengo que aprender a andar en bicicleta sin rueditas..."}
+{"key": "small/scene/ST1803#ST1803:0799", "es": "Esta nave es divertida, pero quiero volver a la Fundación."}
+{"key": "small/scene/ST1803#ST1803:0681", "es": "Ojalá Jr. jugara un poco más conmigo."}
+{"key": "small/scene/ST1803#ST1803:0750", "es": "Mi casa en la Fundación quedó toda destrozada."}
+{"key": "small/scene/ST1803#ST1803:0779", "es": "¡Así que mi papá me dijo que me quedara en esta nave por un tiempo!"}
 {"key": "small/scene/ST1803#ST1803:0588", "es": "'Estación Zona del Muelle\n"}
 {"key": "small/scene/ST1803#ST1803:0635", "es": "Zona de embarque para vuelos directos a la Fundación'"}
 {"key": "small/scene/ST1803#ST1803:0768", "es": "Zona Residencial\nPuente\nHangar\nParque\nZona de Aislamiento\nCancelar"}

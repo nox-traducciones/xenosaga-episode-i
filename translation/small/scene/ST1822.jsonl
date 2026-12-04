@@ -1,10 +1,15 @@
+{"key": "small/scene/ST1822#ST1822$Mapunits:0155", "es": "Puente"}
 {"key": "small/scene/ST1822#ST1822:0463", "es": "Por favor, ingrese el destino."}
 {"key": "small/scene/ST1822#ST1822:0426", "es": "Rumbo al hangar."}
 {"key": "small/scene/ST1822#ST1822:0428", "es": "Rumbo al parque."}
 {"key": "small/scene/ST1822#ST1822:0427", "es": "Rumbo a la zona de aislamiento."}
+{"key": "small/scene/ST1822#ST1822:0425", "es": "Rumbo al muelle."}
 {"key": "small/scene/ST1822#ST1822:0429", "es": "Rumbo a la zona residencial."}
 {"key": "small/scene/ST1822#ST1822:0400", "es": "Se canceló el ingreso de destino."}
 {"key": "small/scene/ST1822#ST1822:0424", "es": "¿Ir al puente?"}
 {"key": "small/scene/ST1822#ST1822:0397", "es": "Shion"}
+{"key": "small/scene/ST1822#ST1822:0432", "es": "Le dije a Allen cosas horribles que no debí decirle. Mejor me disculpo con él en persona."}
+{"key": "small/scene/ST1822#ST1822:0360", "es": "'Estación del Puente'"}
 {"key": "small/scene/ST1822#ST1822:0476", "es": "¡¡Hay un correo para Shion!!"}
+{"key": "small/scene/ST1822#ST1822:0430", "es": "Hangar\nParque\nZona de Aislamiento\nMuelle\nZona Residencial\nCancelar"}
 {"key": "small/scene/ST1822#ST1822:0477", "es": "Sí\nNo"}
