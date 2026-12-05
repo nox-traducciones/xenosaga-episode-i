@@ -292,7 +292,7 @@ Las propuestas del terminólogo, aprobadas en bloque [DECISIONS 2026-11-30].
 | CIC | CIC | DECISIONS 2026-11-30 | Grupo «CIC». es el nombre naval real en español y conserva la sigla. |
 | Combat Intelligence Center | Centro de Información y Combate | DECISIONS 2026-11-30 | Grupo «CIC». |
 | Rhine Maiden | Rhine Maiden | DECISIONS 2026-11-30 | nombre propio de un desarrollo de Vector, en la línea de «Woglinde» y «Dämmerung»; por decidir porque son palabras comunes. |
-| Snake Charmer | Encantador de Serpientes | DECISIONS 2026-11-30 | alias de un hacker en los correos de la U.M.N.; lenguaje común. |
+| Snake Charmer | Encantador de Serpientes | DECISIONS 2026-11-30 | alias de un hacker en los correos de la U.M.N.; lenguaje común. En femenino donde nombra a Raz como persona [DECISIONS 2026-12-05]. |
 | Psychology and Alchemy | Psicología y alquimia | DECISIONS 2026-11-30 | libro real de C. G. Jung con título publicado en español (base de datos de la U.M.N.). |
 | Environmental Simulator | Simulador de entornos | DECISIONS 2026-11-30 | Forma larga del EVS («EVS (Simulador de entornos)»); la sigla queda. `max` 23 en el menú de la U.M.N. |
 | Objective Mode | Modo Objetivo | DECISIONS 2026-12-01 | modo de una prueba de combate (escenas); nombre de función, con mayúsculas. |

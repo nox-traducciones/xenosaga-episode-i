@@ -66,45 +66,16 @@ Lote interfaz-002, para ver en pantalla:
 - [ ] `CASINO#11f8` a `129c` (`#821`, `#822`) y `evtitem#071.desc` (`#62`): códigos dejados tal cual; ver qué dibujan.
 - [ ] `enemy/robo/tanaka/CASINO#1900`, `1920` (editor, E-64): ver que los precios con punto de millar queden alineados.
 
-Lote u-m-n-002, decisiones del traductor sin regla (ya guardadas en `translation/`):
-
-- [ ] `sed/umn/0011#002` (traductor): «Here's a Sprinkle» → «Aquí tienes un Sprinkle». Si juega con el sentido común de *sprinkle*, se pierde.
-
 Lote u-m-n-002, para ver en pantalla:
 
 - [ ] `sed/umn/0010#002`, `#008`, `0024#002`, `0018#010`, `0020#012` (traductor): códigos `#47`, `#52`, `#49`, `#821`, `#822` dejados tal cual; ver qué dibujan.
 - [ ] `sed/umn/0023#010`, `0024#012` (traductor): ver que se dibujen la ê y la à de «Prêt-à-porter» y el corte del nombre del torneo.
 
-Lote u-m-n-003, decisiones del traductor sin regla (ya guardadas en `translation/`):
-
-- [ ] `sed/umn/0038#012` (revisor): *munitions appropriations* es ambiguo («partidas de armamento destinadas al acelerador» o destinar el acelerador a uso armamentístico). → confirmar la lectura.
-
 Lote u-m-n-003, para ver en pantalla:
 
 - [ ] `sed/umn/0030`, `0041`, `0044#016`, `0047#014`, `0048#010` (traductor y revisor, T-3): tablas y cajas.
-- [ ] `sed/umn/0030#014` (corrector): paréntesis que abre en ancho normal y cierra en ancho completo, como en el original; `0028#010`, nombre propio partido con guion.
+- [ ] `sed/umn/0028#010`: nombre propio partido con guion.
 - [ ] `sed/umn/0042` (traductor): código `#48` en «PAC-MAN#48».
-
-### Lote u-m-n-004 (2026-12-04)
-
-- [ ] `sed/umn/0058#010` (reviewer, sin regla): «{0C:808080}Sin embargo, no encontramos ningún rastro del
-  intruso en el {0C:782A2A}satélite generador de energía
-  13{0C:808080} de Light Spindle. {0C:545448}Las tomas de conexión
-  de cables del exterior del satélite estaban
-  tan impecables como cuando se construyó, sin
-  un solo rasguño.» → «  {0C:808080}Sin embargo, no encontramos ningún rastro
-  del intruso en el {0C:782A2A}satélite generador de
-  energía 13{0C:808080} de Light Spindle. {0C:545448}Las tomas
-  de conexión de cables del exterior del
-  satélite estaban tan impecables como cuando
-  se construyó, sin un solo rasguño.». El primer renglón perdió los dos espacios de sangría del original, que la nota de la línea pide conservar; ninguna regla numerada cubre la sangría.
-- [ ] `sed/umn/0077#024` (reviewer, E-40): el alias fijado en el glosario va en masculino en esa línea; decidir si cambia de género o se deja (afecta también las firmas).
-- [ ] `sed/umn/0061#032` (corrector, C-8, no aplicado): paréntesis que abre en ancho completo y cierra en normal, como en el original; decidir si se unifica.
-
-Lote u-m-n-004, decisiones del traductor sin regla (ya guardadas en `translation/`):
-
-- [ ] Género marcado sin ficha ni apoyo: `0061#010`, `0067#012`, `0068#022`.
-- [ ] `0048#012`: el original dice «Industies»; se escribió «Industries».
 
 Lote u-m-n-004, para ver en pantalla:
 
@@ -112,75 +83,27 @@ Lote u-m-n-004, para ver en pantalla:
 - [ ] Árboles de menú `0060#014`, `0066#022`; acertijo `0061#044` y `#046`; columna estrecha `0076#010`–`#014`.
 - [ ] Párrafos que pueden crecer: `0059#012`, `0067`, `0075#010`. Códigos `#47` y `#49` (`0056`, `0075`) y la «ä» de `0077`.
 
-Lote u-m-n-005, decisiones del traductor sin regla (ya guardadas en `translation/`):
-
-- [ ] `9101#009`: «Gaignun Sr.» puede leerse como «señor». `9077#011`: errata del original en un nombre, escrita corregida.
-
-Lote u-m-n-005, dudas del revisor y del corrector (sin hallazgo):
-
-- [ ] `9051#007`: «alimentación externa» puede ser entrada de datos y no energía.
-- [ ] `9054#011`: «la convierte» sin antecedente femenino a la vista (el glosario fija «el Elsa»).
-- [ ] `9040#007`: «un estadounidense» marca un género que el original no marca (E-40).
-- [ ] `9006#009`, `9077#005`: «n.º ##667/669» puede duplicar el signo de número en pantalla.
-- [ ] `9043`: «DIG-#91» y «Dig-#91». `9035#005`: «un PDA» o «una PDA». `9063#002`: «Especial» en la expansión de la sigla.
-- [ ] `0078#018`–`#038`: «casillas que se pueden equipar» / «que puedes equipar».
-
 Lote u-m-n-005, para ver en pantalla:
 
 - [ ] Recuadros de título `0078#008`, `0079#008`, `0080#008`; rayas de los encabezados `▼` de `0078` y `0079`.
 - [ ] Rótulos junto a imágenes: `0078#014`, `#022`, `#030`, `0079#008`, `#016`, `#024`, `0080#012`, `#018`, `#022`, `#034`. Comparar «R ARM», «R ALT» (`0078#008`, `#046`, `#048`) con el rótulo del juego.
 - [ ] Párrafos que crecen en `0078`–`0080` y entradas largas `9004#007`, `9032#007`, `9061#013`, `9068`; título de 50 columnas `9109#001`; códigos de `9042#001` y `9043#001`.
 
-Lote u-m-n-006, decisiones del traductor sin regla (ya guardadas en `translation/`):
-
-- [ ] Títulos con mayúscula inicial, salvo los que empiezan con «...» y `9151#001` y `9152#001` (palabras en francés): decidir si estas la llevan.
-- [ ] Género marcado por el original, en femenino: `9136` y `9153#007`.
-
-Lote u-m-n-006, dudas del traductor, el revisor y el corrector (sin hallazgo):
-
-- [ ] `9132#001` y `#005`: «Servicio conmemorativo»; el glosario fija «Memorial → memorial», quizá solo para la escena.
-- [ ] `9123#009` y `#011`: comprobar el sentido.
-- [ ] `9155#009`: «criminales peligrosos» (*vicious*) o «violentos».
-- [ ] `9136#009`: «la compañera más joven» puede leerse como la más joven de sus compañeras (en `9141#007` ya se cambió).
-- [ ] `9146#007`: espacio doble antes del año. `9148#005`: concordancia de «simbolizado». `9162#009`: «usurpar los derechos adquiridos del planeta».
-- [ ] `9244#001` (sin traducir): nombra la misma flota que `9161#005`; usar la misma forma.
-- [ ] `9140#001`, `9147#007`, `9156#011`, `9158#001`: citan frases que, cuando se traduzcan, deben coincidir.
-
 Lote u-m-n-006, para ver en pantalla:
 
 - [ ] Cita `9145#009`, título largo `9137#001`, «ê» y «é» en `9151` y `9152`, y los párrafos que crecen.
-
-Lote u-m-n-007, decisiones del traductor sin regla (ya guardadas en `translation/`):
-
-- [ ] «Rios» como lo escribe el original, aunque el glosario trae «RIOS».
-
-Lote u-m-n-007, dudas del traductor, el revisor y el corrector (sin hallazgo):
-
-- [ ] `9165#011` («una SPP-1»), `9175#007` («carbono y silicio»), `9178#005` («carga de munición»), `9187#009` (antigüedad), `9188#005` («funcionario»).
-- [ ] `9190#009`: «uno de los siete miembros», dicho de una mujer.
-- [ ] `9203#005`: «especifica» o «especifican»; «las terminales» aquí y masculino en `small/scene/ST0670:0520`.
-- [ ] `9208#005`: «visión futurista» puede leerse como estilo y no como visión del futuro.
-- [ ] `9210#007`: «warps espaciales» junto a «espacio warp».
-- [ ] `9234#011`: «un equipo» puede leerse como grupo de personas. `9234#015`: «los consejos que le dan sus años de experiencia» puede leerse al revés.
-- [ ] `9032#007` (fuera del lote): usa «Durante la historia», que en este lote pasó a «En la historia».
-- [ ] `9200#007`, `9224#001`, `9224#005`, `9207#007`, `9191#009`: citan frases o términos que deben coincidir con la escena cuando se traduzca.
 
 Lote u-m-n-007, para ver en pantalla:
 
 - [ ] Código `#ad` en `9216#007`, «ä» en `9193#009`, título partido en `9179#007`, cita a 60 columnas `9227#009` y los párrafos que crecen.
 
-Lote u-m-n-008, decisiones del traductor sin regla (ya guardadas en `translation/`):
-
-- [ ] Ukun no tiene ficha en `characters/`: faltan su género y su voz.
-
-Lote u-m-n-008, dudas del traductor, el revisor y el corrector (sin hallazgo):
-
-- [ ] `9241#001`, `9242#001`: «Teniente primero Virgil» conserva el grado del original; el glosario trae «teniente Virgil» y el control avisa.
-- [ ] `event07#00`: dos rótulos difieren entre el inglés y el japonés, y «Complemento» coincide con el término del glosario para *Plug-in*.
-- [ ] `event08#02`, `event14#02`, `event18#02`: el inglés y el japonés difieren; se siguió el inglés. En `event14#02`, «perversa» o «está más...».
-- [ ] `event14#01`: el parentesco se reparte distinto en el japonés; cotejar con `sed/umn/0061#010`.
-- [ ] `event01#14` («Q... qué», E-55), `event02#00` (mayúscula en la caja siguiente), `event03#06` («como yo tanto como tú»), `event10#02` («fuera penetrado»), `event01#40` (posición de un código).
-
 Lote u-m-n-008, para ver en pantalla:
 
 - [ ] Conversaciones `event01` a `event18` (renglones a unas 58 columnas; sobre todo `event01#32`, `event02#03`, `event06#06`, `event07#13`), párrafo `9239#007`, títulos con dígitos de ancho completo (`9238` a `9240`, `9243`, `9244`), signos sueltos `event07#04` y `#05`, botón en `event01#36` y anchos de `tec/umn/umntxt`.
+
+U.M.N., lo que queda después de revisar las dudas:
+
+- [ ] Ukun no tiene ficha en `characters/`: faltan su género y su voz.
+- [ ] `sed/umn/9006#009`, `9077#005`: «n.º ##667/669» puede duplicar el signo de número. → verlo en pantalla y, si se duplica, quitar «n.º».
+- [ ] `sed/umn/9140#001`, `9147#007`, `9156#011`, `9158#001`, `9200#007`, `9224#001`, `9224#005`, `9191#009`: citan frases del juego que no aparecen en los textos extraídos. → cotejar al oírlas o verlas en el juego.
+
