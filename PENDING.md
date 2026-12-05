@@ -126,3 +126,23 @@ Lote interfaz-003, decisiones del traductor sin regla (ya guardadas en `translat
 Lote interfaz-003, para ver en pantalla:
 
 - [ ] `exe/OV02#a123e8`, `a123f8`, `a12488`, `a13220` (se unen con un nombre), `exe/OV10` (rótulos de fase) y `exe/OV01#a4a050`, `a4a3a8`, `a49ee8`, `a4b760`-`a4b7f0` (parecen entradas sin uso, posible T-6).
+
+Extracción, problema técnico (va aparte del lote):
+
+- [ ] `exe/OV10` (traductor y revisor, T-): cadenas de la ayuda de Xeno Card con códigos de color o icono no están en `source.jsonl` y quedarían en inglés (`a45cc0`, `a462f0`, `a471d0`, `a472e3`, `a47b38`; puede haber más). Las que siguen a un icono (`a45c43`, `a45e82`, `a46349`, `a46738`, `a4693c`, `a4723a`, `a47c20`) quedaron sin «botón»: la mitad anterior debe decirlo y no dejar espacio antes del punto. → ampliar el extractor (`tools/exe.py`) y traducir lo que salga.
+
+Lote interfaz-004, decisiones sin regla (ya guardadas en `translation/`; claves de `exe/OV10` salvo indicación):
+
+- [ ] (traductor, E-): ayudas, descripciones de menú y mensajes en imperativo con tú; opciones y rótulos en infinitivo; mensajes de turno «１P puede...». → decidir junto con el trato de interfaz-002 y 003.
+- [ ] (traductor, G-): sin glosario: «pila/zona de Pérdidas», «la chatarra», «zona de descarte», *draw* «robar», *open* «abrir», *neutralize* «anular», *deploy/set* «desplegar», «ATRAVESAR», «DERRIBO», «tapete», «rival», «control 2P», «Desconocido», «MODO DIFÍCIL»; en la galería (`exe/OV11`), «ilustración conceptual», «diseño», «muchos polígonos», «fundas». → aprobar y pasar al glosario.
+- [ ] (traductor y corrector): la misma zona aparece como «zona de descarte», «zona de Pérdidas» y «pila de Pérdidas». → ver si el original también varía y unificar.
+- [ ] (traductor, T-3): formas cortas por bytes: «U.M.N.» (`a4c938`), «¿Cargar?», «¿Salir?», «Guardado», «Crear mazo», «Giro aut.: sí», «¿Terminar fase?», «cartas vend. a», «arte conceptual» (`exe/OV11#a0d984`) y «desc.», «est.», «descon.», «selec.», «mat.» en `exe/OV12`.
+- [ ] `a47818` (traductor, revisor y corrector): cita «Canción de la chica misteriosa», pero la carta 116 se llama «Canción» (el original difiere igual); «la carta bloqueada primero se activa» es ambiguo.
+- [ ] `a4cdad`, `a4cdd5` (corrector, E-59): «1 Sobre de cartas #82x» conserva la mayúscula como nombre de objeto; en `a4cb50`–`a4cbe0` quedó en minúscula. → confirmar.
+- [ ] `exe/OV12#a56820` (revisor, E-40): «No se pueden equipar juntos» sin saber el referente (si son armas, «juntas»). `a54028`, `a54038`: «atrás izquierda/derecha», sentido dudoso.
+- [ ] `a494f5` (corrector): «¿Tirar esta carta?» frente a «descartar» en el resto. `a45788` deja «cost» como en la carta. → confirmar.
+- [ ] `exe/OV12#a517d8`–`a589d8` (traductor, revisor y corrector, T-6, T-7): en buena parte parecen mensajes de depuración. → confirmar antes de importar si van en `excluded`.
+
+Lote interfaz-004, para ver en pantalla:
+
+- [ ] Páginas de ayuda a 32 columnas (`a44918` y `a44a88` con un renglón más), renglón «Automático» (`a428d8`, `a42930`, `a42990`), galería de `exe/OV11` (renglones de unos 50 caracteres; «？» en `a0c130`–`a0c190`), frases partidas entre cajas (`a491e5`/`a49205`, `a49485`/`a494a5`, `a49645`–`a496a5`, `a4dcfd`) y si los títulos en mayúsculas (`a47f00`–`a482d0`) dibujan ¿ y tildes.

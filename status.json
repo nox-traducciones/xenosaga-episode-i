@@ -4,12 +4,12 @@
  "stage": "Traducción (Otros)",
  "version": null,
  "lines": 15466,
- "done": 14325,
+ "done": 14727,
  "sections": [
   {
    "name": "Interfaz",
    "lines": 2156,
-   "done": 1755,
+   "done": 2156,
    "common": true
   },
   {
@@ -33,7 +33,7 @@
   {
    "name": "Combate",
    "lines": 941,
-   "done": 201,
+   "done": 202,
    "common": false
   },
   {
@@ -84,7 +84,7 @@
    "n": 6,
    "name": "Traducción",
    "state": "in_progress",
-   "note": "92,6 %"
+   "note": "95,2 %"
   },
   {
    "n": 7,

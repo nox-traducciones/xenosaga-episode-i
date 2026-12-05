@@ -21,7 +21,321 @@
 {"key": "exe/OV10#a423a7", "es": "No se cumplen los requisitos del campo."}
 {"key": "exe/OV10#a423dd", "es": "No se cumple el requisito de la carta descartada."}
 {"key": "exe/OV10#a42415", "es": "No puedes colocar esta carta: ya hay una igual en el campo."}
+{"key": "exe/OV10#a42465", "es": "No puedes jugar esta carta en esta fase."}
+{"key": "exe/OV10#a42495", "es": "No puedes jugar en esta fase."}
+{"key": "exe/OV10#a424bd", "es": "No hay cartas que jugar."}
+{"key": "exe/OV10#a42500", "es": "Juega a las cartas. Los tres tipos de partida son Exhibición, Duelo de 2 jugadores y Torneo. Puedes abrir el menú de ayuda presionando el botón SELECT en cualquier momento de la partida."}
+{"key": "exe/OV10#a425b8", "es": "Crea mazos, abre sobres y mira tus cartas."}
+{"key": "exe/OV10#a425e8", "es": "Este es el tutorial y manual del juego de cartas. Presiona el botón SELECT para consultar cualquier duda durante la partida."}
+{"key": "exe/OV10#a42668", "es": "Sal de Xeno Card."}
+{"key": "exe/OV10#a42678", "es": "Juega a las cartas en modo de un jugador."}
+{"key": "exe/OV10#a42698", "es": "Juega un torneo de eliminación directa contra cinco jugadores."}
+{"key": "exe/OV10#a426d8", "es": "Juega a las cartas con dos jugadores."}
+{"key": "exe/OV10#a42700", "es": "Elige las 40 cartas que usarás en la partida."}
+{"key": "exe/OV10#a42730", "es": "Abre una caja o un sobre de cartas."}
+{"key": "exe/OV10#a42750", "es": "Mira tus cartas."}
+{"key": "exe/OV10#a42768", "es": "Cambia el fondo."}
+{"key": "exe/OV10#a42780", "es": "Cambia el tapete de juego."}
+{"key": "exe/OV10#a42798", "es": "Este es el tutorial del juego de cartas."}
+{"key": "exe/OV10#a427b8", "es": "Este es el manual del juego de cartas. Consulta cualquier duda durante la partida presionando el botón SELECT."}
+{"key": "exe/OV10#a42820", "es": "Entra al modo de ayuda. Puedes ver una explicación de la fase actual\npresionando el botón SELECT."}
+{"key": "exe/OV10#a42888", "es": "Termina la fase actual. También puedes presionar el botón □."}
+{"key": "exe/OV10#a428c8", "es": "Sal de la partida."}
+{"key": "exe/OV10#a428d8", "es": "Avance de fases\nManual: te muestra cada paso.\nAutomático: omite las fases en las que no puedes mover."}
+{"key": "exe/OV10#a42930", "es": "Avance de fases de P1\nManual: te muestra cada paso.\nAutomático: omite las fases en las que no puedes mover."}
+{"key": "exe/OV10#a42990", "es": "Avance de fases de P2\nManual: te muestra cada paso.\nAutomático: omite las fases en las que no puedes mover."}
+{"key": "exe/OV10#a429f0", "es": "Opciones del indicador de turno\nMostrar: úsalo si aún no te acostumbras al juego.\nOcultar: oculta el indicador de turno."}
+{"key": "exe/OV10#a42a78", "es": "En el Duelo de 2 jugadores, el tapete gira solo para quedar frente al jugador que tiene el control."}
+{"key": "exe/OV10#a42ae5", "es": "Cargar mazo en el lado 1P"}
+{"key": "exe/OV10#a42b05", "es": "Cargar mazo en el lado 2P"}
+{"key": "exe/OV10#a42b52", "es": "Continuar"}
+{"key": "exe/OV10#a42b65", "es": "¿Quieres salir de la partida?"}
+{"key": "exe/OV10#a42baa", "es": "Continuar"}
+{"key": "exe/OV10#a42bde", "es": "Salir"}
+{"key": "exe/OV10#a42c0c", "es": "Cambiar"}
+{"key": "exe/OV10#a43508", "es": "Mazo 1"}
+{"key": "exe/OV10#a43518", "es": "Mazo 2"}
+{"key": "exe/OV10#a43528", "es": "Mazo 3"}
+{"key": "exe/OV10#a43538", "es": "Mazo 4"}
+{"key": "exe/OV10#a43548", "es": "Mazo 5"}
+{"key": "exe/OV10#a43558", "es": "Mazo 6"}
+{"key": "exe/OV10#a43568", "es": "Mazo 7"}
+{"key": "exe/OV10#a43578", "es": "Mazo 8"}
+{"key": "exe/OV10#a43588", "es": "Mazo 9"}
+{"key": "exe/OV10#a43598", "es": "Mazo 0"}
+{"key": "exe/OV10#a43c98", "es": "Este es un juego de cartas\ncoleccionables basado en el\nmundo de Xenosaga.\n\nHay más de 140 cartas con las\nque puedes armar tu propio set\nde 40 (llamado «mazo»), y tú y\nun rival usarán estos mazos para\nbatirse.\n\n¡No dejes de jugarlo para\nexplorar más el mundo de\nXenosaga!"}
+{"key": "exe/OV10#a43ffb", "es": ": Igual que la\n                   carta de evento,\n                   pero el efecto\n                   queda en el campo."}
+{"key": "exe/OV10#a44078", "es": "La partida avanza en fases y\nturnos.\n\nAdemás, el tipo de carta\ndetermina dónde se puede usar.\nPierde el primer jugador que se\nquede sin cartas en el mazo.\n\n\n\n\n\n\n\n\n\n\n                                   1/3"}
+{"key": "exe/OV10#a44150", "es": "Xeno Card se juega por fases.\n\nUna fase es un paso de la\npartida, como robar una carta,\nmover una carta, jugar una carta\ny batallar.\n\nLa fase actual se muestra\ndurante la partida. Las fases en\nazul son del jugador 1 (fase de\nP1) y las fases en rojo, del\njugador 2 (fase de P2).\n\n\n\n\n\n                                   2/3"}
+{"key": "exe/OV10#a442a0", "es": "Un turno es un ciclo completo de\nfases.\n\nTu turno y el turno del rival\nforman un turno.\n\n\n\n\n\n\n\n\n\n\n\n\n                                   3/3"}
+{"key": "exe/OV10#a44338", "es": "Hay muchos lugares del tapete\ndonde se pueden colocar cartas,\npero cada carta debe ir en una\nzona específica.\n\nLos dos lados del tapete son\nidénticos.\n\nDe aquí en adelante, las\nindicaciones se dan desde el\nlado de P1. La partida avanza\ncolocando cartas en el campo\nsegún cada fase."}
+{"key": "exe/OV10#a44470", "es": "El mazo se baraja y se pone boca\nabajo donde dice DECK.\n\nNormalmente, se roba una carta\ndel mazo por turno. Si el mazo\nrecibe un golpe directo, se\ndeben pasar del mazo a la pila\nde Pérdidas tantas cartas como\npuntos de daño.\n\nEl objetivo del juego es hacer\nque el rival gaste todas las\ncartas de su mazo."}
+{"key": "exe/OV10#a445c8", "es": "La zona de descarte está marcada\ncomo LOST. Se descartan cartas\ndel mazo por los ataques del\nrival o para pagar el costo de\nuna acción. Esas cartas se ponen\nboca abajo en esta zona.\n\nAl usar el efecto de una carta\npara recuperar el mazo, las\ncartas de la pila de Pérdidas\nvuelven al mazo."}
+{"key": "exe/OV10#a446e8", "es": "Las cartas de la mano del\njugador se ponen donde dice\nHAND. La mano empieza con seis\ncartas. Las cartas se juegan\ndesde esta zona. Normalmente,\ncada turno se roba una carta del\nmazo y se añade a la mano. Luego\nse juega con las cartas de la\nmano.\n\nAl final de un turno, el jugador\npuede tener como máximo seis\ncartas en la mano.\n\nSi tiene más de seis, debe\ndescartar las que sobren."}
+{"key": "exe/OV10#a44878", "es": "Las cartas descartadas se ponen\ndonde dice JUNK.\n\nLas cartas destruidas por el\nrival, las de evento ya usadas y\nlas que sobran en la mano se\nponen boca arriba en esta zona."}
+{"key": "exe/OV10#a44918", "es": "La zona de espera es adonde\nprimero pasan las cartas de\nbatalla desde la mano.\n\nUna carta de batalla normal solo\nse puede colocar en la zona de\nespera.\n\nSolo puedes poner hasta cuatro\ncartas en esta zona, así que\nelige bien dónde las colocas."}
+{"key": "exe/OV10#a449f8", "es": "La zona de situación es donde se\ncolocan las cartas de situación.\n\nSolo puedes poner hasta cuatro\ncartas en esta zona, así que\nelige bien dónde las colocas."}
+{"key": "exe/OV10#a44a88", "es": "El campo de batalla es donde las\ncartas de batalla entran en\nacción. Las cartas que se ponen\naquí entran en batalla\nautomáticamente.\n\nAquí se muestran datos de las\ncartas de batalla como HP y ATK,\ny los contadores de las cartas\nque atacan un turno sí y otro\nno."}
+{"key": "exe/OV10#a44b98", "es": "Salvo la mano, la chatarra, el\nmazo y la zona de Pérdidas, todo\nel tapete se llama campo. Poner\nuna carta desde la mano se dice\n«poner la carta en el campo»."}
+{"key": "exe/OV10#a44c50", "es": "Hay tres grandes tipos de\ncartas. Cada tipo se usa de\nforma distinta.\n\nVeamos los detalles."}
+{"key": "exe/OV10#a44d68", "es": "Se usan poniéndolas en la zona\nde espera y el campo de batalla.\nPuedes moverlas.\n\nSin cartas de batalla no se\npuede jugar Xeno Card."}
+{"key": "exe/OV10#a44e10", "es": "La carta de evento es vital:\npermite hacer varias cosas, como\nrecuperar el HP de tus cartas y\nestorbar a tu rival.\n\nSe puede usar de muchas formas.\nUna vez usada, la carta va a la\nchatarra."}
+{"key": "exe/OV10#a44f08", "es": "Como la carta de evento, la\ncarta de situación tiene muchos\nusos, como recuperar el HP de\ntus cartas y estorbar a tu\nrival. Cuando se usa, se pone en\nla zona de situación. La de\nevento pasa a la chatarra apenas\nse usa, pero la de situación se\nqueda en el campo."}
+{"key": "exe/OV10#a451a8", "es": "Este es el nombre de la carta.\nEn el mazo solo puede haber tres\ncartas con el mismo nombre.\n\nAdemás, si las cartas de batalla\ntienen nombre propio, como Ziggy\ny Shion, solo puede haber una de\nellas en el campo a la vez.\n\nSi la carta es destruida o sale\ndel campo, puedes volver a poner\notra."}
+{"key": "exe/OV10#a45455", "es": "Desconocido\n    Algo desconocido."}
+{"key": "exe/OV10#a45478", "es": "Antes de jugar una carta hay que\ncumplir ciertas condiciones.\n\nEsas condiciones se indican con\nmarcas de atributo. Debes tener\ncartas con los atributos\nrequeridos en tu campo de\nbatalla o zona de espera.\n\nPor ejemplo, para poner en el\ncampo una carta Shion de Nv. 10,\ndebe haber tres cartas «H» en el\ncampo de batalla o la zona de\nespera.\n\n\n\n                                   1/2"}
+{"key": "exe/OV10#a45600", "es": "Hay algunos requisitos\nespeciales. Por ejemplo, la\ncarta Bunnie de la derecha\nmuestra una condición de\natributo así:\n\nSignifica que cualquier atributo\ncumple la condición. En este\ncaso, debe haber dos cartas de\nbatalla en el campo, sin\nimportar el atributo. Algunas\ncartas tienen las condiciones\nescritas en el texto, así que\nlee bien.\n\n\n\n                                   2/2"}
+{"key": "exe/OV10#a45788", "es": "Debes pagar un costo para jugar\ntus cartas en el campo.\n\nEl número junto a «cost» indica\ncuántas cartas pasan del mazo a\nla pila de Pérdidas. Ten\ncuidado, porque si te quedas sin\ncartas en el mazo, pierdes."}
+{"key": "exe/OV10#a45880", "es": "La resistencia de las cartas de\nbatalla aparece junto a «HP».\n\nEl número baja con cada ataque.\nCuando se agota, la carta se\ndestruye y va a la chatarra.\n\nConviene mantener el HP de las\ncartas con otras que lo\nrecuperen. El HP impreso en la\ncarta es el valor máximo."}
+{"key": "exe/OV10#a459b0", "es": "ATK indica el poder de ataque.\n\nEl número junto a «ATK» son los\npuntos de daño que la carta\npuede causar.\n\nEl daño reduce el HP de la carta\nde batalla rival o la cantidad\nde cartas del mazo rival."}
+{"key": "exe/OV10#a45bbc", "es": "Ataca el mazo directo."}
+{"key": "exe/OV10#a45c43", "es": ".\n\nEl texto describe los poderes\nespeciales de cada carta.\n\nLos efectos del texto tienen\nprioridad sobre las reglas."}
+{"key": "exe/OV10#a45e82", "es": ".\n\nA veces, los turnos de ambos\njugadores se juntan y se llaman\nun «turno».\n\nLos jugadores se alternan para\njugar sus turnos.\n\nLas acciones de cada fase son\nidénticas para los dos\njugadores.\n                                   1/2"}
+{"key": "exe/OV10#a45f70", "es": "Un jugador puede distinguir su\nturno del turno del rival\nllamándolos «mi turno» y «turno\ndel rival».\n\nLas fases también se pueden\nllamar «mi fase» o «fase del\nrival».\n\n\n\n\n\n\n\n\n\n                                   2/2"}
+{"key": "exe/OV10#a46068", "es": "La fase de robo se realiza\nautomáticamente. Se roba una\ncarta del mazo y se añade a tu\nmano. Si no quedan cartas en el\nmazo después de robar, pierdes.\nLas fases de robo de cada\njugador se llaman «mi fase de\nrobo» y «fase de robo del\nrival».\n\nSi no se especifica, el término\nse refiere a ambas. Igual pasa\ncon las otras fases."}
+{"key": "exe/OV10#a46349", "es": "\npara terminar de mover."}
+{"key": "exe/OV10#a464d8", "es": "También a veces el rival usa una\ncarta de evento que anula tu\ncarta de evento, y viceversa.\n\nAnular una carta de evento se\nllama «bloqueo de\nevento». También se puede\nbloquear un bloqueo de evento.\n\nLas cartas de evento se pueden\nbloquear mientras haya cartas\npara bloquearlas.\n\n\n\n\n\n                                   2/3"}
+{"key": "exe/OV10#a46738", "es": "para usar su poder especial.\nLuego, sigue las indicaciones de\nla pantalla.\n\n\n\n\n                                   3/3"}
+{"key": "exe/OV10#a46859", "es": "Usa solo una carta de situación\ny una carta de batalla por turno\n(fase).\n\n\n\n\n\n\n                                   1/2"}
+{"key": "exe/OV10#a4693c", "es": ".\n\nLas cartas de batalla se colocan\nsolas en la zona de espera, y\nlas cartas de situación, en la\nzona de situación.\n\nLas excepciones son las cartas\ncon atributos G y W. Puedes\nelegir dónde colocarlas.\n\n\n\n\n                                   2/2"}
+{"key": "exe/OV10#a46c88", "es": "Si el HP de una carta de batalla\nllega a 0 tras una batalla, se\nconsidera destruida y va a la\nchatarra.\n\nSi el mazo recibe daño, se sacan\nde él tantas cartas como puntos\nde daño. Si no quedan cartas en\nel mazo, pierdes.\n\nLa clave del juego es evitar que\nataquen el mazo y que destruyan\nlas cartas de batalla.\n\n\n\n\n                                   2/2"}
+{"key": "exe/OV10#a46e28", "es": "Si tienes más de seis cartas en\nla mano, debes descartar las que\nsobren.\n\nSi el juego te deja robar una\ncarta al final de un turno, la\nmano se ajusta después de\nrobarla.\n\nAsí termina el turno. El turno\ndel rival transcurre igual."}
+{"key": "exe/OV10#a46f91", "es": "Ahora explicaremos cómo usar dos\ntipos de cartas especiales: las\nde batalla W y G."}
+{"key": "exe/OV10#a46fe8", "es": "A diferencia de otras cartas de\nbatalla, la carta de arma no se\npuede usar sola.\n\nSi hay una carta de batalla\ncompatible en el campo, puedes\ncombinarla con ella (equiparla).\nPuedes ponerla en la zona de\nespera o en el campo de batalla.\n\nUna vez equipada, el arma no se\npuede quitar, salvo que la\nreemplace otra.\n\n\n\n\n                                   1/2"}
+{"key": "exe/OV10#a4723a", "es": ".\n\nCuando la carta de batalla tiene\nequipada una carta de arma,\npierde su poder de ataque y solo\nse usa el del arma.\n\n\n\n\n\n                                   2/2"}
+{"key": "exe/OV10#a47300", "es": "A diferencia de otras cartas,\nlas de batalla G (Gnosis) se\npueden colocar en zonas\ndistintas de la zona de espera.\n\nLa desventaja es que hay que\ndescartar varias cartas de\nbatalla para desplegar una G.\n\nEl número de cartas a descartar\nse indica en el texto. Sigue las\nindicaciones de la pantalla y\nelige las que vas a descartar.\nLuego, elige la zona donde poner\nla carta."}
+{"key": "exe/OV10#a47470", "es": "Ahora explicaremos algunos\ntérminos especiales:\n\nAtravesar\n\nDerribo\n\nMarca E\n\nBloqueo de evento"}
+{"key": "exe/OV10#a474c0", "es": "El texto de una carta de batalla\npuede incluir la palabra\n«atraviesan».\n\nNormalmente, en una batalla un\nataque no pasa más allá del\nrival golpeado. Pero si dice\n«atraviesan», el daño sobrante\npasa a las cartas o\nal mazo que están detrás."}
+{"key": "exe/OV10#a475c8", "es": "El texto de una carta de batalla\npuede incluir las palabras\n«carta derribada» o «derriba la\ncarta rival».\n\nUna carta derribada muestra una\nmarca de derribo.\n\nNo puede atacar y el efecto de\nsu texto queda anulado. Vuelve a\nla normalidad al final de tu\nfase de batalla."}
+{"key": "exe/OV10#a476d8", "es": "Una carta de batalla o carta de\nsituación recién puesta en el\ncampo de batalla muestra una\nmarca E.\n\nLa marca E desaparece justo\nantes de tu fase de batalla.\nEstas cartas corren riesgo\nporque hay ataques dirigidos a\nlas cartas con esta marca.\n\nLas cartas con marca E no se\npueden mover y su texto no tiene\nefecto."}
+{"key": "exe/OV10#a47818", "es": "Anular una carta de evento se\nllama «bloqueo de evento».\n\nLas dos cartas que pueden\nbloquear eventos son «Correo de\nMiyuki» y «Canción de la chica\nmisteriosa».\n\nTambién se puede bloquear un\nbloqueo de evento. Entonces, la\ncarta bloqueada primero se\nactiva. Se puede seguir\nbloqueando mientras haya cartas\nde estas."}
+{"key": "exe/OV10#a47968", "es": "Las cartas de este juego se\nconsiguen en ciertas tiendas.\n\nLas cartas obtenidas hay que\nabrirlas antes de usarlas. Elige\n«Abrir cartas» en el menú del\njuego para abrir sobres nuevos.\n\nTen en cuenta que solo puedes\ntener tres de cada carta; las\nque sobren se venderán."}
+{"key": "exe/OV10#a47a90", "es": "Puedes ver todas tus cartas\neligiendo «Ver cartas».\n\nHay 148 cartas en total, ¡así\nque intenta juntarlas todas!"}
+{"key": "exe/OV10#a47c20", "es": "\npara quitar cartas."}
+{"key": "exe/OV10#a47c40", "es": "Puedes guardar hasta cinco mazos\ncreados durante el juego. Estos\nmazos no se guardan en la Memory\nCard (PS2) durante el juego de\ncartas, así que los datos se\nperderán si se apaga la consola\no se presiona el botón RESET.\n\nPara guardar los mazos en la\nMemory Card (PS2), debes ir a un\npunto de guardado y guardar la\npartida."}
+{"key": "exe/OV10#a47d80", "es": "En el Duelo de 2 jugadores, las\njugadas del segundo jugador se\npueden hacer con el control\n2P.\n\nMientras un jugador mira sus\ncartas, el otro debería procurar\nno mirar."}
+{"key": "exe/OV10#a47f00", "es": "¿QUÉ ES XENO CARD?"}
+{"key": "exe/OV10#a47f18", "es": "CONTROLES"}
+{"key": "exe/OV10#a47f28", "es": "RESUMEN DE LAS CARTAS"}
+{"key": "exe/OV10#a47f38", "es": "DESARROLLO DE LA PARTIDA"}
+{"key": "exe/OV10#a47f50", "es": "DESARROLLO: FASE"}
+{"key": "exe/OV10#a47f68", "es": "DESARROLLO: TURNO"}
+{"key": "exe/OV10#a47f80", "es": "COLOCACIÓN DE LAS CARTAS"}
+{"key": "exe/OV10#a47f98", "es": "MAZO"}
+{"key": "exe/OV10#a47fa0", "es": "PILA DE PÉRDIDAS"}
+{"key": "exe/OV10#a47fb0", "es": "MANO"}
+{"key": "exe/OV10#a47fb8", "es": "CHATARRA"}
+{"key": "exe/OV10#a47fc8", "es": "ZONA DE ESPERA"}
+{"key": "exe/OV10#a47fd8", "es": "ZONA DE SITUACIÓN"}
+{"key": "exe/OV10#a47fe8", "es": "CAMPO DE BATALLA"}
+{"key": "exe/OV10#a47ff8", "es": "CAMPO"}
+{"key": "exe/OV10#a48000", "es": "CARTA"}
+{"key": "exe/OV10#a48008", "es": "CARTA DE BATALLA"}
+{"key": "exe/OV10#a48018", "es": "CARTA DE EVENTO"}
+{"key": "exe/OV10#a48028", "es": "CARTA DE SITUACIÓN"}
+{"key": "exe/OV10#a48038", "es": "DETALLES"}
+{"key": "exe/OV10#a48040", "es": "TIPOS"}
+{"key": "exe/OV10#a48048", "es": "NOMBRES"}
+{"key": "exe/OV10#a48050", "es": "ATRIBUTOS"}
+{"key": "exe/OV10#a48060", "es": "REQUISITOS"}
+{"key": "exe/OV10#a48070", "es": "REQUISITOS"}
+{"key": "exe/OV10#a48080", "es": "COSTO"}
+{"key": "exe/OV10#a48090", "es": "ATK"}
+{"key": "exe/OV10#a48098", "es": "TIPO DE ATAQUE"}
+{"key": "exe/OV10#a480a8", "es": "TEXTO"}
+{"key": "exe/OV10#a480b0", "es": "CÓMO JUGAR"}
+{"key": "exe/OV10#a480c0", "es": "TURNOS DE 1P Y 2P"}
+{"key": "exe/OV10#a480d0", "es": "TURNOS DE 1P Y 2P"}
+{"key": "exe/OV10#a480e0", "es": "FASE DE ROBO"}
+{"key": "exe/OV10#a480f0", "es": "FASE DE MOVIMIENTO"}
+{"key": "exe/OV10#a48100", "es": "FASE DE EVENTO"}
+{"key": "exe/OV10#a48110", "es": "FASE DE EVENTO"}
+{"key": "exe/OV10#a48120", "es": "FASE DE EVENTO"}
+{"key": "exe/OV10#a48130", "es": "FASE DE DESPLIEGUE"}
+{"key": "exe/OV10#a48140", "es": "FASE DE DESPLIEGUE"}
+{"key": "exe/OV10#a48150", "es": "FASE DE BLOQUEO"}
+{"key": "exe/OV10#a48160", "es": "FASE DE BATALLA"}
+{"key": "exe/OV10#a48170", "es": "FASE DE BATALLA"}
+{"key": "exe/OV10#a48180", "es": "FASE DE AJUSTE"}
+{"key": "exe/OV10#a48190", "es": "CARTA ESPECIAL"}
+{"key": "exe/OV10#a481a0", "es": "CARTA DE BATALLA: ARMAS"}
+{"key": "exe/OV10#a481b8", "es": "CARTA DE BATALLA: ARMAS"}
+{"key": "exe/OV10#a481d0", "es": "CARTA DE BATALLA: GNOSIS"}
+{"key": "exe/OV10#a481e8", "es": "TERMINOLOGÍA"}
+{"key": "exe/OV10#a481f8", "es": "ATRAVESAR"}
+{"key": "exe/OV10#a48208", "es": "DERRIBO"}
+{"key": "exe/OV10#a48210", "es": "MARCA E"}
+{"key": "exe/OV10#a48218", "es": "BLOQUEO DE EVENTO"}
+{"key": "exe/OV10#a48228", "es": "ABRIR CARTAS"}
+{"key": "exe/OV10#a48238", "es": "VER CARTAS"}
+{"key": "exe/OV10#a48248", "es": "CREAR MAZOS"}
+{"key": "exe/OV10#a48258", "es": "GUARDAR MAZOS"}
+{"key": "exe/OV10#a48268", "es": "DUELO DE 2 JUGADORES"}
+{"key": "exe/OV10#a48278", "es": "ELEGIR MAZOS"}
+{"key": "exe/OV10#a48288", "es": "RESUMEN DE XENO CARD"}
+{"key": "exe/OV10#a482a0", "es": "COLOCACIÓN DE LAS CARTAS"}
+{"key": "exe/OV10#a482b8", "es": "CARTAS"}
+{"key": "exe/OV10#a482c0", "es": "CÓMO JUGAR"}
+{"key": "exe/OV10#a482d0", "es": "CARTAS ESPECIALES"}
+{"key": "exe/OV10#a489ed", "es": " Elige una Shion de Nv. 10."}
+{"key": "exe/OV10#a48a15", "es": " Elige una carta para devolverla a la mano."}
+{"key": "exe/OV10#a48a4d", "es": " Elige una carta para añadirla a la mano."}
+{"key": "exe/OV10#a48a85", "es": " Elige una carta de la mano para descartarla."}
+{"key": "exe/OV10#a48abd", "es": " Elige una carta para devolverla a la mano."}
+{"key": "exe/OV10#a48af5", "es": " Elige la carta que vas a reemplazar."}
+{"key": "exe/OV10#a48b25", "es": " Elige una carta para recuperar su HP."}
+{"key": "exe/OV10#a48b55", "es": " Elige una carta para duplicar su ATK."}
+{"key": "exe/OV10#a48b85", "es": " Elige la carta que vas a atacar."}
+{"key": "exe/OV10#a48bad", "es": " Elige la carta a derribar."}
+{"key": "exe/OV10#a48bd5", "es": " Elige una carta para quitarle el derribo."}
+{"key": "exe/OV10#a48c0d", "es": " Elige la carta que vas a descartar."}
+{"key": "exe/OV10#a48c3d", "es": " Elige la carta de arma que vas a descartar."}
+{"key": "exe/OV10#a48c75", "es": " Elige una carta que vuelva a la zona de espera."}
+{"key": "exe/OV10#a48cfd", "es": " １P robará una carta."}
+{"key": "exe/OV10#a48d1d", "es": " １P puede cambiar una carta de su mano."}
+{"key": "exe/OV10#a48d4d", "es": " １P puede mover sus cartas de batalla."}
+{"key": "exe/OV10#a48d85", "es": " １P: usar carta de situación o batalla."}
+{"key": "exe/OV10#a48db5", "es": " １P puede usar carta de evento o texto de carta."}
+{"key": "exe/OV10#a48ded", "es": " １P puede usar carta de evento."}
+{"key": "exe/OV10#a48e15", "es": " ２P puede usar carta de evento."}
+{"key": "exe/OV10#a48e3d", "es": " Batalla en curso."}
+{"key": "exe/OV10#a48e5d", "es": " ２P robará una carta."}
+{"key": "exe/OV10#a48e7d", "es": " ２P puede cambiar una carta de su mano."}
+{"key": "exe/OV10#a48ead", "es": " ２P puede mover sus cartas de batalla."}
+{"key": "exe/OV10#a48ee5", "es": " ２P: usar carta de situación o batalla."}
+{"key": "exe/OV10#a48f15", "es": " ２P: usar carta de evento o texto de carta."}
+{"key": "exe/OV10#a48f8c", "es": "@@Error de fase"}
+{"key": "exe/OV10#a48fa4", "es": "@@Error al colocar"}
+{"key": "exe/OV10#a48fbc", "es": "@@Error al mover"}
+{"key": "exe/OV10#a48fd4", "es": "@@Error de orden"}
+{"key": "exe/OV10#a48fec", "es": "@@Error al colocar o usar"}
+{"key": "exe/OV10#a490b5", "es": "No puedes usar esta carta"}
+{"key": "exe/OV10#a490d5", "es": "en esta fase."}
+{"key": "exe/OV10#a490ed", "es": "No puedes poner esta carta"}
+{"key": "exe/OV10#a4910d", "es": "en el campo en esta fase."}
+{"key": "exe/OV10#a4912d", "es": "Ya tienes carta de batalla"}
+{"key": "exe/OV10#a4914d", "es": "en el campo."}
+{"key": "exe/OV10#a49165", "es": "Esta carta de batalla se limita"}
+{"key": "exe/OV10#a4918d", "es": "a una por turno."}
+{"key": "exe/OV10#a491a5", "es": "Ya tienes carta de situación"}
+{"key": "exe/OV10#a491cd", "es": "en el campo."}
+{"key": "exe/OV10#a491e5", "es": "Esta carta de situación"}
+{"key": "exe/OV10#a49205", "es": "se limita a una por turno."}
+{"key": "exe/OV10#a49225", "es": "No queda espacio libre"}
+{"key": "exe/OV10#a49245", "es": "para la carta."}
+{"key": "exe/OV10#a4925d", "es": "No tienes cartas jugables."}
+{"key": "exe/OV10#a49285", "es": "Fin de la fase."}
+{"key": "exe/OV10#a4929d", "es": "Aún quedan cartas que"}
+{"key": "exe/OV10#a492bd", "es": "puedes usar."}
+{"key": "exe/OV10#a492d5", "es": "No se cumple lo necesario"}
+{"key": "exe/OV10#a492f5", "es": "para usar esta carta."}
+{"key": "exe/OV10#a49315", "es": "No puedes mover cartas"}
+{"key": "exe/OV10#a49335", "es": "por efecto de una carta."}
+{"key": "exe/OV10#a49355", "es": "No puedes usar su texto."}
+{"key": "exe/OV10#a4937d", "es": "No puedes usar el texto de"}
+{"key": "exe/OV10#a4939d", "es": "la carta ahora."}
+{"key": "exe/OV10#a493b5", "es": "Omitiendo fase de batalla"}
+{"key": "exe/OV10#a493d5", "es": "por efecto de una carta."}
+{"key": "exe/OV10#a493fd", "es": "No puedes poner dos de"}
+{"key": "exe/OV10#a4941d", "es": "estas cartas en el campo."}
+{"key": "exe/OV10#a4943d", "es": "Solo puedes intercambiar cartas"}
+{"key": "exe/OV10#a49465", "es": "en el campo de batalla."}
+{"key": "exe/OV10#a49485", "es": "¿Bloquear la carta de"}
+{"key": "exe/OV10#a494a5", "es": "evento rival?"}
+{"key": "exe/OV10#a494bd", "es": "Usando su efecto."}
+{"key": "exe/OV10#a494dd", "es": "¿Esta carta?"}
+{"key": "exe/OV10#a494f5", "es": "¿Tirar esta carta?"}
+{"key": "exe/OV10#a49515", "es": "¿Añadir esta carta a tu mano?"}
+{"key": "exe/OV10#a49545", "es": "No tienes cartas para"}
+{"key": "exe/OV10#a49565", "es": "jugar en esta fase."}
+{"key": "exe/OV10#a49585", "es": "Evento exitoso."}
+{"key": "exe/OV10#a4959d", "es": "Puedes usar su efecto."}
+{"key": "exe/OV10#a495c5", "es": "Evento bloqueado."}
+{"key": "exe/OV10#a495dd", "es": "Este evento fue bloqueado."}
+{"key": "exe/OV10#a49605", "es": "Esta carta fue descartada."}
+{"key": "exe/OV10#a4962d", "es": "¿Esta mano?"}
+{"key": "exe/OV10#a49645", "es": "Quedan 3 ocasiones para"}
+{"key": "exe/OV10#a49665", "es": "Quedan 2 ocasiones para"}
+{"key": "exe/OV10#a49685", "es": "Queda 1 ocasión para"}
+{"key": "exe/OV10#a496a5", "es": "cambiar tu mano inicial."}
+{"key": "exe/OV10#a496cd", "es": "Ejecutando el texto de la carta."}
+{"key": "exe/OV10#a496fd", "es": "El efecto del texto se perdió."}
+{"key": "exe/OV10#a4972d", "es": "No puedes usar el texto de una"}
+{"key": "exe/OV10#a49755", "es": "carta derribada."}
+{"key": "exe/OV10#a4976d", "es": "¿Terminar fase?"}
+{"key": "exe/OV10#a497c6", "es": "Aceptar"}
+{"key": "exe/OV10#a497f0", "es": "Cambiar"}
+{"key": "exe/OV10#a49805", "es": "Fin de esta fase."}
+{"key": "exe/OV10#a4c790", "es": " Ayuda"}
+{"key": "exe/OV10#a4c798", "es": " Opciones"}
+{"key": "exe/OV10#a4c7a8", "es": "   Terminar fase"}
+{"key": "exe/OV10#a4c7b8", "es": " Fin del juego"}
+{"key": "exe/OV10#a4c818", "es": " Indicador de turno: sí"}
+{"key": "exe/OV10#a4c830", "es": " Indicador de turno: no"}
+{"key": "exe/OV10#a4c848", "es": "Giro automático: no"}
+{"key": "exe/OV10#a4c858", "es": "Giro aut.: sí"}
+{"key": "exe/OV10#a4c930", "es": "Ayuda"}
+{"key": "exe/OV10#a4c938", "es": "U.M.N."}
+{"key": "exe/OV10#a4c958", "es": " Juego"}
+{"key": "exe/OV10#a4c960", "es": " Carta"}
+{"key": "exe/OV10#a4c968", "es": " Salir"}
+{"key": "exe/OV10#a4c970", "es": "Exhibición"}
+{"key": "exe/OV10#a4c980", "es": "Torneo"}
+{"key": "exe/OV10#a4c990", "es": "Duelo 2P"}
+{"key": "exe/OV10#a4c9a0", "es": "Cambiar fondo"}
+{"key": "exe/OV10#a4c9b0", "es": "Crear mazo"}
+{"key": "exe/OV10#a4c9c0", "es": "Abrir cartas"}
+{"key": "exe/OV10#a4c9d0", "es": "Ver cartas"}
+{"key": "exe/OV10#a4c9e0", "es": "Tutorial"}
+{"key": "exe/OV10#a4cb42", "es": "¿Salir?"}
+{"key": "exe/OV10#a4cb50", "es": "El premio es 1 sobre de cartas si te detienes aquí."}
+{"key": "exe/OV10#a4cb80", "es": "El premio son 2 sobres de cartas si te detienes aquí."}
+{"key": "exe/OV10#a4cbb0", "es": "El premio son 3 sobres de cartas si te detienes aquí."}
+{"key": "exe/OV10#a4cbe0", "es": "El premio son 4 sobres de cartas si te detienes aquí."}
+{"key": "exe/OV10#a4cc15", "es": "Elige un rival."}
+{"key": "exe/OV10#a4cc35", "es": "¿Está bien?"}
+{"key": "exe/OV10#a4cc4d", "es": "Comienza la 2.ª ronda."}
+{"key": "exe/OV10#a4cc6d", "es": "Comienza la 3.ª ronda."}
+{"key": "exe/OV10#a4cc8d", "es": "Comienza la 4.ª ronda."}
+{"key": "exe/OV10#a4ccad", "es": "Comienza la ronda final."}
+{"key": "exe/OV10#a4cccd", "es": "Felicidades. Tu premio es: "}
 {"key": "exe/OV10#a4ccf5", "es": "Sobre de cartas #821"}
 {"key": "exe/OV10#a4cd0d", "es": "Sobre de cartas #822"}
+{"key": "exe/OV10#a4cd25", "es": "１ Carta promocional"}
 {"key": "exe/OV10#a4cd45", "es": "Circuito afinado"}
+{"key": "exe/OV10#a4cd5d", "es": "Lo siento, perdiste. Premio: "}
+{"key": "exe/OV10#a4cd85", "es": "Nada."}
+{"key": "exe/OV10#a4cdad", "es": "Premio: 1 Sobre de cartas #821."}
+{"key": "exe/OV10#a4cdd5", "es": "Premio: 1 Sobre de cartas #822."}
+{"key": "exe/OV10#a4cdfd", "es": "Crear mazo"}
+{"key": "exe/OV10#a4ce15", "es": "¿Dejar de crear mazo?"}
+{"key": "exe/OV10#a4ce3d", "es": "¿Cargar?"}
+{"key": "exe/OV10#a4ce75", "es": "Guardado"}
+{"key": "exe/OV10#a4cee8", "es": "Mazo 1P"}
+{"key": "exe/OV10#a4cf40", "es": "Mazo 2P"}
+{"key": "exe/OV10#a4cf48", "es": "Jugar"}
+{"key": "exe/OV10#a4d714", "es": "Mazo"}
+{"key": "exe/OV10#a4d724", "es": "Chatarra"}
+{"key": "exe/OV10#a4d7cd", "es": "Elige la carta a descartar."}
+{"key": "exe/OV10#a4da7d", "es": "Elige un mazo para cargar."}
 {"key": "exe/OV10#a4dac4", "es": "Anular"}
+{"key": "exe/OV10#a4dadd", "es": "¿Este mazo?"}
+{"key": "exe/OV10#a4daf5", "es": "Elige dónde guardar."}
+{"key": "exe/OV10#a4db15", "es": "Elige el mazo a cargar."}
+{"key": "exe/OV10#a4db44", "es": "¿Terminaste de abrir?"}
+{"key": "exe/OV10#a4dc25", "es": "No tienes sobres de cartas que abrir."}
+{"key": "exe/OV10#a4dc54", "es": "Abrir"}
+{"key": "exe/OV10#a4dc88", "es": "Aceptar"}
+{"key": "exe/OV10#a4dc95", "es": "Número de sobres: "}
+{"key": "exe/OV10#a4dcbc", "es": "Abrir "}
+{"key": "exe/OV10#a4dccd", "es": "Solo puedes tener hasta 3 cartas iguales."}
+{"key": "exe/OV10#a4dcfd", "es": " cartas vend. a "}
+{"key": "exe/OV10#a4e300", "es": "Índice de ayuda"}
+{"key": "exe/OV10#a4e310", "es": "Temas"}
+{"key": "exe/OV10#a4e4a0", "es": "Tutorial"}
+{"key": "exe/OV10#a4f06d", "es": "Cartas a descartar:"}
+{"key": "exe/OV10#a4f08d", "es": "¿Dónde quieres ponerla?"}
+{"key": "exe/OV10#a4f10d", "es": "Cartas a descartar: ２"}
+{"key": "exe/OV10#a4f12d", "es": "Cartas a descartar: １"}
+{"key": "exe/OV10#a4f2f5", "es": "¿Bloquear evento?"}
+{"key": "exe/OV10#a4f30d", "es": "Bloqueado. ¿Bloquear más?"}
