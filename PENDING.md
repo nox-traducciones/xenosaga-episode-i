@@ -81,3 +81,20 @@ Lote u-m-n-002, para ver en pantalla:
 
 - [ ] `sed/umn/0010#002`, `#008`, `0024#002`, `0018#010`, `0020#012` (traductor): códigos `#47`, `#52`, `#49`, `#821`, `#822` dejados tal cual; ver qué dibujan.
 - [ ] `sed/umn/0023#010`, `0024#012` (traductor): ver que se dibujen la ê y la à de «Prêt-à-porter» y el corte del nombre del torneo.
+
+Lote u-m-n-003, líneas delicadas (solución provisional, ya guardada en `translation/`):
+
+- [ ] `sed/umn/0035#010` (delicadas, E-23, E-20, E-1): «I am a fan of Dr. Andreas, a mere lowbrow who has decided to invest in ACM.» → «Admiro al Dr. Andreas y, superficial como soy, decidí invertir en ACM.» Antes: «Soy admiradora del Dr. Andreas, una simple inculta que ha decidido invertir en ACM.» Por qué: es una de las tres respuestas de Shion a la oferta de inversión de `0034`, y cada una da su motivo; el de ACM es ser fan del doctor, y *a mere lowbrow* es ella burlándose de sí misma por invertir por eso. La versión japonesa lo confirma (E-1, sujeto): *ミーハーな私*, algo como «la fan superficial que soy». «Inculta» sonaba a insulto y, pegada al doctor, parecía describirlo a él; «superficial como soy» hace el mismo chiste, es claramente ella y no marca género. El japonés también explica quién es el doctor, pero el inglés no lo dice y no se agrega (E-3). Alternativa: «Soy admiradora del Dr. Andreas, una simple fanática que decidió invertir en ACM», más cerca de la forma del original.
+- [ ] `sed/umn/0030#018` (delicadas, E-23, E-20): «mined planets are prone to being targets of yakuza» → «los planetas donde hay minas suelen ser blanco de la yakuza» (sin cambios). Por qué: *yakuza* se usa en español igual que en inglés y se entiende en toda América, así que la referencia funciona sin adaptarla; el mundo del juego ya tiene nombres de raíz japonesa (Sugiyama Securities, New Sendai), y la versión japonesa también dice *ヤクザ*. Alternativa: «suelen ser blanco de las mafias», un término general sin el matiz japonés (en el japonés, *ヤクザ* va junto a «asaltantes armados», que el inglés no trae y no se agrega).
+
+Lote u-m-n-003, decisiones del traductor sin regla (ya guardadas en `translation/`):
+
+- [ ] `sed/umn/0025` a `0048` (traductor, E-): tratos. De usted: correos de inversiones y dividendos (`0025`, `0034`, `0038`-`0040`, `0045`-`0047`), avisos de Vector N.S.S. (`0029`), informe de la IA (`0030#022`), publicidad (`0042`) y avisos de I+D (`0043`, `0044`, `0048`). Las respuestas del remitente van en primera persona, con asuntos en futuro (`0026`-`0028`, `0035`-`0037`). → confirmar.
+- [ ] `sed/umn/0029`-`0048` (traductor y revisor, G-): términos sin glosario. «IA Extraordinaria», «satélite generador de energía» (en la tabla, «Satélite gen. de energía LS13»), *Site* → «Zona» en el rótulo, «impulsores de masa», «naves Battle Free Gate», «acorazados espaciales», «concentrador del muelle», «placa EC», «Artículos de la Federación Galáctica», «planeta gaseoso Zol», «carguero (espacial)», «guardián», *I.T.* → «TI», «Grupo de Investigación de Computación Dispersa» (¿o «distribuida»?), «Universidad Dobson», «middleware», «mainframe», «OEM», «matriz» (*array*), «A quien corresponda:», «Permiso para usar Técnica», «Feria Encephareaks», «Nuevo mapa añadido»; quedan en inglés «Chemical Union Distribution Center», «R・DRILL» y «F・BSHOT». → aprobar y pasar al glosario.
+- [ ] `sed/umn/0038#012` (revisor): *munitions appropriations* es ambiguo («partidas de armamento destinadas al acelerador» o destinar el acelerador a uso armamentístico). → confirmar la lectura.
+
+Lote u-m-n-003, para ver en pantalla:
+
+- [ ] `sed/umn/0030`, `0041`, `0044#016`, `0047#014`, `0048#010` (traductor y revisor, T-3): tablas y cajas.
+- [ ] `sed/umn/0030#014` (corrector): paréntesis que abre en ancho normal y cierra en ancho completo, como en el original; `0028#010`, nombre propio partido con guion.
+- [ ] `sed/umn/0042` (traductor): código `#48` en «PAC-MAN#48».
