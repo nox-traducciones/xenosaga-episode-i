@@ -1,21 +1,264 @@
+{"key": "exe/OV01#a43ce8", "es": "Inmóvil por «Sin energía»"}
+{"key": "exe/OV01#a43ec0", "es": "Cambió a "}
+{"key": "exe/OV01#a44028", "es": "Obtiene "}
+{"key": "exe/OV01#a44058", "es": "Robó "}
+{"key": "exe/OV01#a44060", "es": "¡No se pudo robar nada!"}
+{"key": "exe/OV01#a46758", "es": "Lista de Éter"}
+{"key": "exe/OV01#a46768", "es": "Objetos"}
+{"key": "exe/OV01#a468e8", "es": "Estado"}
+{"key": "exe/OV01#a46900", "es": "Aire"}
+{"key": "exe/OV01#a46908", "es": "Línea"}
+{"key": "exe/OV01#a46910", "es": "Cerca"}
+{"key": "exe/OV01#a46920", "es": "Perf."}
+{"key": "exe/OV01#a46928", "es": "Cort."}
+{"key": "exe/OV01#a46930", "es": "Golpe"}
 {"key": "exe/OV01#a46938", "es": "Láser"}
+{"key": "exe/OV01#a46940", "es": "Esp."}
+{"key": "exe/OV01#a46948", "es": "Rayo"}
+{"key": "exe/OV01#a46950", "es": "Fuego"}
+{"key": "exe/OV01#a46958", "es": "Hielo"}
+{"key": "exe/OV01#a46978", "es": "Menú"}
+{"key": "exe/OV01#a46c28", "es": "Uno mismo\nAumenta 50% la velocidad"}
+{"key": "exe/OV01#a46c40", "es": "Impulso veloz"}
+{"key": "exe/OV01#a46c50", "es": "Un enemigo/1 sola vez\n80% de prob. de Golpe crítico contra enemigos M"}
+{"key": "exe/OV01#a46c90", "es": "Marca roja"}
+{"key": "exe/OV01#a46ca0", "es": "Uno mismo/1 sola vez\nRecuperación de HP y EP x2"}
+{"key": "exe/OV01#a46cc8", "es": "Carga X"}
+{"key": "exe/OV01#a46cd8", "es": "Uno mismo\nFoco en Atq. etérico"}
+{"key": "exe/OV01#a46cf0", "es": "Cambio etérico B"}
+{"key": "exe/OV01#a46d00", "es": "Uno mismo\nFoco en Def. etérica"}
+{"key": "exe/OV01#a46d18", "es": "Cambio etérico A"}
+{"key": "exe/OV01#a46d28", "es": "Uno mismo\nRecuperación de HP/Media"}
+{"key": "exe/OV01#a46d40", "es": "Recarga"}
+{"key": "exe/OV01#a46d50", "es": "Uno mismo\nAumenta Fue./Def. si MOMO está detrás"}
+{"key": "exe/OV01#a46d80", "es": "Guardaespaldas"}
+{"key": "exe/OV01#a46d90", "es": "Uno mismo\nFoco en Def. Fís."}
+{"key": "exe/OV01#a46da8", "es": "Mi defensa"}
+{"key": "exe/OV01#a46db8", "es": "Reserva"}
+{"key": "exe/OV01#a46dc0", "es": "Todos los enemigos/1 vez por combate\nInvoca a Gran Joe"}
+{"key": "exe/OV01#a46df0", "es": "Buster Joe"}
+{"key": "exe/OV01#a46e00", "es": "Un enemigo/1 vez por combate\nInvoca a Gran Joe"}
+{"key": "exe/OV01#a46e30", "es": "Magnum Joe"}
+{"key": "exe/OV01#a46e40", "es": "Máquina veloz"}
+{"key": "exe/OV01#a46e50", "es": "Un aliado\nBloquea cambios de estado y efectos de apoyo"}
+{"key": "exe/OV01#a46e80", "es": "Cierre de moneda"}
+{"key": "exe/OV01#a46e90", "es": "Un enemigo\nAnula los hechizos de enemigos B y G"}
+{"key": "exe/OV01#a46eb8", "es": "Misty"}
+{"key": "exe/OV01#a46ec0", "es": "Un enemigo\nBaja la Evasión de enemigos B y G"}
+{"key": "exe/OV01#a46ee8", "es": "Cadena"}
+{"key": "exe/OV01#a46ef0", "es": "Un enemigo\nRoba objetos"}
+{"key": "exe/OV01#a46f08", "es": "Bolsillo psíquico"}
+{"key": "exe/OV01#a46f18", "es": "Uno mismo/1 sola vez\nRevive si hay un personaje femenino detrás"}
+{"key": "exe/OV01#a46f50", "es": "Dandismo"}
+{"key": "exe/OV01#a46f60", "es": "Un enemigo o aliado\nAumenta 25% el efecto de Éter "}
+{"key": "exe/OV01#a46f90", "es": "Llamarada etérica"}
+{"key": "exe/OV01#a46fa0", "es": "Uno mismo\nAumenta Atq. Fís."}
+{"key": "exe/OV01#a46fb8", "es": "Brazo psíquico"}
+{"key": "exe/OV01#a46fc8", "es": "Todos los enemigos/1 vez por Luz Estelar\nAtq. etérico No elemental"}
+{"key": "exe/OV01#a47000", "es": "Bunnie estelar"}
+{"key": "exe/OV01#a47010", "es": "Un enemigo/Solo durante Luz Estelar\nAtq. etérico No elemental"}
+{"key": "exe/OV01#a47048", "es": "Campana estelar"}
+{"key": "exe/OV01#a47058", "es": "Uno mismo/1 vez por combate\nUsa el poder de la luz estelar para transformarse"}
+{"key": "exe/OV01#a47090", "es": "Luz Estelar"}
+{"key": "exe/OV01#a470a0", "es": "Un aliado/1 vez por Viento Estelar\nAP MÁX."}
+{"key": "exe/OV01#a470c8", "es": "Acción estelar"}
+{"key": "exe/OV01#a470d8", "es": "Todos los aliados/Solo durante Viento Estelar\nReduce 25% el efecto de Éter"}
+{"key": "exe/OV01#a47110", "es": "Velo estelar"}
+{"key": "exe/OV01#a47120", "es": "Uno mismo/1 vez por combate\nUsa el poder del viento estelar para transformarse"}
+{"key": "exe/OV01#a47158", "es": "Viento Estelar"}
+{"key": "exe/OV01#a47168", "es": "Un enemigo\nReduce 50% la acción de enemigos M"}
+{"key": "exe/OV01#a47190", "es": "Láser chatarra"}
+{"key": "exe/OV01#a471a0", "es": "Un aliado\nRevivir + recuperación de HP/Baja"}
+{"key": "exe/OV01#a471c8", "es": "Refinar"}
+{"key": "exe/OV01#a471d0", "es": "Uno mismo\nUn regalo del cielo"}
+{"key": "exe/OV01#a471e8", "es": "Plegaria"}
+{"key": "exe/OV01#a471f0", "es": "Un enemigo\nDuerme a los pilotos de enemigos M"}
+{"key": "exe/OV01#a47218", "es": "Láser oveja"}
+{"key": "exe/OV01#a47228", "es": "Un enemigo\nAtq. etérico No elemental"}
+{"key": "exe/OV01#a47250", "es": "Estrella milagrosa"}
+{"key": "exe/OV01#a47260", "es": "Un enemigo o aliado\nRecuperación de HP/Media"}
+{"key": "exe/OV01#a47280", "es": "Disparo vital"}
+{"key": "exe/OV01#a47290", "es": "Todos los enemigos\nAtaca + elimina todos los cambios de estado"}
+{"key": "exe/OV01#a472c0", "es": "Luz y alas"}
+{"key": "exe/OV01#a472d8", "es": "Todos los enemigos\nReinicia tiempo de ataque y espera"}
+{"key": "exe/OV01#a47300", "es": "Cataclismo"}
+{"key": "exe/OV01#a47310", "es": "Un enemigo\nReduce recuperación de HP (1/2)"}
+{"key": "exe/OV01#a47338", "es": "Juicio supremo"}
+{"key": "exe/OV01#a47350", "es": "Todos los aliados/1 vez por combate\nRevivir"}
+{"key": "exe/OV01#a47370", "es": "Mejor aliado"}
+{"key": "exe/OV01#a47388", "es": "Un enemigo/Rayo\nAtq. etérico de Rayo"}
+{"key": "exe/OV01#a473b0", "es": "Alas de rayo"}
+{"key": "exe/OV01#a473c8", "es": "Un enemigo/Fuego\nAtq. etérico de Fuego"}
+{"key": "exe/OV01#a473e8", "es": "Alas de llama"}
+{"key": "exe/OV01#a473f8", "es": "Todos los aliados\nElimina todos los cambios de estado"}
+{"key": "exe/OV01#a47420", "es": "Tormenta purificadora"}
+{"key": "exe/OV01#a47438", "es": "Un enemigo/Hielo\nAtq. etérico de Hielo"}
+{"key": "exe/OV01#a47458", "es": "Alas de hielo"}
+{"key": "exe/OV01#a47470", "es": "Todos los aliados\nRecuperación de HP/Baja"}
+{"key": "exe/OV01#a47490", "es": "Rocío sanador"}
+{"key": "exe/OV01#a474a8", "es": "Un enemigo o aliado\nReduce 25% el efecto de Éter"}
+{"key": "exe/OV01#a474d0", "es": "Ropaje protector"}
+{"key": "exe/OV01#a474e0", "es": "Todos los enemigos/Rayo\nAtq. etérico de Rayo"}
+{"key": "exe/OV01#a47510", "es": "Éter DES Le"}
+{"key": "exe/OV01#a47520", "es": "Todos los enemigos/Fuego\nAtq. etérico de Fuego"}
+{"key": "exe/OV01#a47540", "es": "Éter DES Fa"}
+{"key": "exe/OV01#a47550", "es": "Todos los enemigos/Hielo\nAtq. etérico de Hielo"}
+{"key": "exe/OV01#a47570", "es": "Éter DES Ra"}
+{"key": "exe/OV01#a47580", "es": "Todos los enemigos/Láser/1 vez por combate\nArma láser satelital"}
+{"key": "exe/OV01#a475b8", "es": "Satélite"}
+{"key": "exe/OV01#a475c8", "es": "Uno mismo\nDaño y costo de Atq. etérico x2"}
+{"key": "exe/OV01#a475f0", "es": "Límite etérico"}
+{"key": "exe/OV01#a47600", "es": "Un enemigo/A veces «KO instantáneo»\nDaño de HP/4 a enemigos B y G"}
+{"key": "exe/OV01#a47648", "es": "Portal"}
+{"key": "exe/OV01#a47650", "es": "Un enemigo\nBaja el Éter de enemigos B y G"}
+{"key": "exe/OV01#a47678", "es": "Baja de Éter"}
+{"key": "exe/OV01#a47688", "es": "Un enemigo\nBaja el Atq. Fís. de enemigos B y G"}
+{"key": "exe/OV01#a476b8", "es": "Baja de fuerza"}
+{"key": "exe/OV01#a476c8", "es": "Un enemigo\nBaja la destreza de enemigos B y G"}
+{"key": "exe/OV01#a476f8", "es": "Baja de destreza"}
+{"key": "exe/OV01#a47708", "es": "Uno mismo\nFoco en Atq. Fís."}
+{"key": "exe/OV01#a47720", "es": "Modo A7"}
+{"key": "exe/OV01#a47730", "es": "Todos los enemigos/Corte/1 vez por combate\nAtaque definitivo en forma combinada"}
 {"key": "exe/OV01#a47778", "es": "Erde Káiser"}
+{"key": "exe/OV01#a47790", "es": "Todos los enemigos/Golpe/1 vez por combate\nAtaque ultrapesado"}
 {"key": "exe/OV01#a477c8", "es": "Dominion Tank"}
+{"key": "exe/OV01#a477e0", "es": "Todos los enemigos/Corte/1 vez por combate\nAtaque de trompo gigante"}
 {"key": "exe/OV01#a47818", "es": "Throni Blade"}
+{"key": "exe/OV01#a47828", "es": "Todos los enemigos/Láser/1 vez por combate\nAtaque de láser disperso"}
 {"key": "exe/OV01#a47860", "es": "Seraphim Bird"}
+{"key": "exe/OV01#a47870", "es": "Un enemigo/A veces «KO instantáneo»\nRoba objetos"}
+{"key": "exe/OV01#a478a0", "es": "Beso de la reina"}
+{"key": "exe/OV01#a478b8", "es": "Un aliado\nAumenta 25% la velocidad"}
+{"key": "exe/OV01#a478d8", "es": "Rapidez"}
+{"key": "exe/OV01#a478e8", "es": "1 vez por aliado\nSobrevive con 1 HP"}
+{"key": "exe/OV01#a47908", "es": "Nivel de seguridad"}
+{"key": "exe/OV01#a47918", "es": "Un aliado\nRevivir y recuperación de HP/Media"}
+{"key": "exe/OV01#a47940", "es": "Revertir"}
+{"key": "exe/OV01#a47948", "es": "Un enemigo o aliado\nRecuperación de HP/Máx."}
+{"key": "exe/OV01#a47968", "es": "Medica Rest"}
+{"key": "exe/OV01#a47980", "es": "Un enemigo\nBaja la destreza de enemigos M"}
+{"key": "exe/OV01#a479a8", "es": "Interferencia"}
+{"key": "exe/OV01#a479b8", "es": "Un aliado\nAumenta el Impulso en 1"}
+{"key": "exe/OV01#a479d8", "es": "Impulso 1"}
+{"key": "exe/OV01#a479e8", "es": "Un aliado\nElimina todos los cambios de estado"}
+{"key": "exe/OV01#a47a10", "es": "Renovación"}
+{"key": "exe/OV01#a47a18", "es": "Todos los aliados\nRecuperación de HP/Media"}
+{"key": "exe/OV01#a47a38", "es": "Medica All"}
+{"key": "exe/OV01#a47a50", "es": "Aliado\nEscapa del combate"}
+{"key": "exe/OV01#a47a68", "es": "Adiós"}
+{"key": "exe/OV01#a47a78", "es": "Un enemigo\nAnaliza objetos y HP"}
 {"key": "exe/OV01#a47a98", "es": "Análisis"}
+{"key": "exe/OV01#a47aa8", "es": "Un enemigo o aliado\nRecuperación de HP/Baja"}
+{"key": "exe/OV01#a47ac8", "es": "Medica"}
+{"key": "exe/OV01#a47ad0", "es": "Diamante"}
+{"key": "exe/OV01#a47ad8", "es": "Esmeralda"}
+{"key": "exe/OV01#a47ae0", "es": "Rubí"}
+{"key": "exe/OV01#a47ae8", "es": "Zafiro"}
+{"key": "exe/OV01#a47af8", "es": "Granate"}
+{"key": "exe/OV01#a47b00", "es": "Circuito desechado B"}
+{"key": "exe/OV01#a47b18", "es": "Piedra preciosa"}
+{"key": "exe/OV01#a47b30", "es": "Hoja de Kobold"}
+{"key": "exe/OV01#a47b48", "es": "Cuerno de Unicornio"}
+{"key": "exe/OV01#a47b58", "es": "Un aliado\nPts.H +100"}
+{"key": "exe/OV01#a47b70", "es": "Mejora de Habilidad Z"}
+{"key": "exe/OV01#a47b80", "es": "Un aliado\nPts.H +50"}
+{"key": "exe/OV01#a47b98", "es": "Mejora de Habilidad S"}
+{"key": "exe/OV01#a47ba8", "es": "Un aliado\nPts.H +10"}
+{"key": "exe/OV01#a47bc0", "es": "Mejora de Habilidad A"}
+{"key": "exe/OV01#a47bd0", "es": "Un aliado\nPts.E +100"}
+{"key": "exe/OV01#a47be8", "es": "Mejora de Éter Z"}
+{"key": "exe/OV01#a47bf8", "es": "Un aliado\nPts.E +50"}
+{"key": "exe/OV01#a47c10", "es": "Mejora de Éter S"}
+{"key": "exe/OV01#a47c20", "es": "Un aliado\nPts.E +10"}
+{"key": "exe/OV01#a47c38", "es": "Mejora de Éter A"}
+{"key": "exe/OV01#a47c48", "es": "Un aliado\nPts.T +100"}
+{"key": "exe/OV01#a47c60", "es": "Mejora de Técnica Z"}
+{"key": "exe/OV01#a47c70", "es": "Un aliado\nPts.T +50"}
+{"key": "exe/OV01#a47c88", "es": "Mejora de Técnica S"}
+{"key": "exe/OV01#a47c98", "es": "Un aliado\nPts.T +10"}
+{"key": "exe/OV01#a47cb0", "es": "Mejora de Técnica A"}
+{"key": "exe/OV01#a47cc0", "es": "Un aliado\nNivel de Habilidad +1"}
+{"key": "exe/OV01#a47cd8", "es": "Mejora de Habilidad"}
+{"key": "exe/OV01#a47ce8", "es": "Circuito desechado A"}
+{"key": "exe/OV01#a47d00", "es": "Objeto de trueque"}
+{"key": "exe/OV01#a47d10", "es": "Hierro viejo"}
+{"key": "exe/OV01#a47d20", "es": "A.G.W.S.\nRecuperación de FHP/50%"}
+{"key": "exe/OV01#a47d48", "es": "Reparador de chasis Z"}
+{"key": "exe/OV01#a47d58", "es": "A.G.W.S.\nRecuperación de FHP/25%"}
+{"key": "exe/OV01#a47d80", "es": "Reparador de chasis A"}
+{"key": "exe/OV01#a47d90", "es": "Todos los aliados/Solo en puntos de guardado\nRecuperación total de HP y EP"}
 {"key": "exe/OV01#a47dc8", "es": "Biosfera"}
+{"key": "exe/OV01#a47dd8", "es": "Antivelo"}
+{"key": "exe/OV01#a47df0", "es": "Un enemigo o aliado/W (Presiona △ con AP6) \nReduce 25% los efectos de Éter"}
+{"key": "exe/OV01#a47e30", "es": "Velo"}
+{"key": "exe/OV01#a47e38", "es": "Un aliado/W (Presiona △ con AP6) \nAumenta 50% la velocidad"}
+{"key": "exe/OV01#a47e70", "es": "Acelerador DX"}
+{"key": "exe/OV01#a47e80", "es": "Un aliado/W (Presiona △ con AP6) \nAumenta Def. Fís."}
+{"key": "exe/OV01#a47eb8", "es": "Escudo de defensa"}
+{"key": "exe/OV01#a47ec8", "es": "Un aliado\nAumenta 50% la velocidad"}
+{"key": "exe/OV01#a47ee8", "es": "Acelerador SX"}
+{"key": "exe/OV01#a47ef8", "es": "Un aliado/W (Presiona △ con AP6) \nAumenta 25% la velocidad"}
+{"key": "exe/OV01#a47f30", "es": "Acelerador"}
+{"key": "exe/OV01#a47f40", "es": "Un aliado\nHP=1"}
+{"key": "exe/OV01#a47f50", "es": "Cicuta"}
+{"key": "exe/OV01#a47f58", "es": "Un aliado/W (Presiona △ con AP6) \nAumenta 50% el Atq. Fís."}
 {"key": "exe/OV01#a47f90", "es": "Estimulante DX"}
+{"key": "exe/OV01#a47f98", "es": "Un aliado/W (Presiona △ con AP6) \nAumenta 25% el Atq. Fís."}
 {"key": "exe/OV01#a47fd0", "es": "Estimulante"}
+{"key": "exe/OV01#a47fd8", "es": "Un aliado\nEscapa del combate"}
+{"key": "exe/OV01#a47ff8", "es": "Kit de escape"}
+{"key": "exe/OV01#a48008", "es": "Un aliado\nImpulso+1"}
+{"key": "exe/OV01#a48020", "es": "Kit de Impulso"}
+{"key": "exe/OV01#a48038", "es": "Un aliado/W (Presiona △ con AP6) \nCura estados mentales"}
+{"key": "exe/OV01#a48070", "es": "Neuroestimulante"}
+{"key": "exe/OV01#a48080", "es": "Un aliado/W (Presiona △ con AP6) \nCura estados físicos"}
+{"key": "exe/OV01#a480b0", "es": "Antídoto"}
+{"key": "exe/OV01#a480c0", "es": "Un aliado/W (Presiona △ con AP6) \nCura todos los estados"}
 {"key": "exe/OV01#a480f0", "es": "Panacea"}
+{"key": "exe/OV01#a48100", "es": "Un aliado/W (Presiona △ con AP6) \nRevivir a un aliado que queda KO y recuperación de HP/Máx."}
 {"key": "exe/OV01#a48148", "es": "Reanimador DX"}
+{"key": "exe/OV01#a48158", "es": "Un aliado/W (Presiona △ con AP6) \nRevivir a un aliado que queda KO y recuperación de HP/Baja"}
+{"key": "exe/OV01#a481a0", "es": "Reanimador"}
+{"key": "exe/OV01#a481a8", "es": "Un aliado/W (Presiona △ con AP6) \nRecuperación de HP y EP/Máx."}
+{"key": "exe/OV01#a481e0", "es": "Rejuvenecedor"}
+{"key": "exe/OV01#a481f0", "es": "Un aliado/W (Presiona △ con AP6) \nRecuperación de EP/Máx."}
+{"key": "exe/OV01#a48220", "es": "Paquete etérico MAX"}
+{"key": "exe/OV01#a48230", "es": "Un aliado/W (Presiona △ con AP6) \nRecuperación de EP/Alta"}
+{"key": "exe/OV01#a48260", "es": "Paquete etérico DX"}
+{"key": "exe/OV01#a48270", "es": "Un aliado/W (Presiona △ con AP6) \nRecuperación de EP/Media"}
+{"key": "exe/OV01#a482a0", "es": "Paquete etérico S"}
+{"key": "exe/OV01#a482b0", "es": "Un aliado/W (Presiona △ con AP6) \nRecuperación de EP/Baja"}
+{"key": "exe/OV01#a482e0", "es": "Paquete etérico"}
+{"key": "exe/OV01#a482f0", "es": "Un enemigo o aliado/W (Presiona △ con AP6) \nRecuperación de HP/Máx."}
+{"key": "exe/OV01#a48328", "es": "Botiquín MAX"}
+{"key": "exe/OV01#a48338", "es": "Un enemigo o aliado/W (Presiona △ con AP6) \nRecuperación de HP/Alta"}
+{"key": "exe/OV01#a48370", "es": "Botiquín DX"}
+{"key": "exe/OV01#a48380", "es": "Un enemigo o aliado/W (Presiona △ con AP6) \nRecuperación de HP/Media"}
+{"key": "exe/OV01#a483b8", "es": "Botiquín S"}
+{"key": "exe/OV01#a483c8", "es": "Un enemigo o aliado/W (Presiona △ con AP6) \nRecuperación de HP/Baja"}
+{"key": "exe/OV01#a48400", "es": "Botiquín"}
+{"key": "exe/OV01#a48408", "es": "Evita «Paro»"}
+{"key": "exe/OV01#a48418", "es": "Antiparo"}
+{"key": "exe/OV01#a48428", "es": "Evita «Confusión»"}
+{"key": "exe/OV01#a48440", "es": "Anticonfusión"}
+{"key": "exe/OV01#a48450", "es": "Muestra información sobre el HP del enemigo"}
+{"key": "exe/OV01#a48470", "es": "Ojos rastreadores"}
+{"key": "exe/OV01#a48480", "es": "Impulso automático al recibir un ataque \nRequiere la habilidad «Contraataque+10»"}
+{"key": "exe/OV01#a484c0", "es": "Aumenta Def. etérica a medida que los aliados quedan KO"}
+{"key": "exe/OV01#a484e8", "es": "Soledad DEFE+"}
+{"key": "exe/OV01#a484f8", "es": "Aumenta Def. Fís. a medida que los aliados quedan KO"}
+{"key": "exe/OV01#a48520", "es": "Soledad DEFF+"}
+{"key": "exe/OV01#a48530", "es": "Def. etérica +4\nEfecto x2 combinado con un accesorio"}
+{"key": "exe/OV01#a48570", "es": "Def. Fís. +4\nEfecto x2 combinado con un accesorio"}
 {"key": "exe/OV01#a48758", "es": "Impulso +1 al inicio del combate"}
 {"key": "exe/OV01#a48f08", "es": "Consumo de EP 1/2"}
 {"key": "exe/OV01#a49670", "es": "Módulo de Impulso"}
+{"key": "exe/OV01#a49810", "es": "Alma valiente"}
 {"key": "exe/OV01#a49878", "es": "Anillo de ángel"}
 {"key": "exe/OV01#a498c8", "es": "Destructor doble"}
 {"key": "exe/OV01#a498d8", "es": "Aumenta 25% la velocidad"}
 {"key": "exe/OV01#a498f0", "es": "Zapatos veloces"}
+{"key": "exe/OV01#a49900", "es": "Dados dorados"}
 {"key": "exe/OV01#a49998", "es": "Aumenta 10% la tasa de obtención de objetos raros"}
 {"key": "exe/OV01#a499c8", "es": "Anillo ladrón"}
 {"key": "exe/OV01#a49a88", "es": "Corazón samurái"}

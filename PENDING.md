@@ -46,3 +46,22 @@ Lote cartas-002, decisiones del traductor sin regla (ya guardadas en `translatio
 - [ ] `enemy/carddata/card` (traductor): verbos de reglas sin glosario: *revive* → «reanima», *swap/trade* → «intercambia», *stack* → «acumular», *round* → «ronda», *withdraw from the field* → «retirarse del campo», *deploy* → «desplegar» (concuerda con «Fase de despliegue»). Los efectos usan *tú* en imperativo, como las cartas 000 a 056. → confirmar y pasar al glosario o a STYLE. Por qué: sin regla escrita.
 - [ ] `enemy/carddata/card#058.efecto` (traductor, E-1): el inglés dice «removed from this hand», que parece una errata de *card*; se tradujo «de esta carta». Alternativa: «de esta mano», literal. Por qué: corregir el original no está cubierto.
 - [ ] `enemy/carddata/card#092.efecto` (traductor, corrector): *hand attack cards* → «cartas de ataque de mano», que suena calcado. → ver en Xeno Card qué son. Por qué: no se sabe el término del juego.
+
+Lote interfaz-002, decisiones del traductor sin regla (ya guardadas en `translation/`):
+
+- [ ] `exe/`, `endou/` (traductor, E-): tratos. Menús, ayudas, objetos y mensajes de guardado tutean en imperativo; opciones y rótulos van en infinitivo; las descripciones de efectos, en tercera persona. → confirmar y pasar a STYLE. Por qué: sin regla escrita.
+- [ ] `exe/SLUS_204#4c6c48`, `4c9380`, `4c9460` (revisor): descripciones de menú que mezclan imperativo e infinitivo. → unificar según el trato que se apruebe.
+- [ ] `exe/SLUS_204`, `exe/OV01` (traductor, G-): términos sin glosario. *Set* «Asignar»; *Draw/Set* «Retirar/Colocar» (sentido de *Draw* dudoso, `4c6058`); *Unequip* «Quitar»; *Ether skill* «habilidad de Éter»; *evolve* «evolucionar»; *Slot range* «alcance de la casilla»; slot de la tarjeta «Ranura N de MEMORY CARD»; *Off/Default: On* «Desactivado/Predeterminado: Activado»; *AG/VX Series* «Serie AG/VX»; recuperación «Baja/Media/Alta/Máx.»; *Status Clear* «Cura estados...». → aprobar y pasar al glosario.
+- [ ] `exe/SLUS_204` (traductor, T-3): abreviaturas por límite de bytes: «Datos rotos» (`4c48d8`), «No se guarda» (`4c48e8`), «：Busc. asig.» (`4c82de`, sentido dudoso), «Asig. Habilidad» (`4c99f8`), «Anular» (`4daa58`), «Result.» (`4db2f8`). → revisarlas al verlas en pantalla.
+- [ ] `exe/OV01#a46c40` a `a48530` (traductor y revisor, E-59): nombres de técnicas, Éter y objetos de lenguaje común traducidos sin glosario; quedan como en el original Misty y Medica. «Éter DES Le/Fa/Ra» (`a47510`, `a47540`, `a47570`): sufijos sin identificar. «Cierre de moneda» (`a46e80`) podría aludir a una consigna de monedas. Confirmar los nombres sin traducir de `a47968` y `a47a38`. → revisar la lista y pasar al glosario lo aprobado.
+- [ ] `enemy/robo/tanaka/CASINO#000c`, `0088`, `031c` y `muobj/mobj000/karakama/evtitem#069.desc` (traductor, G-): «Set de recuperación», «Set de escape y descanso», «Boceto de diseño secreto», «Datos de relleno». → confirmar.
+- [ ] `exe/OV01#a48100`, `a48158` (revisor): «que queda KO» (glosario) se lee como presente o futuro y el original habla de alguien que ya está KO. → ver si el glosario admite «que está KO».
+- [ ] `exe/SLUS_204#4c8cd0`, `4c8d40` (corrector): «choca con el alcance de la casilla» es forzado. Opción: «no es compatible con».
+- [ ] `exe/SLUS_204#4cbf38`, `4cc870`, `4d7258`, `4da718`, `4da720` (traductor y revisor, T-6): parecen mensajes de depuración. → si no se ven en el juego, pasarlos a `excluded`.
+
+Lote interfaz-002, para ver en pantalla:
+
+- [ ] `exe/SLUS_204` (traductor, T-3): frases que el juego parece unir con nombres o números (`4c5a80`-`4c5bc0`, `4c6d80`-`4c6e00`, `4c75b0`-`4c7610`, `4c8b70`-`4c8bc8`), «ranura 1/2» tras `4da9f8` y `4daa00`, «Ordenar por » con `4c4e80`-`4c4ea8` y «La munición sola no se puede quitar.» (`4c6d28`). → ver orden y concordancia.
+- [ ] `exe/OV01#a43ec0`, `a44028`, `a44058` (traductor): «Cambió a», «Obtiene», «Robó», sin saber qué las rodea.
+- [ ] `CASINO#11f8` a `129c` (`#821`, `#822`) y `evtitem#071.desc` (`#62`): códigos dejados tal cual; ver qué dibujan.
+- [ ] `enemy/robo/tanaka/CASINO#1900`, `1920` (editor, E-64): ver que los precios con punto de millar queden alineados.
