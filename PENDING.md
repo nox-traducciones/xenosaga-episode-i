@@ -98,3 +98,44 @@ Lote u-m-n-003, para ver en pantalla:
 - [ ] `sed/umn/0030`, `0041`, `0044#016`, `0047#014`, `0048#010` (traductor y revisor, T-3): tablas y cajas.
 - [ ] `sed/umn/0030#014` (corrector): paréntesis que abre en ancho normal y cierra en ancho completo, como en el original; `0028#010`, nombre propio partido con guion.
 - [ ] `sed/umn/0042` (traductor): código `#48` en «PAC-MAN#48».
+
+Lote u-m-n-004, líneas delicadas (solución provisional, ya guardada en `translation/`):
+
+- [ ] `sed/umn/0061#044` (delicadas, E-23, E-20, T-1): «There are @<no prison cells.@>» → «{0C:808040}@<No hay celdas de prisión.@>». Antes: «No hay {0C:808040}@<celdas de prisión.@>». Por qué: en el acertijo, lo que va entre `@( @)` y `@< @>` sale codificado y hay que descifrarlo; en el original, la negación (*no*) va dentro del código y a la vista solo queda *There are*. Con «No hay» afuera, esa pista se leía sin descifrarla. En español la negación va delante del verbo, así que «No hay» entra entero en el código; los colores quedan en el mismo orden (T-1) y la viñeta empieza con texto codificado, como las del puente y el casino. Las otras pistas ya ocultan lo mismo que el original: «Hay una» deja ver el género de «fuente», como el *a* del inglés deja ver que la palabra empieza con consonante. Alternativa: dejar «No hay» a la vista, como estaba, si se prefiere que cada viñeta tenga una parte legible (la pista pierde lo que había que descifrar).
+- [ ] `sed/umn/0061#046` (delicadas, E-23, G-3): «Possible Answers: (1) U-TIC Battleship (2) Durandal (3) Pleroma» → «Respuestas posibles: (1) Acorazado U-TIC (2) Durandal (3) Pleroma» (sin cambios). Por qué: los nombres son los del glosario y los mismos de los asuntos de los correos de respuesta (`0063`, `0064` y `0065`), así que cada opción se reconoce al responder. Alternativa: «Opciones:», más corto.
+- [ ] `sed/umn/0061#002` (delicadas, E-23, E-3): «Nishikigi Flower» → «Flor de nishikigi» (sin cambios). Por qué: el nishikigi es un arbusto japonés (*Euonymus alatus*); el inglés dejó el nombre japonés sin explicarlo, como un asunto enigmático, y el español hace lo mismo. En Japón las flores tienen un significado (*hanakotoba*) y el asunto quizá alude al de esta, pero el original no lo dice y no se agrega. Va en minúscula, como «flor de cerezo». Alternativa: «Flor de evónimo», el nombre del género en español, menos exótico e igual de poco conocido.
+- [ ] `sed/umn/0075#014` (delicadas, E-23, E-20): «"Transcending history and the world, a tale of souls and swords, eternally retold."» → «Más allá de la historia y del mundo, un relato de almas y espadas que se vuelve a contar eternamente». Antes: «...un relato de almas y espadas, contado eternamente». Por qué: es el lema de la serie SoulCalibur, citado en un anuncio que solo está en la versión estadounidense (el correo japonés con ese número es otro). *Retold* dice que el relato se cuenta otra vez, una y otra vez; «contado eternamente» perdía esa vuelta. «Historia» queda porque el anuncio empieza con «escenario de la historia». Si la serie tiene una versión oficial del lema en español, convendría usarla (no se pudo comprobar). Alternativa: «Trascendiendo la historia y el mundo, un relato de almas y espadas eternamente contado», más cerca de la forma del original.
+- [ ] `sed/umn/0077#014` (delicadas, E-23, E-20, G-3): «FNM...Faith No Man, or a man without faith.» → «FNM... Faith No Man, o un hombre sin fe.» (sin cambios). Por qué: las siglas quedan (glosario: FNM), así que el desarrollo tiene que empezar con F, N y M, y uno en español sonaría forzado. Queda el inglés, que quizá además juega con el nombre de la banda Faith No More, y el original ya trae su traducción («a man without faith»). La «o» es explicativa, como el *or* del original. Alternativa: «FNM... Faith No Man, es decir, un hombre sin fe», por si la «o» se lee como si fueran dos nombres.
+
+### Lote u-m-n-004 (2026-12-04)
+
+- [ ] `sed/umn/0058#010` (reviewer, sin regla): «{0C:808080}Sin embargo, no encontramos ningún rastro del
+  intruso en el {0C:782A2A}satélite generador de energía
+  13{0C:808080} de Light Spindle. {0C:545448}Las tomas de conexión
+  de cables del exterior del satélite estaban
+  tan impecables como cuando se construyó, sin
+  un solo rasguño.» → «  {0C:808080}Sin embargo, no encontramos ningún rastro
+  del intruso en el {0C:782A2A}satélite generador de
+  energía 13{0C:808080} de Light Spindle. {0C:545448}Las tomas
+  de conexión de cables del exterior del
+  satélite estaban tan impecables como cuando
+  se construyó, sin un solo rasguño.». El primer renglón perdió los dos espacios de sangría del original, que la nota de la línea pide conservar; ninguna regla numerada cubre la sangría.
+- [ ] `sed/umn/0077#024` (reviewer, E-40): el alias fijado en el glosario va en masculino en esa línea; decidir si cambia de género o se deja (afecta también las firmas).
+- [ ] `sed/umn/0061#032` (corrector, C-8, no aplicado): paréntesis que abre en ancho completo y cierra en normal, como en el original; decidir si se unifica.
+
+Lote u-m-n-004, decisiones del traductor sin regla (ya guardadas en `translation/`):
+
+- [ ] De usted: remitentes de `0049`, `0053`–`0055`, `0057`–`0060`, `0066`, `0069`–`0074`; remitente «FNM» en `0068` y `0077` (el más dudoso, sin precedente).
+- [ ] De tú: remitente de `0061` y `0067`, respuestas de `0063` (y copias), `0071` (según DECISIONS) y remitente de `0076`. `0056` no se dirige a nadie; `0075#010` saluda en plural.
+- [ ] Género marcado sin ficha ni apoyo: `0061#010`, `0067#012`, `0068#022`.
+- [ ] Términos de tecnología: «IA mejorada», «AG coevolutivo», «doble de IA», «nanomáquina interna», «biofiltración», «nanoensamblador», «nanorreactor», «biorreactor», «nanoterapia», «mainframe».
+- [ ] Armas e inversión: «subarma», «rayo sensor», «armas de rayos» (en `0044` quedó «arma láser»: unificar), «empaquetado de partículas con carga eléctrica», «planta satelital», «Inversión: manufactura».
+- [ ] Nombres y rótulos: «Alianza Abierta de la U.M.N.», «Rebelión de Panspelmia», «Centro de Control», «Monto del dividendo», «Información extra sobre el…», «Tarea / Pista / Respuestas posibles», «Juego de disparos aéreos en 3D», «Complemento descifrador» (`0061#040`).
+- [ ] Sin traducir: F・SCYTHE, F・RSHOT, F・BSHOT y las demás técnicas, «shatteredskies», nombres de empresas.
+- [ ] `0048#012`: el original dice «Industies»; se escribió «Industries».
+
+Lote u-m-n-004, para ver en pantalla:
+
+- [ ] Recuadros y tablas: `0049`, `0053#014`, `0054#016`, `0055#016`, `0066#016`, `0069#010`, `0070#012`, `0072#010`, `0074#012`.
+- [ ] Árboles de menú `0060#014`, `0066#022`; acertijo `0061#044` y `#046`; columna estrecha `0076#010`–`#014`.
+- [ ] Párrafos que pueden crecer: `0059#012`, `0067`, `0075#010`. Códigos `#47` y `#49` (`0056`, `0075`) y la «ä» de `0077`.
