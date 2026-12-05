@@ -1,0 +1,3 @@
+{"key": "sed/umn/9051#001", "es": "Protocolo ficticio"}
+{"key": "sed/umn/9051#005", "es": " Protocolo de red que se usa para conectar la perspectiva\n de KOS-MOS con la del operador a través del VR-2000."}
+{"key": "sed/umn/9051#007", "es": " Como KOS-MOS es una unidad autónoma y no requiere\n alimentación externa, este protocolo solo se usa cuando\n KOS-MOS está apagada.\n"}

@@ -47,3 +47,4 @@ Lo que el usuario decidió, con fecha, para no volver a discutirlo. Una regla de
   - Se quedan también: «¡A que no me atrapas!», el genérico «un científico» (ST0040:0906), «órdenes C.R.», «mi nieto», «la hija», «Mover una nave», «¿Quién demonios eres?».
   - El posible relleno de desarrollo queda traducido; se excluye solo si en la prueba en el juego no aparece (T-6). Los avisos «venga», «más vale» y «harto» se aceptan.
 
+- **2026-12-04** Prueba: u-m-n-005 va con 500 líneas (~58.600 caracteres), solo como prueba. El tamaño de U.M.N. sigue en 200 hasta que el usuario decida.
