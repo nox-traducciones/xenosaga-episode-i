@@ -65,3 +65,19 @@ Lote interfaz-002, para ver en pantalla:
 - [ ] `exe/OV01#a43ec0`, `a44028`, `a44058` (traductor): «Cambió a», «Obtiene», «Robó», sin saber qué las rodea.
 - [ ] `CASINO#11f8` a `129c` (`#821`, `#822`) y `evtitem#071.desc` (`#62`): códigos dejados tal cual; ver qué dibujan.
 - [ ] `enemy/robo/tanaka/CASINO#1900`, `1920` (editor, E-64): ver que los precios con punto de millar queden alineados.
+
+Lote u-m-n-002, líneas delicadas (solución provisional, ya guardada en `translation/`):
+
+- [ ] `sed/umn/0024#012` (delicadas, E-23, E-20): «I wanted to send you a photo of my last fight in the King of Iron Fist Tournament! It was no match...I was far too powerful and skilled for him!» → «¡Quería enviarte una foto de mi último combate en el Torneo del Rey del Puño de Hierro! No hubo competencia... ¡Mi poder y mi habilidad eran demasiado para él!». Por qué: es el torneo de Tekken (el correo lo firma Kazuya Mishima) y «Torneo del Rey del Puño de Hierro» es como suele citarse en español; coincide con el glosario («Iron Fist» → «Puño de Hierro»). El renglón se parte en «Rey del / Puño de Hierro», sin dejar «Hierro!» suelto; el original también parte nombres en color entre renglones. El aviso de `glosario` («King» → «King») es falso: aquí *King* es «rey», no el personaje. Alternativa: dejar el nombre en inglés, «King of Iron Fist Tournament», como nombre propio de otro juego (igual que «Mr. Driller»).
+
+Lote u-m-n-002, decisiones del traductor sin regla (ya guardadas en `translation/`):
+
+- [ ] `sed/umn/0010`, `0012`, `0017` a `0020`, `0025` (traductor, E-): tratos. De usted: publicidad firmada desde una empresa (aunque informal), correos de inversiones y el aviso de la Primera División de I+D. `0024#010` a `#018`: de tú. → confirmar.
+- [ ] `sed/umn/0012` y otros (traductor, G-): «anomalías de estado», «insumos médicos», «medicamento para recuperar la salud», «fuerza mental», «empresa conjunta», «Aviso de inversión», «Dividendo», «Monto de inversión», «Grupo Comercial del U.M.N.» (el original dice *Group* solo en `0019#020`), «Centro de atención al cliente», «Dämmerung DRL (laboratorio de investigación de fármacos)», «Nueva Sendai», «botón Triángulo», «placa del EVS», «★ Complemento», «acelerador de partículas», «arma láser», «robots multiuso», «Prêt-à-porter». → aprobar y pasar al glosario.
+- [ ] `sed/umn/0011#002` (traductor): «Here's a Sprinkle» → «Aquí tienes un Sprinkle». Si juega con el sentido común de *sprinkle*, se pierde.
+- [ ] `translation/` (revisor y corrector, G-3): conviven «del U.M.N.» (nombres de departamentos y otros) y «de la U.M.N.» (la red). → confirmar el criterio y revisar los casos de fuera del lote.
+
+Lote u-m-n-002, para ver en pantalla:
+
+- [ ] `sed/umn/0010#002`, `#008`, `0024#002`, `0018#010`, `0020#012` (traductor): códigos `#47`, `#52`, `#49`, `#821`, `#822` dejados tal cual; ver qué dibujan.
+- [ ] `sed/umn/0023#010`, `0024#012` (traductor): ver que se dibujen la ê y la à de «Prêt-à-porter» y el corte del nombre del torneo.

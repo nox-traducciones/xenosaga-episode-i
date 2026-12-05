@@ -1,2 +1,12 @@
 {"key": "sed/umn/0017#000", "es": "Asunto:"}
+{"key": "sed/umn/0017#002", "es": "Complemento EVS"}
 {"key": "sed/umn/0017#004", "es": "Remitente:"}
+{"key": "sed/umn/0017#006", "es": "Primera División de I+D de Vector"}
+{"key": "sed/umn/0017#010", "es": "  El EVS calcula valores numéricos del\n  entorno observado y reproduce mapas\n  imaginarios.\n{0C:808080}\n@* ┏━━━━━━━━━━━━━━━━━━━━━┓\n ┃ {0C:308080}Estos mapas ya están disponibles.        {0C:808080}┃\n ┣━━━━━━━━━━━━━━━━━━━━━┫\n ┃ ● Simulador de KOS-MOS                  ┃\n ┃ ● Woglinde                              ┃\n ┃ ● Asteroide Pleroma                     ┃\n ┗━━━━━━━━━━━━━━━━━━━━━┛"}
+{"key": "sed/umn/0017#012", "es": "  El EVS (Simulador de entornos) se\n  {0C:782A2A}guardará {0C:808080}al enviar este correo{0C:808080}.{0C:5D5D57}"}
+{"key": "sed/umn/0017#016", "es": "  {0C:782A2A}◆ A partir de ahora podrá usar el EVS\n     (Simulador de entornos).\n{0C:545450}\n  ┏━━━━━━━┓\n  ┃     Menú     ┃\n  ┗━┳━━━━━┛\n      ┃┏━━━━━━━┓\n      ┗┫    U.M.N.    ┃\n        ┗━┳━━━━━┛\n            {0C:808080}┃┏━━━━━━━┓\n            ┗┫{0C:782A2A}   ★{0C:808080} EVS     ┃\n              ┗━━━━━━━┛"}
+{"key": "sed/umn/0017#020", "es": "  @*Para ello es necesario conectar el\n  Connection Gear a la placa. {0C:808080}Conecte su\n  personaje a la placa del EVS.{0C:545448}"}
+{"key": "sed/umn/0017#022", "es": "  Presione el botón Triángulo en las\n  condiciones indicadas en el mapa anterior\n  y aparecerá el Menú. Ahora ya se puede\n  usar el EVS (Simulador de entornos) dentro\n  de la U.M.N."}
+{"key": "sed/umn/0017#026", "es": "  {0C:782A2A}@*◆ El EVS (Simulador de entornos) recién\n     configurado se puede comprobar en el\n     lugar que se indica abajo.{0C:545448}\n{0C:545450}\n  ┏━━━━━━━┓\n  ┃     Menú     ┃\n  ┗━┳━━━━━┛\n      ┃┏━━━━━━━┓\n      ┗┫    U.M.N.    ┃\n        ┗━┳━━━━━┛\n            {0C:808080}┃┏━━━━━━━┓\n            ┗┫{0C:782A2A}★{0C:808080} Complemento┃\n              ┗━━━━━━━┛"}
+{"key": "sed/umn/0017#030", "es": "  Se le avisará por correo cuando aumente\n  la cantidad de mapas accesibles.{0C:808080}"}
+{"key": "sed/umn/0017#032", "es": "━━━━━━━━━━━━━━━━━━━━━\n  Vector Industries, Inc.\n  Primera División de I+D / Contacto: Ross\n━━━━━━━━━━━━━━━━━━━━━{0D:00}{15:020400}\n"}
