@@ -106,3 +106,23 @@ U.M.N., lo que queda después de revisar las dudas:
 - [ ] `sed/umn/9006#009`, `9077#005`: «n.º ##667/669» puede duplicar el signo de número. → verlo en pantalla y, si se duplica, quitar «n.º».
 - [ ] `sed/umn/9140#001`, `9147#007`, `9156#011`, `9158#001`, `9200#007`, `9224#001`, `9224#005`, `9191#009`: citan frases del juego que no aparecen en los textos extraídos. → cotejar al oírlas o verlas en el juego.
 
+
+Lote interfaz-003, decisiones del traductor sin regla (ya guardadas en `translation/`; claves de `exe/OV01` salvo indicación):
+
+- [ ] `exe/OV02` (traductor y revisor, E-): las ayudas del menú de la U.M.N. van en imperativo con tú (`a11f58`-`a12000`, `a12488`, `a12eb0`, `a12ee0`); las acciones y opciones del correo, en infinitivo (`a12420`-`a12458`, `a12aa8`-`a12ac0`, `a123f8`); los efectos y ataques, en tercera persona. → decidir junto con el trato de interfaz-002.
+- [ ] (traductor, E-59): sin entrada en el glosario: nombres de equipo (`a492a8`-`a4b750`), armas y munición (`a4a908`, `a4b800`-`a4c128`; «Armor» del A.G.W.S. → «Blindaje», *chaff box* → «Caja de señuelos»), técnicas (`a4c328`-`a4d1e0`) y enemigos (`a4d260`-`a4d978`). Los nombres propios y los modelos de arma quedan como en el original. → revisar y pasar al glosario lo aprobado.
+- [ ] (traductor, T-3): formas cortas: «Reduce N% el daño de tipo L/R/H/F/Cort./Perf.», «Espada-20», «Daño-10», «Combate BC+1», «Pts.T +25», «Buscar índ.:» (`exe/OV02#a1073a`).
+- [ ] (traductor, G-): siglas sin identificar, dejadas igual: AC, AE, UD, U/D, BG, EA%, S, DEFE+4, DEFF+4 y BC.
+- [ ] (traductor, G-): «Focus … Atk» → «Foco en…» y «Engine Stop» → «Motor parado», pero el glosario tiene además «Concentra…» y «Motor detenido» para `think/`. → unificar o confirmar que son cosas distintas.
+- [ ] `exe/OV10` (revisor y corrector, T-4): los rótulos de fase quedan mezclados: «Fase de robo», «de evento» y «de ajuste» enteras (caben), las demás con «F.». → confirmar o abreviar todas.
+- [ ] `a4ce90`, `a47580` (revisor, G-3): *beam* es «rayos» en el glosario, que reserva «Rayo» para *Lightning*; `a47580` (interfaz-002) dice «Arma láser satelital». → decidir el término y unificar.
+- [ ] `a49a48` (revisor y corrector): «la Barra de Impulso se llena 1/2» es ambiguo (hasta la mitad o a la mitad del ritmo). → ver en el juego.
+- [ ] `a4b708` (revisor): «Guantes de la marina»: puede ser la Marina (en la U.M.N., *The Navy* es «La Armada») o el color. → decidir.
+- [ ] `a49b40` (revisor, E-1): *Kobold Ring* parece errata del original por *Cobalt*; se siguió el original.
+- [ ] `a4a908`, `a4cc40`, `a4d0b8`, `a4ce38`, `a4b620`, `a48f78` (traductor y corrector): sentido dudoso o forma rara («Antenas», bombas «x2», «chi gigante», «Varios estados en tipos…», «Guantes agujereados», «daño a EP»). → revisar al verlas.
+- [ ] `exe/OV02#a113c8` (revisor, T-3): sin punto final por el límite de 31 bytes. → decidir si se reformula.
+- [ ] `sed/umn/9171#011` (revisor, G-3): dice «simulador ambiental» y el glosario fija «Simulador de entornos». → corregir con los pendientes.
+
+Lote interfaz-003, para ver en pantalla:
+
+- [ ] `exe/OV02#a123e8`, `a123f8`, `a12488`, `a13220` (se unen con un nombre), `exe/OV10` (rótulos de fase) y `exe/OV01#a4a050`, `a4a3a8`, `a49ee8`, `a4b760`-`a4b7f0` (parecen entradas sin uso, posible T-6).
