@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "status": "translation",
  "stage": "Traducción (Otros)",
  "version": null,
  "lines": 15466,
- "done": 13032,
+ "done": 13183,
  "sections": [
   {
    "name": "Interfaz",
@@ -27,7 +27,7 @@
   {
    "name": "U.M.N.",
    "lines": 1873,
-   "done": 1284,
+   "done": 1435,
    "common": false
   },
   {
@@ -84,7 +84,7 @@
    "n": 6,
    "name": "Traducción",
    "state": "in_progress",
-   "note": "84,3 %"
+   "note": "85,2 %"
   },
   {
    "n": 7,
