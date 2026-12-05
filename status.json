@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-05",
  "status": "beta",
- "stage": "Traducción (Otros)",
+ "stage": "Prueba en el juego",
  "version": null,
  "lines": 15573,
  "done": 15573,
@@ -83,7 +83,7 @@
   {
    "n": 6,
    "name": "Traducción",
-   "state": "in_progress",
+   "state": "done",
    "note": "100,0 %"
   },
   {
