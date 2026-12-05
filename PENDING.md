@@ -182,7 +182,3 @@ Lote combate-003, decisiones sin regla (ya guardadas en `translation/`; claves d
 Lote combate-003, para ver en pantalla:
 
 - [ ] `think039#077a` (traductor, T-3): aviso algo más ancho que el original.
-
-De las decisiones sobre *beam* (2026-12-05):
-
-- [ ] `think084#04c0`-`#0530` (orquestador, G-): «(Beam def 25%)» quedó «Def. láser», como tipo de daño, junto a «Escudo de haz». → confirmar.
