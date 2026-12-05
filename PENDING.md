@@ -246,3 +246,32 @@ Lote u-m-n-007, dudas del traductor, el revisor y el corrector (sin hallazgo):
 Lote u-m-n-007, para ver en pantalla:
 
 - [ ] Código `#ad` en `9216#007`, «ä» en `9193#009`, título partido en `9179#007`, cita a 60 columnas `9227#009` y los párrafos que crecen.
+
+Lote u-m-n-008, líneas delicadas (solución provisional, ya guardada en `translation/`):
+
+- [ ] `sed/umn/9236#007` (delicadas, E-23, E-50, E-2, G-3): «The word originates from Zohar ('Book of Splendor'), a central literary work of the Kabbalah.» → «La palabra proviene del Zohar («Libro del Esplendor»), una obra literaria fundamental de la cábala.» Antes: «...una obra literaria central de la Cábala.» Por qué: es el libro real que da nombre al término de la serie, así que se escribe «Zohar», como en el glosario y en el título de la entrada (en español también circula «Zóhar», con tilde). «Libro del Esplendor» es el nombre con que se lo conoce en español; va con mayúsculas, como los nombres de libros sagrados («el Cantar de los Cantares»), y entre « » porque el original lo pone entre comillas simples (T-5: no hay otras). «Cábala» pasó a minúscula, como escribe la RAE los nombres de doctrinas y religiones («el judaísmo», «la mística»); el código de realce la sigue envolviendo, en su orden (T-1). «Central» pasó a «fundamental», que es lo que se dice en español de un libro clave, y así no se repite el «punto central» del párrafo anterior (`#005`), que el original no repite (*focal point* / *central*). No se agrega nada más sobre el libro (E-3). El corte de renglón sigue al original («, una» al final del primero) y llega a 59 columnas de 61. De memoria, sin cotejar con una fuente en español. Alternativa: «...una obra literaria central de la Cábala», como estaba: la mayúscula es habitual en los textos sobre el tema y separa la tradición de «hacer cábalas»; o «Libro del esplendor», con minúscula, como los títulos de obras de la base de datos («Psicología y alquimia», «El rey Lear»).
+
+### Lote u-m-n-008 (2026-12-05)
+
+- [ ] `sed/umn/event10#02` (reviewer, sin regla): «ruta falsa» → «ruta señuelo». «dummy route» se tradujo antes como «rutas señuelo» (sed/umn/0006#024 y #036), sobre el mismo asunto; no está en el glosario.
+- [ ] `sed/umn/event10#03` (reviewer, sin regla): «ruta falsa» → «ruta señuelo». Mismo caso que en event10#02: «dummy route» ya aparece como «ruta señuelo» en sed/umn/0006.
+
+Lote u-m-n-008, decisiones del traductor sin regla (ya guardadas en `translation/`):
+
+- [ ] Tratos: Ukun y Shion se tutean (Ukun no tiene ficha); la base de datos va en tercera persona y `9237#007` tutea al lector.
+- [ ] Ukun no tiene ficha en `characters/`: faltan su género y su voz.
+- [ ] Rótulos: «Unidad de observación serie １００», «Realian serie １００», «Nivel ４００ del programa», «División １１７ de Infantería de Marina», «Flota de Operaciones Especiales ４７４»; los títulos conservan los dígitos de ancho completo.
+- [ ] Términos: «sistema serie 100», «Libro del Esplendor», «supersoldado», «adicción al DME», «Porter de ID», «IA tipo agente», «Máquina de inferencia», «modo furtivo», «front-end», «ruta falsa», «red en bucle», «salto cuántico», «nanomáquina letal», «multimatriz», «correo publicitario», «Instituto Tecnológico de Antwerpen».
+
+Lote u-m-n-008, dudas del traductor, el revisor y el corrector (sin hallazgo):
+
+- [ ] `9241#001`, `9242#001`: «Teniente primero Virgil» conserva el grado del original; el glosario trae «teniente Virgil» y el control avisa.
+- [ ] `event01#21`: «del U.M.N.» (glosario) frente a «de la U.M.N.» en `9166#007`; decidir junto con la duda de género de «U.M.N.».
+- [ ] `event07#00`: dos rótulos difieren entre el inglés y el japonés, y «Complemento» coincide con el término del glosario para *Plug-in*.
+- [ ] `event08#02`, `event14#02`, `event18#02`: el inglés y el japonés difieren; se siguió el inglés. En `event14#02`, «perversa» o «está más...».
+- [ ] `event14#01`: el parentesco se reparte distinto en el japonés; cotejar con `sed/umn/0061#010`.
+- [ ] `event01#14` («Q... qué», E-55), `event02#00` (mayúscula en la caja siguiente), `event03#06` («como yo tanto como tú»), `event10#02` («fuera penetrado»), `event01#40` (posición de un código).
+
+Lote u-m-n-008, para ver en pantalla:
+
+- [ ] Conversaciones `event01` a `event18` (renglones a unas 58 columnas; sobre todo `event01#32`, `event02#03`, `event06#06`, `event07#13`), párrafo `9239#007`, títulos con dígitos de ancho completo (`9238` a `9240`, `9243`, `9244`), signos sueltos `event07#04` y `#05`, botón en `event01#36` y anchos de `tec/umn/umntxt`.
