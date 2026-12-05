@@ -1,17 +1,61 @@
+{"key": "exe/OV02#a10632", "es": ":Buscar tema"}
+{"key": "exe/OV02#a1073a", "es": "Buscar índ.:"}
+{"key": "exe/OV02#a11358", "es": "\n\nPara guardar tu progreso, este juego necesita una\n\nMemory Card (PS2) con al menos 165 KB libres."}
+{"key": "exe/OV02#a113c8", "es": "No se detecta Memory Card (PS2)"}
+{"key": "exe/OV02#a113e8", "es": "No hay espacio suficiente en la Memory Card (PS2)\n\nen la ranura 1 de MEMORY CARD."}
+{"key": "exe/OV02#a11430", "es": "No hay espacio suficiente en la Memory Card (PS2)\n\nen la ranura 2 de MEMORY CARD."}
+{"key": "exe/OV02#a11478", "es": "No hay espacio suficiente en la Memory Card (PS2)\n\nen las ranuras 1 y 2 de MEMORY CARD."}
+{"key": "exe/OV02#a11688", "es": "Inicio de instalación"}
+{"key": "exe/OV02#a116e0", "es": "Formatear partición"}
+{"key": "exe/OV02#a116f8", "es": "Montar partición"}
+{"key": "exe/OV02#a11708", "es": "Instalar"}
+{"key": "exe/OV02#a11f10", "es": "Módulo de complementos"}
 {"key": "exe/OV02#a11f20", "es": "EVS (Simulador de entornos)"}
+{"key": "exe/OV02#a11f40", "es": "Base de datos"}
+{"key": "exe/OV02#a11f50", "es": "Correo"}
+{"key": "exe/OV02#a11f58", "es": "Consulta la lista de complementos\nequipados."}
+{"key": "exe/OV02#a11f88", "es": "Simula lugares en los que ya\nhas estado."}
+{"key": "exe/OV02#a11fc0", "es": "Consulta la base de datos sobre\nlos personajes y los Gnosis."}
+{"key": "exe/OV02#a12000", "es": "Lee y responde correos.\nDescarga archivos adjuntos."}
+{"key": "exe/OV02#a12268", "es": "Correo"}
+{"key": "exe/OV02#a123c8", "es": "Archivo adjunto."}
+{"key": "exe/OV02#a123d8", "es": "Sin archivos adjuntos."}
+{"key": "exe/OV02#a123e8", "es": "Correo de "}
+{"key": "exe/OV02#a123f8", "es": "Responder a "}
+{"key": "exe/OV02#a12420", "es": "Ver el correo elegido."}
+{"key": "exe/OV02#a12438", "es": "Ver el historial del correo elegido."}
+{"key": "exe/OV02#a12458", "es": "Descargar el archivo adjunto."}
 {"key": "exe/OV02#a12470", "es": "Cancelar."}
+{"key": "exe/OV02#a12488", "es": "Elige la respuesta para "}
+{"key": "exe/OV02#a124a8", "es": "Se responderá con el correo elegido."}
+{"key": "exe/OV02#a124f8", "es": "Monto de inversión: "}
+{"key": "exe/OV02#a12510", "es": "Monto necesario: "}
 {"key": "exe/OV02#a12a88", "es": "Sí\nNo"}
 {"key": "exe/OV02#a12a90", "es": "¿Está bien?"}
 {"key": "exe/OV02#a12aa0", "es": "Anular"}
+{"key": "exe/OV02#a12aa8", "es": "Descargar"}
+{"key": "exe/OV02#a12ab8", "es": "Historial"}
+{"key": "exe/OV02#a12ac0", "es": "Leer"}
 {"key": "exe/OV02#a12ac8", "es": "Elegir"}
 {"key": "exe/OV02#a12ad0", "es": "Menú"}
+{"key": "exe/OV02#a12d90", "es": "Base de datos"}
 {"key": "exe/OV02#a12ea8", "es": "Cancelar."}
+{"key": "exe/OV02#a12eb0", "es": "Consulta las palabras clave que has encontrado."}
+{"key": "exe/OV02#a12ee0", "es": "Consulta los datos de los Gnosis que has encontrado."}
 {"key": "exe/OV02#a13008", "es": "Anular"}
+{"key": "exe/OV02#a13010", "es": "Palabras clave"}
 {"key": "exe/OV02#a13020", "es": "Gnosis"}
 {"key": "exe/OV02#a13028", "es": "Menú"}
+{"key": "exe/OV02#a130f2", "es": "：Ocultar menú"}
+{"key": "exe/OV02#a13180", "es": "Song of Nephilim"}
 {"key": "exe/OV02#a13198", "es": "Encéfalo"}
+{"key": "exe/OV02#a131a8", "es": "Nave Catedral"}
 {"key": "exe/OV02#a131b8", "es": "Acorazado U-TIC"}
 {"key": "exe/OV02#a131d0", "es": "Pleroma"}
 {"key": "exe/OV02#a131d8", "es": "Woglinde"}
+{"key": "exe/OV02#a131e8", "es": "Simulador de KOS-MOS"}
+{"key": "exe/OV02#a13200", "es": "Simulador de entornos"}
+{"key": "exe/OV02#a13220", "es": "Simular "}
 {"key": "exe/OV02#a13238", "es": "Información"}
+{"key": "exe/OV02#a13440", "es": "Complementos"}
 {"key": "exe/OV02#a13458", "es": "Lista"}

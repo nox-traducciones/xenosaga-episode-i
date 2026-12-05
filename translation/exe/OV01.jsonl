@@ -250,41 +250,676 @@
 {"key": "exe/OV01#a48520", "es": "Soledad DEFF+"}
 {"key": "exe/OV01#a48530", "es": "Def. etérica +4\nEfecto x2 combinado con un accesorio"}
 {"key": "exe/OV01#a48570", "es": "Def. Fís. +4\nEfecto x2 combinado con un accesorio"}
+{"key": "exe/OV01#a485b0", "es": "Reduce 20% el daño de tipo Cort./Perf.\nEfecto x2 combinado con un accesorio"}
+{"key": "exe/OV01#a48600", "es": "Espada-20"}
+{"key": "exe/OV01#a48610", "es": "Reduce 20% el daño de tipo L\nEfecto x2 combinado con un accesorio"}
+{"key": "exe/OV01#a48658", "es": "Láser-20"}
+{"key": "exe/OV01#a48660", "es": "Reduce 20% el daño de tipo H\nEfecto x2 combinado con un accesorio"}
+{"key": "exe/OV01#a486a8", "es": "Hielo-20"}
+{"key": "exe/OV01#a486b0", "es": "Reduce 20% el daño de tipo R\nEfecto x2 combinado con un accesorio"}
+{"key": "exe/OV01#a486f8", "es": "Rayo-20"}
+{"key": "exe/OV01#a48708", "es": "Reduce 20% el daño de tipo F\nEfecto x2 combinado con un accesorio"}
+{"key": "exe/OV01#a48750", "es": "Fuego-20"}
 {"key": "exe/OV01#a48758", "es": "Impulso +1 al inicio del combate"}
+{"key": "exe/OV01#a48778", "es": "Combate BC+1"}
+{"key": "exe/OV01#a48788", "es": "La Fue. aumenta a medida que baja el HP"}
+{"key": "exe/OV01#a487a8", "es": "HP fuerte"}
+{"key": "exe/OV01#a487b8", "es": "Aumenta 25% los Pts.H obtenidos\nEfecto x2 combinado con un accesorio"}
+{"key": "exe/OV01#a48800", "es": "Pts.H +25"}
+{"key": "exe/OV01#a48810", "es": "Aumenta 25% los Pts.E obtenidos\nEfecto x2 combinado con un accesorio"}
+{"key": "exe/OV01#a48858", "es": "Pts.E +25"}
+{"key": "exe/OV01#a48868", "es": "Aumenta 25% los Pts.T obtenidos\nEfecto x2 combinado con un accesorio"}
+{"key": "exe/OV01#a488b0", "es": "Pts.T +25"}
+{"key": "exe/OV01#a488c0", "es": "Aumenta 25% los puntos de experiencia\nEfecto x2 combinado con un accesorio"}
+{"key": "exe/OV01#a48910", "es": "Exp. +25"}
+{"key": "exe/OV01#a48920", "es": "Aumenta la tasa de Golpe crítico de la Técnica de Casilla HI"}
+{"key": "exe/OV01#a48958", "es": "Técnica AC"}
+{"key": "exe/OV01#a48968", "es": "Técnica de Casilla HI con EP=0"}
+{"key": "exe/OV01#a48988", "es": "Técnica AE"}
+{"key": "exe/OV01#a489c8", "es": "Especial W"}
+{"key": "exe/OV01#a489d8", "es": "El daño varía según el HP"}
+{"key": "exe/OV01#a48a00", "es": "Daño UD"}
+{"key": "exe/OV01#a48a10", "es": "Cada turno AP +1\n (Solo personajes) "}
+{"key": "exe/OV01#a48a40", "es": "Aumenta 30% la tasa de obtención de objetos raros\nEfecto x2 combinado con un accesorio"}
+{"key": "exe/OV01#a48aa0", "es": "Aumenta 10% la tasa de obtención de objetos raros\nEfecto x2 combinado con un accesorio"}
+{"key": "exe/OV01#a48b00", "es": "Aumenta 15% el EP máx.\nEfecto x2 combinado con un accesorio"}
+{"key": "exe/OV01#a48b50", "es": "Aumenta 15% el HP máx.\nEfecto x2 combinado con un accesorio"}
+{"key": "exe/OV01#a48ba0", "es": "Reduce 10% el daño\nEfecto x2 combinado con un accesorio"}
+{"key": "exe/OV01#a48be0", "es": "Daño-10"}
+{"key": "exe/OV01#a48bf0", "es": "Aumenta 10% la tasa de contraataque\nEfecto x2 combinado con un accesorio"}
+{"key": "exe/OV01#a48c48", "es": "Aumenta 5% la tasa de Golpe crítico\nEfecto x2 combinado con un accesorio"}
+{"key": "exe/OV01#a48ca0", "es": "Agilidad +1\nEfecto x2 combinado con un accesorio"}
+{"key": "exe/OV01#a48ce0", "es": "Def. etérica +2\nEfecto x2 combinado con un accesorio"}
+{"key": "exe/OV01#a48d20", "es": "Atq. etérico +2\nEfecto x2 combinado con un accesorio"}
+{"key": "exe/OV01#a48d60", "es": "Evasión +2\nEfecto x2 combinado con un accesorio"}
+{"key": "exe/OV01#a48da0", "es": "Destreza +2\nEfecto x2 combinado con un accesorio"}
+{"key": "exe/OV01#a48de0", "es": "Def. Fís. +2\nEfecto x2 combinado con un accesorio"}
+{"key": "exe/OV01#a48e20", "es": "Atq. Fís. +2\nEfecto x2 combinado con un accesorio"}
+{"key": "exe/OV01#a48e60", "es": "Efecto de apoyo «Antivelo»"}
+{"key": "exe/OV01#a48e80", "es": "Poder etérico U"}
+{"key": "exe/OV01#a48e90", "es": "Efecto de apoyo «Velo»"}
+{"key": "exe/OV01#a48ea8", "es": "Poder etérico D"}
+{"key": "exe/OV01#a48eb8", "es": "Cantidad de recuperación x2"}
+{"key": "exe/OV01#a48ed0", "es": "Recuperación doble"}
+{"key": "exe/OV01#a48ee0", "es": "Duración de estados x2"}
+{"key": "exe/OV01#a48ef8", "es": "Estado doble"}
 {"key": "exe/OV01#a48f08", "es": "Consumo de EP 1/2"}
+{"key": "exe/OV01#a48f20", "es": "EP a la mitad"}
+{"key": "exe/OV01#a48f28", "es": "Aumenta 25% la velocidad\nEfecto x2 combinado con un accesorio"}
+{"key": "exe/OV01#a48f68", "es": "Velocidad +25"}
+{"key": "exe/OV01#a48f78", "es": "Evita el daño a EP"}
+{"key": "exe/OV01#a48f90", "es": "Anti-EP"}
+{"key": "exe/OV01#a48fa0", "es": "Evita todas las anomalías de estado y los efectos de apoyo"}
+{"key": "exe/OV01#a48fd8", "es": "Protección total"}
+{"key": "exe/OV01#a48fe8", "es": "Evita «Ataque anulado»"}
+{"key": "exe/OV01#a49008", "es": "Antiespecial"}
+{"key": "exe/OV01#a49018", "es": "Evita «KO instantáneo»"}
+{"key": "exe/OV01#a49030", "es": "Anti-KO"}
+{"key": "exe/OV01#a49040", "es": "Evita «Veneno»"}
+{"key": "exe/OV01#a49058", "es": "Antiveneno"}
+{"key": "exe/OV01#a49068", "es": "Evita «Lentitud»"}
+{"key": "exe/OV01#a49078", "es": "Antilentitud"}
+{"key": "exe/OV01#a49088", "es": "Evita «AP a la mitad»"}
+{"key": "exe/OV01#a490a0", "es": "Anti-AP"}
+{"key": "exe/OV01#a490b0", "es": "Evita «Atq. etérico bajo»"}
+{"key": "exe/OV01#a490d0", "es": "Anti-ATQE"}
+{"key": "exe/OV01#a490e0", "es": "Evita «Pérdida»"}
+{"key": "exe/OV01#a490f0", "es": "Antipérdida"}
+{"key": "exe/OV01#a49100", "es": "Evita «Sueño»"}
+{"key": "exe/OV01#a49118", "es": "Antisueño"}
+{"key": "exe/OV01#a49128", "es": "Evita «Def. Fís. baja»"}
+{"key": "exe/OV01#a49148", "es": "Anti-DEFF"}
+{"key": "exe/OV01#a49158", "es": "Evita «Atq. Fís. bajo»"}
+{"key": "exe/OV01#a49178", "es": "Anti-ATQF"}
+{"key": "exe/OV01#a49188", "es": "Evita «Evasión baja»"}
+{"key": "exe/OV01#a491a0", "es": "Anti-EVA"}
+{"key": "exe/OV01#a491b0", "es": "Evita «Destreza baja»"}
+{"key": "exe/OV01#a491d0", "es": "Anti-DES"}
+{"key": "exe/OV01#a491e0", "es": "Evita «Sobreconsumo de EP»"}
+{"key": "exe/OV01#a49200", "es": "Antisobreconsumo"}
+{"key": "exe/OV01#a49210", "es": "Evita «Atadura»"}
+{"key": "exe/OV01#a49220", "es": "Antiatadura"}
+{"key": "exe/OV01#a49230", "es": "Evita «Veneno de ataque»"}
+{"key": "exe/OV01#a49250", "es": "Antiveneno de ataque"}
+{"key": "exe/OV01#a49260", "es": "Evita «Golpe crítico»"}
+{"key": "exe/OV01#a49278", "es": "Anti-CRÍT."}
+{"key": "exe/OV01#a49288", "es": "Reduce 25% el daño de tipo L"}
+{"key": "exe/OV01#a492a8", "es": "Blindaje antiláser"}
+{"key": "exe/OV01#a492b8", "es": "Reduce 25% el daño de tipo R"}
+{"key": "exe/OV01#a492d8", "es": "Blindaje antirrayo"}
+{"key": "exe/OV01#a492f0", "es": "Reduce 25% el daño de tipo H"}
+{"key": "exe/OV01#a49310", "es": "Blindaje antihielo"}
+{"key": "exe/OV01#a49320", "es": "Reduce 25% el daño de tipo F"}
+{"key": "exe/OV01#a49340", "es": "Blindaje antifuego"}
+{"key": "exe/OV01#a49350", "es": "Def. etérica +6"}
+{"key": "exe/OV01#a49360", "es": "Circuito EF C"}
+{"key": "exe/OV01#a49370", "es": "Circuito EF B"}
+{"key": "exe/OV01#a49380", "es": "Circuito EF A"}
+{"key": "exe/OV01#a49390", "es": "Blindaje +6"}
+{"key": "exe/OV01#a493a0", "es": "Blindaje auxiliar C"}
+{"key": "exe/OV01#a493b8", "es": "Blindaje +4"}
+{"key": "exe/OV01#a493c8", "es": "Blindaje auxiliar B"}
+{"key": "exe/OV01#a493e0", "es": "Blindaje +2"}
+{"key": "exe/OV01#a493f0", "es": "Blindaje auxiliar A"}
+{"key": "exe/OV01#a49408", "es": "Recupera 10% del FHP máx. al defender"}
+{"key": "exe/OV01#a49430", "es": "Recuperación al defender"}
+{"key": "exe/OV01#a49440", "es": "Elimina las anomalías de estado al defender"}
+{"key": "exe/OV01#a49470", "es": "Limpieza al defender"}
+{"key": "exe/OV01#a49480", "es": "Circuito afinado"}
+{"key": "exe/OV01#a49490", "es": "Evita «Piloto confundido» y «Piloto dormido»"}
+{"key": "exe/OV01#a494b8", "es": "Protector de cabina"}
+{"key": "exe/OV01#a494c8", "es": "Escudo de circuito W"}
+{"key": "exe/OV01#a494e0", "es": "Escudo AP"}
+{"key": "exe/OV01#a494f0", "es": "Evita «Desgaste»"}
+{"key": "exe/OV01#a49500", "es": "Protector de chip M"}
+{"key": "exe/OV01#a49510", "es": "Evita «Colapso etérico»"}
+{"key": "exe/OV01#a49528", "es": "Escudo de circuito E"}
+{"key": "exe/OV01#a49540", "es": "Escudo de engranaje"}
+{"key": "exe/OV01#a49550", "es": "Evita «Motor parado»"}
+{"key": "exe/OV01#a49568", "es": "Escudo de motor"}
+{"key": "exe/OV01#a49578", "es": "Evita «Sin energía»"}
+{"key": "exe/OV01#a49590", "es": "Escudo de energía"}
+{"key": "exe/OV01#a495a0", "es": "Evita «Destreza baja» y «Evasión baja»"}
+{"key": "exe/OV01#a495c8", "es": "Escudo de mira"}
+{"key": "exe/OV01#a495d8", "es": "Evita «Fallo de blindaje»"}
+{"key": "exe/OV01#a495f8", "es": "Unidad protectora de blindaje"}
+{"key": "exe/OV01#a49610", "es": "Permite usar el Impulso"}
+{"key": "exe/OV01#a49628", "es": "Circuito B-MAX"}
+{"key": "exe/OV01#a49638", "es": "Aumenta 50% la velocidad"}
+{"key": "exe/OV01#a49650", "es": "Circuito veloz 50"}
+{"key": "exe/OV01#a49660", "es": "Circuito veloz 25"}
 {"key": "exe/OV01#a49670", "es": "Módulo de Impulso"}
+{"key": "exe/OV01#a49680", "es": "Impulso automático al recibir un ataque\nRequiere la habilidad «Contraataque+10»"}
+{"key": "exe/OV01#a496b8", "es": "Poder de revancha"}
+{"key": "exe/OV01#a496c8", "es": "Anillo de campo"}
+{"key": "exe/OV01#a496d8", "es": "Alma de la hoja"}
+{"key": "exe/OV01#a496e8", "es": "Mira"}
+{"key": "exe/OV01#a496f0", "es": "Def. etérica +4"}
+{"key": "exe/OV01#a49700", "es": "Anillo naranja S"}
+{"key": "exe/OV01#a49710", "es": "Atq. etérico +4"}
+{"key": "exe/OV01#a49720", "es": "Anillo violeta S"}
+{"key": "exe/OV01#a49730", "es": "Evasión +4"}
+{"key": "exe/OV01#a49740", "es": "Anillo cobalto S"}
+{"key": "exe/OV01#a49750", "es": "Destreza +4"}
+{"key": "exe/OV01#a49760", "es": "Anillo azul S"}
+{"key": "exe/OV01#a49770", "es": "Def. Fís. +4"}
+{"key": "exe/OV01#a49780", "es": "Anillo verde S"}
+{"key": "exe/OV01#a49790", "es": "Atq. Fís. +4"}
+{"key": "exe/OV01#a497a0", "es": "Anillo rojo S"}
+{"key": "exe/OV01#a497b0", "es": " Efecto de apoyo «Antivelo»"}
+{"key": "exe/OV01#a497d0", "es": "Topacio rojo"}
+{"key": "exe/OV01#a497e0", "es": "Topacio azul"}
+{"key": "exe/OV01#a497f0", "es": "Aumenta la Fue. a medida que baja el HP"}
 {"key": "exe/OV01#a49810", "es": "Alma valiente"}
+{"key": "exe/OV01#a49820", "es": "Aumenta 25% los puntos de experiencia"}
+{"key": "exe/OV01#a49840", "es": "Colgante del maestro"}
+{"key": "exe/OV01#a49858", "es": "Piedra de vida"}
+{"key": "exe/OV01#a49868", "es": "Reloj de Géminis"}
 {"key": "exe/OV01#a49878", "es": "Anillo de ángel"}
+{"key": "exe/OV01#a49888", "es": "Aumenta la tasa de Golpe crítico de la Técnica de Casilla HI"}
+{"key": "exe/OV01#a498b8", "es": "Máscara de combate"}
 {"key": "exe/OV01#a498c8", "es": "Destructor doble"}
 {"key": "exe/OV01#a498d8", "es": "Aumenta 25% la velocidad"}
 {"key": "exe/OV01#a498f0", "es": "Zapatos veloces"}
 {"key": "exe/OV01#a49900", "es": "Dados dorados"}
+{"key": "exe/OV01#a49910", "es": "Cada turno AP +1\n(solo personajes) "}
+{"key": "exe/OV01#a49938", "es": "Emblema de comandante"}
+{"key": "exe/OV01#a49950", "es": "Aumenta 30% la tasa de obtención de objetos raros"}
+{"key": "exe/OV01#a49980", "es": "Guantes de ladrón felino"}
 {"key": "exe/OV01#a49998", "es": "Aumenta 10% la tasa de obtención de objetos raros"}
 {"key": "exe/OV01#a499c8", "es": "Anillo ladrón"}
+{"key": "exe/OV01#a499d8", "es": "Aumenta 15% el EP máx."}
+{"key": "exe/OV01#a499f0", "es": "Corona de plata"}
+{"key": "exe/OV01#a49a08", "es": "Aumenta 15% el HP máx."}
+{"key": "exe/OV01#a49a20", "es": "Cinturón Yamato"}
+{"key": "exe/OV01#a49a30", "es": "Reduce 10% el daño"}
+{"key": "exe/OV01#a49a40", "es": "Cruz"}
+{"key": "exe/OV01#a49a48", "es": "Aumenta 10% la tasa de contraataque\nAl contraatacar, la Barra de Impulso se llena 1/2"}
 {"key": "exe/OV01#a49a88", "es": "Corazón samurái"}
+{"key": "exe/OV01#a49a98", "es": "Aumenta 5% la tasa de Golpe crítico"}
+{"key": "exe/OV01#a49ab8", "es": "Lentes de cazador"}
+{"key": "exe/OV01#a49ac8", "es": "Agilidad +1"}
+{"key": "exe/OV01#a49ad8", "es": "Anillo blanco"}
+{"key": "exe/OV01#a49af0", "es": "Def. etérica +2"}
+{"key": "exe/OV01#a49b00", "es": "Anillo naranja"}
+{"key": "exe/OV01#a49b10", "es": "Atq. etérico +2"}
+{"key": "exe/OV01#a49b20", "es": "Anillo violeta"}
+{"key": "exe/OV01#a49b30", "es": "Evasión +2"}
+{"key": "exe/OV01#a49b40", "es": "Anillo Kobold"}
+{"key": "exe/OV01#a49b50", "es": "Destreza +2"}
+{"key": "exe/OV01#a49b60", "es": "Anillo azul"}
+{"key": "exe/OV01#a49b70", "es": "Def. Fís. +2"}
+{"key": "exe/OV01#a49b80", "es": "Anillo verde"}
+{"key": "exe/OV01#a49b90", "es": "Atq. Fís. +2"}
+{"key": "exe/OV01#a49ba0", "es": "Anillo rojo"}
+{"key": "exe/OV01#a49bb0", "es": "Escudo de chakra"}
+{"key": "exe/OV01#a49bc0", "es": "Evita «Ataque anulado» "}
+{"key": "exe/OV01#a49be0", "es": "Honor del soldado"}
+{"key": "exe/OV01#a49bf0", "es": "Evita «KO instantáneo» "}
+{"key": "exe/OV01#a49c08", "es": "Chaleco desfibrilador"}
+{"key": "exe/OV01#a49c20", "es": "Evita «Veneno» "}
+{"key": "exe/OV01#a49c38", "es": "Cazaserpientes"}
+{"key": "exe/OV01#a49c48", "es": "Evita «Lentitud» "}
+{"key": "exe/OV01#a49c60", "es": "Escudo reloj"}
+{"key": "exe/OV01#a49c70", "es": "Evita «AP a la mitad» "}
+{"key": "exe/OV01#a49c88", "es": "Máscara de jade"}
+{"key": "exe/OV01#a49c98", "es": "Evita «Atq. etérico bajo» "}
+{"key": "exe/OV01#a49cb8", "es": "Colgante espiritual"}
+{"key": "exe/OV01#a49cc8", "es": "Evita «Def. Fís. baja» "}
+{"key": "exe/OV01#a49ce8", "es": "Colgante protector"}
+{"key": "exe/OV01#a49cf8", "es": "Evita «Atq. Fís. bajo» "}
+{"key": "exe/OV01#a49d18", "es": "Brazal de fuerza"}
+{"key": "exe/OV01#a49d28", "es": "Evita «Evasión baja» "}
+{"key": "exe/OV01#a49d40", "es": "Hiperzapatos"}
+{"key": "exe/OV01#a49d50", "es": "Evita «Destreza baja» "}
+{"key": "exe/OV01#a49d70", "es": "Lentes de francotirador"}
+{"key": "exe/OV01#a49d80", "es": "Evita «Sobreconsumo de EP» "}
+{"key": "exe/OV01#a49da0", "es": "Cristal rúnico"}
+{"key": "exe/OV01#a49db0", "es": "Evita «Maldición» "}
+{"key": "exe/OV01#a49dc8", "es": "Ídolo de madera"}
+{"key": "exe/OV01#a49dd8", "es": "Bloqueo de ponzoña"}
 {"key": "exe/OV01#a49de8", "es": "Evita «Golpe crítico»"}
 {"key": "exe/OV01#a49e08", "es": "Placa antitrauma"}
+{"key": "exe/OV01#a49e18", "es": "Blindaje auxiliar para los brazos\nDef. Fís. +2"}
+{"key": "exe/OV01#a49e40", "es": "Protector"}
+{"key": "exe/OV01#a49e50", "es": "Aumenta 25% los Pts.E obtenidos\nDef. Fís. +4"}
+{"key": "exe/OV01#a49e78", "es": "Sombrero estelar"}
+{"key": "exe/OV01#a49e88", "es": "Evita «Pérdida» \nDef. Fís. +4"}
+{"key": "exe/OV01#a49ea8", "es": "Sombrero mágico"}
+{"key": "exe/OV01#a49eb8", "es": "Evita «Sueño»\nDef. Fís. +4"}
+{"key": "exe/OV01#a49ed8", "es": "Noctámbulo"}
+{"key": "exe/OV01#a49ee8", "es": "Reserva de sombrero"}
+{"key": "exe/OV01#a49ef8", "es": "Combina con la Ropa Techtron\nDef. Fís. +8"}
+{"key": "exe/OV01#a49f28", "es": "Casco Techtron"}
+{"key": "exe/OV01#a49f38", "es": "Combina con el Traje rubí\nDef. Fís. +6"}
+{"key": "exe/OV01#a49f60", "es": "Casco rubí"}
+{"key": "exe/OV01#a49f70", "es": "Casco de uso espacial\nDef. Fís. +4"}
+{"key": "exe/OV01#a49f90", "es": "Casco espacial"}
+{"key": "exe/OV01#a49fa0", "es": "Combina con la Ropa de supervivencia\nDef. Fís. +2"}
+{"key": "exe/OV01#a49fd0", "es": "Sombrero vaquero"}
+{"key": "exe/OV01#a49fe0", "es": "Combina con la Ropa metálica\nDef. Fís. +2"}
+{"key": "exe/OV01#a4a008", "es": "Casco metálico"}
+{"key": "exe/OV01#a4a018", "es": "Aumenta 25% los Pts.T obtenidos\nDef. Fís. +1"}
+{"key": "exe/OV01#a4a040", "es": "Traje de baño"}
+{"key": "exe/OV01#a4a050", "es": "Reserva de ropa especial"}
+{"key": "exe/OV01#a4a070", "es": "Aumenta la Def. etérica a medida que los aliados quedan KO\nDef. Fís. +20"}
+{"key": "exe/OV01#a4a0a8", "es": "Espíritu"}
+{"key": "exe/OV01#a4a0b0", "es": "Aumenta la Def. Fís. a medida que los aliados quedan KO\nDef. Fís. +20"}
+{"key": "exe/OV01#a4a0e8", "es": "Alma"}
+{"key": "exe/OV01#a4a0f0", "es": "Reduce 20% el daño de tipo Cort./Perf.\nDef. Fís. +2"}
+{"key": "exe/OV01#a4a130", "es": "Reduce 20% el daño de tipo L\nDef. Fís. +2"}
+{"key": "exe/OV01#a4a168", "es": "Reduce 20% el daño de tipo H\nDef. Fís. +2"}
+{"key": "exe/OV01#a4a1a0", "es": "Reduce 20% el daño de tipo R\nDef. Fís. +2"}
+{"key": "exe/OV01#a4a1d8", "es": "Reduce 20% el daño de tipo F\nDef. Fís. +2"}
+{"key": "exe/OV01#a4a210", "es": "Aumenta 25% los Pts.H obtenidos\nDef. Fís. +2"}
+{"key": "exe/OV01#a4a238", "es": "Delantal de artesano"}
+{"key": "exe/OV01#a4a248", "es": "Evita todos los estados y anomalías de estado\nDef. Fís. +36"}
+{"key": "exe/OV01#a4a280", "es": "Armadura escudo"}
+{"key": "exe/OV01#a4a290", "es": "Unidad de blindaje para cíborg\nDef. Fís. +44"}
+{"key": "exe/OV01#a4a2b8", "es": "Unidad de blindaje para cíborg\nDef. Fís. +36"}
+{"key": "exe/OV01#a4a2e0", "es": "Unidad de blindaje para cíborg\nDef. Fís. +28"}
+{"key": "exe/OV01#a4a308", "es": "Unidad de blindaje para cíborg\nDef. Fís. +16"}
+{"key": "exe/OV01#a4a330", "es": "Unidad de blindaje para cíborg\nDef. Fís. +3"}
+{"key": "exe/OV01#a4a358", "es": "Ropa para entusiastas de la aventura\nDef. Fís. +12"}
+{"key": "exe/OV01#a4a390", "es": "Ropa de supervivencia"}
+{"key": "exe/OV01#a4a3a8", "es": "Reserva de ropa común"}
+{"key": "exe/OV01#a4a3c8", "es": "Unidad de blindaje de KOS-MOS\nDef. Fís. +48"}
+{"key": "exe/OV01#a4a3e8", "es": "Unidad D V6"}
+{"key": "exe/OV01#a4a3f8", "es": "Unidad de blindaje de KOS-MOS\nDef. Fís. +38"}
+{"key": "exe/OV01#a4a418", "es": "Unidad D V5"}
+{"key": "exe/OV01#a4a428", "es": "Unidad de blindaje de KOS-MOS\nDef. Fís. +30"}
+{"key": "exe/OV01#a4a448", "es": "Unidad D V4"}
+{"key": "exe/OV01#a4a458", "es": "Unidad de blindaje de KOS-MOS\nDef. Fís. +20"}
+{"key": "exe/OV01#a4a478", "es": "Unidad D V3"}
+{"key": "exe/OV01#a4a488", "es": "Unidad de blindaje de KOS-MOS\nDef. Fís. +14"}
+{"key": "exe/OV01#a4a4a8", "es": "Unidad D V2"}
+{"key": "exe/OV01#a4a4b8", "es": "Unidad de blindaje de KOS-MOS\nDef. Fís. +4"}
+{"key": "exe/OV01#a4a4d8", "es": "Unidad D V1"}
+{"key": "exe/OV01#a4a4e8", "es": "Lo último en ropa de combate de primera línea\nDef. Fís. +38"}
+{"key": "exe/OV01#a4a520", "es": "Ropa Techtron"}
+{"key": "exe/OV01#a4a538", "es": "Ropa reforzada que genera un campo de fuerza defensivo\nDef. Fís. +30"}
+{"key": "exe/OV01#a4a580", "es": "Traje rubí"}
+{"key": "exe/OV01#a4a590", "es": "Tiene la habilidad «DEFE+4»\nDef. Fís. +30"}
+{"key": "exe/OV01#a4a5b0", "es": "Neoarmadura β"}
+{"key": "exe/OV01#a4a5c0", "es": "Tiene la habilidad «DEFF+4»\nDef. Fís. +30"}
+{"key": "exe/OV01#a4a5e0", "es": "Neoarmadura α"}
+{"key": "exe/OV01#a4a5f0", "es": "Ropa reforzada para combates en el ártico\nDef. Fís. +24"}
+{"key": "exe/OV01#a4a630", "es": "Equipo de combate"}
+{"key": "exe/OV01#a4a640", "es": "Ropa reforzada que se ajusta sola a la forma del cuerpo\nDef. Fís. +18"}
+{"key": "exe/OV01#a4a690", "es": "Armadura elegante"}
+{"key": "exe/OV01#a4a6a0", "es": "Ropa tejida con fibras de alta resistencia\nDef. Fís. +12"}
+{"key": "exe/OV01#a4a6d8", "es": "Traje de fibra"}
+{"key": "exe/OV01#a4a6e8", "es": "Ropa tejida con hilos de aleación especial\nDef. Fís. +8"}
+{"key": "exe/OV01#a4a720", "es": "Ropa metálica"}
+{"key": "exe/OV01#a4a730", "es": "Uniforme para las empleadas de Vector\nDef. Fís. +3"}
+{"key": "exe/OV01#a4a760", "es": "Uniforme"}
+{"key": "exe/OV01#a4a768", "es": "Todos/Aire/Perforación\nLanzamisiles de mano del Ejército de la Federación"}
+{"key": "exe/OV01#a4a798", "es": "Todos los aliados/Escudo etérico\nEscudo defensivo fabricado por Vector"}
+{"key": "exe/OV01#a4a7e0", "es": "Todos/Aire/Láser EA300%\nLanza fabricada por Vector"}
+{"key": "exe/OV01#a4a820", "es": "Uno/Cerca/Corte/W-ACT\nElectrolanzador fabricado por Vector"}
+{"key": "exe/OV01#a4a868", "es": "Todos/Aire/Golpe\nLanzamisiles del Ejército de la Federación"}
+{"key": "exe/OV01#a4a898", "es": "Todos/Aire/S\nLanzador ECM fabricado por Vector"}
+{"key": "exe/OV01#a4a8d0", "es": "Uno/Línea/S\nLanzador ECM fabricado por Vector"}
+{"key": "exe/OV01#a4a908", "es": "Todos/Aire/Láser EA250%\nAntenas del Ejército de la Federación"}
+{"key": "exe/OV01#a4a948", "es": "Uno/Línea/Láser EA600%\nCañón láser grande del Ejército de la Federación"}
+{"key": "exe/OV01#a4a990", "es": "Defensa\nEscudo fabricado por Vector"}
+{"key": "exe/OV01#a4a9c0", "es": "Defensa\nEscudo del Ejército de la Federación"}
+{"key": "exe/OV01#a4a9e8", "es": "Uno/Aire/Láser EA130%/Defensa\nRifle láser con escudo del Ejército de la Federación"}
+{"key": "exe/OV01#a4aa38", "es": "Todos/Aire/Golpe\nLanzamisiles grande del Ejército de la Federación"}
+{"key": "exe/OV01#a4aa70", "es": "Uno/Línea/Perforación\nCañón largo del Ejército de la Federación"}
+{"key": "exe/OV01#a4aaa8", "es": "Todos/Aire/Láser EA130%\nLanzaláser de haz ancho fabricado por Vector"}
+{"key": "exe/OV01#a4ab00", "es": "Enemigos y todos los aliados/Aire/S\nCaja de señuelos fabricada por Vector"}
+{"key": "exe/OV01#a4ab48", "es": "Uno/Línea/Láser EA200%\nLanzaláser del Ejército de la Federación"}
+{"key": "exe/OV01#a4ab90", "es": "Todos/Aire/Golpe\nLanzamisiles de mano del Ejército de la Federación"}
+{"key": "exe/OV01#a4abd0", "es": "Uno/Línea/Perforación/W-ACT\nAmetralladora Gatling del Ejército de la Federación"}
+{"key": "exe/OV01#a4ac10", "es": "Uno/Línea/Fuego/W-ACT\nLanzagranadas del Ejército de la Federación"}
+{"key": "exe/OV01#a4ac50", "es": "Uno/Línea/Fuego EA150%/W-ACT\nLanzallamas del Ejército de la Federación"}
+{"key": "exe/OV01#a4ac98", "es": "Uno/Cerca/Perforación\nRompebúnkeres del Ejército de la Federación"}
+{"key": "exe/OV01#a4acd8", "es": "Uno/Cerca/Corte/W-ACT\nBrazo lanza fabricado por Vector"}
+{"key": "exe/OV01#a4ad20", "es": "Uno/Cerca/Corte/Láser/W-ACT\nEspada láser del Ejército de la Federación"}
+{"key": "exe/OV01#a4ad60", "es": "Uno/Línea/Láser EA185%/W-ACT\nBrazo láser fabricado por Vector"}
+{"key": "exe/OV01#a4ada8", "es": "Uno/Línea/Láser EA300%\nRifle láser largo fabricado por Vector"}
+{"key": "exe/OV01#a4adf0", "es": "Uno/Línea/Láser EA120%/W-ACT\nRifle láser fabricado por Vector"}
+{"key": "exe/OV01#a4ae38", "es": "Uno/Línea/Perforación/W-ACT\nRifle del Ejército de la Federación"}
+{"key": "exe/OV01#a4ae70", "es": "Uno/Línea/Perforación/W-ACT\nSubfusil fabricado por Vector"}
+{"key": "exe/OV01#a4aeb8", "es": "Uno/Línea/Perforación/W-ACT\nSubfusil del Ejército de la Federación"}
+{"key": "exe/OV01#a4aef8", "es": "Uno/Cerca/Golpe\nMartillo pesado del Ejército de la Federación"}
+{"key": "exe/OV01#a4af30", "es": "Uno/Cerca/Corte/W-ACT\nDisco giroscópico del Ejército de la Federación"}
+{"key": "exe/OV01#a4af78", "es": "Uno/Cerca/Golpe/W-ACT\nMartillo del Ejército de la Federación"}
+{"key": "exe/OV01#a4afb8", "es": "Uno/Línea/Perforación/W-ACT\nPistola fabricada por Vector"}
+{"key": "exe/OV01#a4aff8", "es": "Uno/Cerca/Perforación/W-ACT\nGarra taladro del Ejército de la Federación"}
+{"key": "exe/OV01#a4b040", "es": "Uno/Cerca/Corte/W-ACT\nEspada de Vector"}
+{"key": "exe/OV01#a4b070", "es": "Uno/Cerca/Corte/W-ACT\nEspada del Ejército de la Federación"}
+{"key": "exe/OV01#a4b0a8", "es": "Uno/Cerca/Corte/W-ACT\nHacha del Ejército de la Federación"}
+{"key": "exe/OV01#a4b130", "es": "Jr.: Pistola legendaria, aclamada como el arma de fuego definitiva"}
+{"key": "exe/OV01#a4b170", "es": "Jr.: Pistola original hecha por un armero particular"}
+{"key": "exe/OV01#a4b1a8", "es": "Jr.: Pistola de segunda generación de Saifar Co."}
+{"key": "exe/OV01#a4b1e8", "es": "Jr.: Pistola antigua digna de ser una reliquia"}
+{"key": "exe/OV01#a4b218", "es": "Jr.: Pistola estándar de Rook Co."}
+{"key": "exe/OV01#a4b240", "es": "Todos/Línea/Golpe\nLanzamisiles de Ziggy"}
+{"key": "exe/OV01#a4b270", "es": "Todos/Línea/Láser EA135%\nLanzaláser de Ziggy"}
+{"key": "exe/OV01#a4b2d0", "es": "Vara pingüino"}
+{"key": "exe/OV01#a4b320", "es": "Vara dragón"}
+{"key": "exe/OV01#a4b368", "es": "Vara santa"}
 {"key": "exe/OV01#a4b3b0", "es": "Vara Martillo W"}
+{"key": "exe/OV01#a4b3f8", "es": "Vara de mitrilo"}
+{"key": "exe/OV01#a4b438", "es": "Vara de platino"}
+{"key": "exe/OV01#a4b478", "es": "Vara de metal"}
+{"key": "exe/OV01#a4b4b8", "es": "Vara de combate"}
+{"key": "exe/OV01#a4b4c8", "es": "Todos/Línea/No elemental EA300%\nGuadaña que emite un campo de Éter"}
+{"key": "exe/OV01#a4b510", "es": "Uno/Línea/Perforación\nCañón de riel corto"}
+{"key": "exe/OV01#a4b548", "es": "Uno/Línea/Láser EA120%\nCráneo de Dragón"}
+{"key": "exe/OV01#a4b580", "es": "Todos/Aire/Golpe\nLanzamisiles de brazo"}
+{"key": "exe/OV01#a4b5b0", "es": "Uno/Línea/Perforación\nAmetralladora Gatling triple"}
+{"key": "exe/OV01#a4b620", "es": "Guantes agujereados"}
+{"key": "exe/OV01#a4b660", "es": "Guantes de trabajo"}
+{"key": "exe/OV01#a4b6b0", "es": "Guantes de motociclista"}
+{"key": "exe/OV01#a4b708", "es": "Guantes de la marina"}
+{"key": "exe/OV01#a4b750", "es": "Guantes espaciales"}
+{"key": "exe/OV01#a4b760", "es": "Reserva10"}
+{"key": "exe/OV01#a4b770", "es": "Reserva9"}
+{"key": "exe/OV01#a4b780", "es": "Reserva8"}
+{"key": "exe/OV01#a4b790", "es": "Reserva7"}
+{"key": "exe/OV01#a4b7a0", "es": "Reserva6"}
+{"key": "exe/OV01#a4b7b0", "es": "Reserva5"}
+{"key": "exe/OV01#a4b7c0", "es": "Reserva4"}
+{"key": "exe/OV01#a4b7d0", "es": "Reserva3"}
+{"key": "exe/OV01#a4b7e0", "es": "Reserva2"}
+{"key": "exe/OV01#a4b7f0", "es": "Reserva1"}
+{"key": "exe/OV01#a4b800", "es": "LC-AG5/Munición de cañón largo"}
+{"key": "exe/OV01#a4b820", "es": "HGG-AG5/Balas de ametralladora Gatling"}
+{"key": "exe/OV01#a4b848", "es": "HMP-AG5/Munición de lanzamisiles de mano"}
+{"key": "exe/OV01#a4b878", "es": "ECM2-VX/Balas de lanzador ECM\n«Desgaste» contra tipos M"}
+{"key": "exe/OV01#a4b8b0", "es": "ECM2-VX/Balas de lanzador ECM\n«Lentitud» contra tipos M"}
+{"key": "exe/OV01#a4b8e8", "es": "ECM2-VX/Balas de lanzador ECM\n«Destreza baja» contra tipos M"}
+{"key": "exe/OV01#a4b930", "es": "ECM2-VX/Balas de lanzador ECM\n«Def. Fís. baja» contra tipos M"}
+{"key": "exe/OV01#a4b970", "es": "ECM2-VX/Balas de lanzador ECM\n«Atq. Fís. bajo» contra tipos M"}
+{"key": "exe/OV01#a4b9b0", "es": "SMG32VX/Balas de subfusil"}
+{"key": "exe/OV01#a4b9d8", "es": "SMP53AG/Munición de lanzamisiles"}
+{"key": "exe/OV01#a4ba08", "es": "GLG76AG/Balas de ametralladora Gatling"}
+{"key": "exe/OV01#a4ba30", "es": "HG75VX/Balas de pistola"}
+{"key": "exe/OV01#a4ba50", "es": "ECM1-VX/Balas de lanzador ECM\n«Desgaste» contra tipos M"}
+{"key": "exe/OV01#a4ba88", "es": "ECM1-VX/Balas de lanzador ECM\n«Lentitud» contra tipos M"}
+{"key": "exe/OV01#a4bac0", "es": "ECM1-VX/Balas de lanzador ECM\n«Destreza baja» contra tipos M"}
+{"key": "exe/OV01#a4bb08", "es": "ECM1-VX/Balas de lanzador ECM\n«Fallo de blindaje» contra tipos M"}
+{"key": "exe/OV01#a4bb48", "es": "ECM1-VX/Balas de lanzador ECM\n«Sin energía» contra tipos M"}
+{"key": "exe/OV01#a4bb90", "es": "CB85VX/Balas de caja de señuelos\n«Def. Fís. baja» contra tipos B y G"}
+{"key": "exe/OV01#a4bbd8", "es": "CB85VX/Balas de caja de señuelos\n«Atq. Fís. bajo» contra tipos B y G"}
+{"key": "exe/OV01#a4bc20", "es": "CB85VX/Balas de caja de señuelos\n«Atq. etérico bajo» contra tipos B y G"}
+{"key": "exe/OV01#a4bc68", "es": "CB85VX/Balas de caja de señuelos\n«Destreza baja» contra tipos M"}
+{"key": "exe/OV01#a4bcb0", "es": "Sin balas"}
+{"key": "exe/OV01#a4bcc8", "es": "HMP33/Munición de lanzamisiles de mano"}
+{"key": "exe/OV01#a4bcf0", "es": "GRD20AG/Munición de granadas"}
+{"key": "exe/OV01#a4bd10", "es": "SMG99AG/Balas de subfusil"}
+{"key": "exe/OV01#a4bd38", "es": "LG10AG/Balas de rifle"}
+{"key": "exe/OV01#a4bd58", "es": "HG45VX/Balas de pistola"}
+{"key": "exe/OV01#a4bd78", "es": "Jr.: Balas para «CROSS»\n«Atq. etérico bajo» contra tipos B y G"}
+{"key": "exe/OV01#a4bdc8", "es": "Jr.: Balas para «CROSS»\n«Def. Fís. baja» contra tipos B y G"}
+{"key": "exe/OV01#a4be18", "es": "Jr.: Balas para «CROSS»\n«Atq. Fís. bajo» contra tipos B y G"}
+{"key": "exe/OV01#a4be68", "es": "Jr.: Balas para «CROSS»\n«Lentitud» contra tipos B y G"}
+{"key": "exe/OV01#a4beb0", "es": "Jr.: Balas para «BLOOD9»\nAtq. Fís. +16"}
+{"key": "exe/OV01#a4bee0", "es": "Jr.: Balas para «CROSS»\nAtq. Fís. +10"}
+{"key": "exe/OV01#a4bf10", "es": "Jr.: Balas para «SAIFAR»\nAtq. Fís. +8"}
+{"key": "exe/OV01#a4bf40", "es": "Jr.: Balas para «ROOK505»\nAtq. Fís. +6"}
+{"key": "exe/OV01#a4bf70", "es": "Jr.: Balas valiosas para la pistola MAKAROV\nAtq. Fís. +5"}
+{"key": "exe/OV01#a4bfa8", "es": "Balas MAKAROV"}
+{"key": "exe/OV01#a4bfb8", "es": "Jr.: Balas para «ROOK505»\nAtq. Fís. +4"}
+{"key": "exe/OV01#a4c0a8", "es": "KOS-MOS: Balas para «F・RSHOT»\nAtq. Fís. +20"}
+{"key": "exe/OV01#a4c0f0", "es": "KOS-MOS: Balas para «F・MSHOT»\nAtq. Fís. +4"}
+{"key": "exe/OV01#a4c128", "es": "KOS-MOS: Balas para «F・GSHOT»\nAtq. Fís. +12"}
+{"key": "exe/OV01#a4c328", "es": "Embestida"}
+{"key": "exe/OV01#a4c330", "es": "Tiro de rifle"}
+{"key": "exe/OV01#a4c340", "es": "Tiro desde la cadera"}
+{"key": "exe/OV01#a4c350", "es": "Fuego cruzado"}
+{"key": "exe/OV01#a4c360", "es": "Chasquido de moneda"}
+{"key": "exe/OV01#a4c370", "es": "Tiro de fantasía"}
+{"key": "exe/OV01#a4c380", "es": "Zurdazo"}
+{"key": "exe/OV01#a4c390", "es": "Tiro en cruz"}
+{"key": "exe/OV01#a4c3a0", "es": "Voltereta cósmica"}
+{"key": "exe/OV01#a4c3b0", "es": "Tormenta de flores"}
+{"key": "exe/OV01#a4c3c0", "es": "Torbellino onírico"}
+{"key": "exe/OV01#a4c3d0", "es": "Estrellas gemelas"}
+{"key": "exe/OV01#a4c3e0", "es": "Rayo melódico"}
+{"key": "exe/OV01#a4c3f0", "es": "Polvo estelar"}
+{"key": "exe/OV01#a4c400", "es": "Hoja Jack"}
+{"key": "exe/OV01#a4c410", "es": "Tajo láser"}
+{"key": "exe/OV01#a4c420", "es": "Ignición"}
+{"key": "exe/OV01#a4c430", "es": "Navaja"}
+{"key": "exe/OV01#a4c440", "es": "Hoja Láser"}
+{"key": "exe/OV01#a4c450", "es": "Patada alta"}
+{"key": "exe/OV01#a4c460", "es": "Patada giratoria"}
+{"key": "exe/OV01#a4c470", "es": "Bomba cereza"}
+{"key": "exe/OV01#a4c480", "es": "Descarga aturdidora"}
+{"key": "exe/OV01#a4c490", "es": "Patada potente"}
+{"key": "exe/OV01#a4c4a0", "es": "Petardo"}
+{"key": "exe/OV01#a4c4b0", "es": "Nudillo"}
+{"key": "exe/OV01#a4c4e0", "es": "Estocada estelar"}
+{"key": "exe/OV01#a4c4f0", "es": "Disparo angelical"}
+{"key": "exe/OV01#a4c500", "es": "Electrogancho"}
+{"key": "exe/OV01#a4c510", "es": "Embestida serafín"}
+{"key": "exe/OV01#a4c520", "es": "Flecha"}
+{"key": "exe/OV01#a4c528", "es": "Corte tornado"}
+{"key": "exe/OV01#a4c538", "es": "Un enemigo/Línea/Espíritu\nPistola que absorbe enemigos tipo G"}
+{"key": "exe/OV01#a4c570", "es": "Rapsodia del Alma"}
+{"key": "exe/OV01#a4c580", "es": "Todos los enemigos/Aire/Perforación\nDispara desde lo alto entre alas de ángel"}
+{"key": "exe/OV01#a4c5c8", "es": "Réquiem angelical"}
+{"key": "exe/OV01#a4c5d8", "es": "Todos los enemigos/Aire/Espíritu\nAtaca desde lo alto con una pistola espiritual"}
+{"key": "exe/OV01#a4c618", "es": "Nocturno místico"}
+{"key": "exe/OV01#a4c628", "es": "Un enemigo/Línea/Perforación\nFuego intenso concentrado"}
+{"key": "exe/OV01#a4c658", "es": "Última sinfonía"}
+{"key": "exe/OV01#a4c668", "es": "Todos los enemigos/Línea/Perforación\nAtaque de disparo con monedas"}
+{"key": "exe/OV01#a4c698", "es": "Vals de la tormenta"}
+{"key": "exe/OV01#a4c6a8", "es": "Un enemigo/Línea/Espíritu\nAtaca con una pistola espiritual"}
+{"key": "exe/OV01#a4c6d8", "es": "Serenata lunar"}
+{"key": "exe/OV01#a4c6f0", "es": "Un enemigo/Línea/Perforación\nTiro en cruz"}
+{"key": "exe/OV01#a4c718", "es": "Preludio de batalla"}
+{"key": "exe/OV01#a4c730", "es": "Un enemigo/Línea   Solo transformada\nRoba objetos raros"}
+{"key": "exe/OV01#a4c778", "es": "Lanzamagia"}
+{"key": "exe/OV01#a4c788", "es": "Un enemigo/Línea/Láser   Solo transformada\nLáser MOMO"}
+{"key": "exe/OV01#a4c7d0", "es": "Beso de MOMO"}
+{"key": "exe/OV01#a4c7e0", "es": "Un enemigo/Cerca/Golpe\nConvierte en objetos a los enemigos tipo G que derrota"}
+{"key": "exe/OV01#a4c828", "es": "Cetro Oscuro"}
+{"key": "exe/OV01#a4c838", "es": "Todos los enemigos/Aire/Perforación\nAtaca con una flecha de luz"}
+{"key": "exe/OV01#a4c870", "es": "Flecha angelical"}
+{"key": "exe/OV01#a4c880", "es": "Todos los enemigos/Aire/Golpe\nGolpea con una estrella grande"}
+{"key": "exe/OV01#a4c8b0", "es": "Cañón estelar"}
+{"key": "exe/OV01#a4c8c0", "es": "Un enemigo/Línea/No elemental\nAtaque desde otra dimensión"}
+{"key": "exe/OV01#a4c8f8", "es": "Tormenta de meteoros"}
+{"key": "exe/OV01#a4c908", "es": "Un enemigo/Cerca/Corte\nCorta con un viento afilado como un cuchillo"}
+{"key": "exe/OV01#a4c938", "es": "Tempestad floral"}
+{"key": "exe/OV01#a4c948", "es": "Un enemigo/Cerca/Golpe\nGolpea con una estrella pequeña"}
+{"key": "exe/OV01#a4c978", "es": "Golpe estelar"}
+{"key": "exe/OV01#a4c988", "es": "Un enemigo/Cerca/Corte/Fuego\nCorte de fuego desde el aire"}
+{"key": "exe/OV01#a4c9c8", "es": "Fuego infernal"}
+{"key": "exe/OV01#a4c9d8", "es": "Todos los enemigos/Aire/Rayo\nAtaque de rayo desde el cielo"}
+{"key": "exe/OV01#a4ca10", "es": "Verdugo"}
+{"key": "exe/OV01#a4ca20", "es": "Un enemigo/Cerca/Perforación\nCorte con hojas cruzadas"}
+{"key": "exe/OV01#a4ca58", "es": "Lanza en cruz"}
+{"key": "exe/OV01#a4ca68", "es": "Un enemigo/Cerca/Corte\nCorte como un tornado"}
+{"key": "exe/OV01#a4caa0", "es": "Ciclón"}
+{"key": "exe/OV01#a4caa8", "es": "Todos los enemigos/Aire/Fuego\nAtaque de fuego desde el aire"}
+{"key": "exe/OV01#a4cad8", "es": "Disparo meteórico"}
+{"key": "exe/OV01#a4cae8", "es": "Un enemigo/Línea/Rayo\nAtaque de rayo desde el suelo"}
+{"key": "exe/OV01#a4cb28", "es": "Puño relámpago"}
+{"key": "exe/OV01#a4cb38", "es": "Un enemigo/Cerca/Golpe/Fuego\nCien patadas de fuego"}
+{"key": "exe/OV01#a4cb68", "es": "Ciberpatada"}
+{"key": "exe/OV01#a4cb78", "es": "Todos los enemigos/Aire/Láser\nLluvia de láseres"}
+{"key": "exe/OV01#a4cba0", "es": "Lluvia de cuchillas"}
+{"key": "exe/OV01#a4cbb0", "es": "Un enemigo/Cerca/Corte/Láser\nRebana con una hoja láser"}
+{"key": "exe/OV01#a4cbe8", "es": "Hoja lunar"}
+{"key": "exe/OV01#a4cbf8", "es": "Un enemigo/Cerca/Golpe/S\n«Lentitud» contra tipos B y G"}
+{"key": "exe/OV01#a4cc30", "es": "Pozo gravitatorio"}
+{"key": "exe/OV01#a4cc40", "es": "Un enemigo/Cerca/S/1 sola vez\nColoca bombas de daño etérico x2 contra tipos B y G"}
+{"key": "exe/OV01#a4cc90", "es": "Amplificador etérico"}
+{"key": "exe/OV01#a4cca0", "es": "Un enemigo/Cerca/Golpe/Fuego\nFeroz ataque de fuego"}
+{"key": "exe/OV01#a4ccd0", "es": "Estallido térmico"}
+{"key": "exe/OV01#a4cce0", "es": "Un enemigo/Cerca/Perforación/S\nEl efecto de estado cambia según el cartucho equipado"}
+{"key": "exe/OV01#a4cd28", "es": "Hoja de choque"}
+{"key": "exe/OV01#a4cd38", "es": "Un enemigo/Línea/Láser\nRayo de Éter concentrado"}
+{"key": "exe/OV01#a4cd68", "es": "Rayo Hechizo"}
+{"key": "exe/OV01#a4cd78", "es": "Un enemigo/Cerca/Golpe/Rayo\nAtaque de rayo"}
+{"key": "exe/OV01#a4cda8", "es": "Estallido Relámpago"}
+{"key": "exe/OV01#a4cdb8", "es": "Un enemigo/Cerca/Golpe\nAtaca con un brazo dragón"}
+{"key": "exe/OV01#a4cdf8", "es": "Un enemigo/Cerca/Golpe\nAtaca con un brazo martillo"}
+{"key": "exe/OV01#a4ce38", "es": "Un enemigo/Línea/S\nVarios estados en tipos B, G y M"}
+{"key": "exe/OV01#a4ce90", "es": "Todos los enemigos/Línea/Láser\nArma de rayos abdominal de dispersión"}
+{"key": "exe/OV01#a4ced8", "es": "Un enemigo/Cerca/Perforación\nAtaca con un brazo taladro"}
+{"key": "exe/OV01#a4cf18", "es": "Un enemigo/Línea/Láser\nAtaca con un brazo láser"}
+{"key": "exe/OV01#a4cf58", "es": "Un enemigo/Cerca/Corte\nAtaca con un brazo espada"}
+{"key": "exe/OV01#a4cf98", "es": "Un enemigo/Cerca/Perforación/Espíritu\nSolo disponible si un aliado queda KO"}
+{"key": "exe/OV01#a4cfd8", "es": "Lanza divina"}
+{"key": "exe/OV01#a4cfe8", "es": "Todos los enemigos/Aire/Hielo\nArroja rocas de hielo desde el aire"}
+{"key": "exe/OV01#a4d020", "es": "Estallido ártico"}
+{"key": "exe/OV01#a4d030", "es": "Un enemigo/Línea/S\n«Maldición» contra tipos G"}
+{"key": "exe/OV01#a4d060", "es": "Destierrademonios"}
+{"key": "exe/OV01#a4d070", "es": "Un enemigo/Cerca/Espíritu/S\n«Piloto KO» contra tipos M"}
+{"key": "exe/OV01#a4d0a8", "es": "Estallido encadenado"}
+{"key": "exe/OV01#a4d0b8", "es": "Todos los enemigos/Aire/Espíritu\nAtaque de impacto de chi gigante"}
+{"key": "exe/OV01#a4d0e8", "es": "Golpe de ángel"}
+{"key": "exe/OV01#a4d0f8", "es": "Un enemigo/Cerca/Corte/Rayo\nCorta enemigos convirtiendo el chi en rayo"}
+{"key": "exe/OV01#a4d148", "es": "Ira celestial"}
+{"key": "exe/OV01#a4d158", "es": "Un enemigo/Línea/Espíritu\nAtaque de onda de chi"}
+{"key": "exe/OV01#a4d180", "es": "Sello lunar"}
+{"key": "exe/OV01#a4d190", "es": "Un enemigo/Cerca/Golpe/Espíritu\nImpacto al concentrar el chi en el puño"}
+{"key": "exe/OV01#a4d1e0", "es": "Alas de ángel"}
 {"key": "exe/OV01#a4d200", "es": "Albedo"}
 {"key": "exe/OV01#a4d228", "es": "Mintia"}
 {"key": "exe/OV01#a4d230", "es": "Gran Joe"}
+{"key": "exe/OV01#a4d260", "es": "Sophie Peithos"}
+{"key": "exe/OV01#a4d270", "es": "Ratatosk"}
+{"key": "exe/OV01#a4d280", "es": "Jaldabaoth"}
 {"key": "exe/OV01#a4d2b0", "es": "Simeon"}
 {"key": "exe/OV01#a4d2b8", "es": "Margulis"}
+{"key": "exe/OV01#a4d2c8", "es": "Doppelwogel"}
 {"key": "exe/OV01#a4d2d8", "es": "Proto Dora"}
+{"key": "exe/OV01#a4d2e8", "es": "Rianon Se"}
+{"key": "exe/OV01#a4d2f8", "es": "Gigas"}
+{"key": "exe/OV01#a4d300", "es": "Dragón"}
+{"key": "exe/OV01#a4d308", "es": "Ein Rugel"}
+{"key": "exe/OV01#a4d318", "es": "Tiamat"}
 {"key": "exe/OV01#a4d320", "es": "Gárgola"}
+{"key": "exe/OV01#a4d330", "es": "Stribog"}
+{"key": "exe/OV01#a4d338", "es": "Perun"}
+{"key": "exe/OV01#a4d340", "es": "Svarozic"}
+{"key": "exe/OV01#a4d360", "es": "Dron GX"}
+{"key": "exe/OV01#a4d380", "es": "Transportador DOMO"}
 {"key": "exe/OV01#a4d390", "es": "Gólem"}
 {"key": "exe/OV01#a4d398", "es": "Gremlin"}
 {"key": "exe/OV01#a4d3a0", "es": "Minotauro"}
+{"key": "exe/OV01#a4d3b0", "es": "Cíclope"}
+{"key": "exe/OV01#a4d3b8", "es": "Sr. 300.000 puntos"}
+{"key": "exe/OV01#a4d3d0", "es": "Sr. 100.000 puntos"}
+{"key": "exe/OV01#a4d3e8", "es": "Sr. 10.000 puntos"}
+{"key": "exe/OV01#a4d400", "es": "Sr. 1.000 puntos"}
+{"key": "exe/OV01#a4d410", "es": "Sr. 100 puntos"}
+{"key": "exe/OV01#a4d5e8", "es": "Piloto as"}
+{"key": "exe/OV01#a4d5f8", "es": "Soldado U-TIC X"}
+{"key": "exe/OV01#a4d608", "es": "Einzats"}
+{"key": "exe/OV01#a4d610", "es": "Dirlewanger"}
 {"key": "exe/OV01#a4d620", "es": "Soldado U-TIC"}
+{"key": "exe/OV01#a4d630", "es": "Xanthosis"}
+{"key": "exe/OV01#a4d640", "es": "Iosys"}
+{"key": "exe/OV01#a4d648", "es": "Ambix"}
+{"key": "exe/OV01#a4d650", "es": "Zolfo"}
+{"key": "exe/OV01#a4d658", "es": "Mercurio"}
+{"key": "exe/OV01#a4d678", "es": "Athra serie 26"}
+{"key": "exe/OV01#a4d688", "es": "Subproducto 172"}
+{"key": "exe/OV01#a4d698", "es": "Subproducto 145"}
+{"key": "exe/OV01#a4d6a8", "es": "Subproducto 103"}
+{"key": "exe/OV01#a4d6d8", "es": "Din Gareth"}
+{"key": "exe/OV01#a4d6e8", "es": "Schutz"}
+{"key": "exe/OV01#a4d6f0", "es": "Kubel"}
+{"key": "exe/OV01#a4d708", "es": "Gertzog UT"}
+{"key": "exe/OV01#a4d718", "es": "Capto Mortum"}
+{"key": "exe/OV01#a4d728", "es": "Droide obrero"}
+{"key": "exe/OV01#a4d738", "es": "Gardis F10"}
+{"key": "exe/OV01#a4d748", "es": "Gardis M1"}
+{"key": "exe/OV01#a4d758", "es": "Cangrejo tirador"}
+{"key": "exe/OV01#a4d768", "es": "Cibercangrejo"}
+{"key": "exe/OV01#a4d788", "es": "Soldado Fed."}
+{"key": "exe/OV01#a4d798", "es": "Dron F"}
+{"key": "exe/OV01#a4d7a0", "es": "Dron M"}
+{"key": "exe/OV01#a4d7a8", "es": "Dron SPX"}
+{"key": "exe/OV01#a4d7c8", "es": "Vive"}
+{"key": "exe/OV01#a4d7d0", "es": "Calx"}
+{"key": "exe/OV01#a4d7e8", "es": "Meld Gareth"}
+{"key": "exe/OV01#a4d818", "es": "Gertzog FE"}
+{"key": "exe/OV01#a4d828", "es": "Dron de ataque"}
+{"key": "exe/OV01#a4d838", "es": "Oudogogue"}
+{"key": "exe/OV01#a4d848", "es": "Dron G3"}
+{"key": "exe/OV01#a4d858", "es": "Dron G2"}
+{"key": "exe/OV01#a4d868", "es": "Dron G1"}
+{"key": "exe/OV01#a4d878", "es": "Baraqijal"}
+{"key": "exe/OV01#a4d888", "es": "Armaros"}
+{"key": "exe/OV01#a4d890", "es": "Azazel"}
+{"key": "exe/OV01#a4d898", "es": "Delphyne"}
+{"key": "exe/OV01#a4d8a8", "es": "Basilisco"}
+{"key": "exe/OV01#a4d8b8", "es": "Bugbear"}
+{"key": "exe/OV01#a4d8c0", "es": "Sierpe"}
 {"key": "exe/OV01#a4d8c8", "es": "Unicornio"}
 {"key": "exe/OV01#a4d8d0", "es": "Hombre lagarto"}
 {"key": "exe/OV01#a4d8e0", "es": "Hidra"}
+{"key": "exe/OV01#a4d8e8", "es": "Demonio"}
+{"key": "exe/OV01#a4d8f0", "es": "Pez gelatina"}
 {"key": "exe/OV01#a4d900", "es": "Cerbero"}
+{"key": "exe/OV01#a4d910", "es": "Rostro larval"}
+{"key": "exe/OV01#a4d920", "es": "Muñeca larval"}
 {"key": "exe/OV01#a4d930", "es": "Hada"}
+{"key": "exe/OV01#a4d938", "es": "Trol"}
 {"key": "exe/OV01#a4d940", "es": "Ogro"}
 {"key": "exe/OV01#a4d948", "es": "Kobold"}
+{"key": "exe/OV01#a4d950", "es": "Pez celeste"}
+{"key": "exe/OV01#a4d960", "es": "Mantícora"}
 {"key": "exe/OV01#a4d970", "es": "Goblin"}
+{"key": "exe/OV01#a4d978", "es": "Debugster"}
+{"key": "exe/OV01#a4d988", "es": "Ataque anulado"}
+{"key": "exe/OV01#a4d998", "es": "HP a la mitad"}
+{"key": "exe/OV01#a4d9a0", "es": "Inversión"}
+{"key": "exe/OV01#a4d9a8", "es": "Bomba etérica"}
+{"key": "exe/OV01#a4d9b8", "es": "AP a la mitad"}
+{"key": "exe/OV01#a4d9c0", "es": "Def. Fís. baja"}
+{"key": "exe/OV01#a4d9d0", "es": "Atq. Fís. bajo"}
+{"key": "exe/OV01#a4d9e0", "es": "Evasión baja"}
+{"key": "exe/OV01#a4d9f0", "es": "Destreza baja"}
+{"key": "exe/OV01#a4da00", "es": "Veneno"}
+{"key": "exe/OV01#a4da08", "es": "Lentitud"}
+{"key": "exe/OV01#a4da10", "es": "Paro"}
+{"key": "exe/OV01#a4da18", "es": "Impulso bloqueado"}
+{"key": "exe/OV01#a4da28", "es": "Sobreconsumo de EP"}
+{"key": "exe/OV01#a4da40", "es": "Veneno etérico"}
+{"key": "exe/OV01#a4da50", "es": "Maldición"}
+{"key": "exe/OV01#a4da58", "es": "Veneno de ataque"}
+{"key": "exe/OV01#a4da68", "es": "Atq. etérico bajo"}
+{"key": "exe/OV01#a4da78", "es": "Pérdida"}
+{"key": "exe/OV01#a4da80", "es": "Sueño"}
 {"key": "exe/OV01#a4da88", "es": "Confusión"}
+{"key": "exe/OV01#a4da98", "es": "Seguridad"}
+{"key": "exe/OV01#a4daa0", "es": "AP MÁX."}
+{"key": "exe/OV01#a4daa8", "es": "Evasión alta"}
+{"key": "exe/OV01#a4dab8", "es": "Destreza alta"}
+{"key": "exe/OV01#a4dac8", "es": "Velocidad 50"}
+{"key": "exe/OV01#a4dad8", "es": "Velocidad 25"}
+{"key": "exe/OV01#a4dae8", "es": "Foco en Def. Fís."}
+{"key": "exe/OV01#a4daf8", "es": "Foco en Atq. Fís."}
+{"key": "exe/OV01#a4db08", "es": "Def. Fís. alta"}
+{"key": "exe/OV01#a4db18", "es": "Atq. Fís. alto"}
+{"key": "exe/OV01#a4db28", "es": "Bloqueo de estado"}
+{"key": "exe/OV01#a4db30", "es": "Revivir auto."}
+{"key": "exe/OV01#a4db40", "es": "Foco en Def. etérica"}
+{"key": "exe/OV01#a4db50", "es": "Foco en Atq. etérico"}
+{"key": "exe/OV01#a4db68", "es": "Recuperación x2"}
+{"key": "exe/OV01#a4db78", "es": "Protege a MOMO"}
+{"key": "exe/OV01#a4db88", "es": "Caballerosidad"}
+{"key": "exe/OV01#a4db98", "es": "Marca CRÍT."}
+{"key": "exe/OV01#a4dba8", "es": "Desgaste"}
+{"key": "exe/OV01#a4dbb0", "es": "Colapso etérico"}
+{"key": "exe/OV01#a4dbc0", "es": "Fallo de blindaje"}
+{"key": "exe/OV01#a4dbd0", "es": "Sin energía"}
+{"key": "exe/OV01#a4dbe0", "es": "Motor parado"}
+{"key": "exe/OV01#a4dbf0", "es": "Piloto confundido"}
+{"key": "exe/OV01#a4dc00", "es": "Piloto dormido"}
+{"key": "exe/OV01#a4dc10", "es": "Piloto KO"}
+{"key": "exe/OV01#a4dc20", "es": "Escudo etérico"}
 {"key": "exe/OV01#a4dc30", "es": "Bunnie"}
 {"key": "exe/OV01#a4dc98", "es": "Mary"}
 {"key": "exe/OV01#a4dca0", "es": "Virgil"}
