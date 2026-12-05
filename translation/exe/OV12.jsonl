@@ -1,1 +1,40 @@
+{"key": "exe/OV12#a51658", "es": "MODO DIFÍCIL"}
+{"key": "exe/OV12#a517d8", "es": "estado título desc."}
+{"key": "exe/OV12#a51968", "es": "estado de escudo desconocido %d"}
+{"key": "exe/OV12#a519a8", "es": "est. dash descon. %d"}
+{"key": "exe/OV12#a519c0", "es": "modo de dash desconocido %d"}
+{"key": "exe/OV12#a51a18", "es": "modo dash VR desc. %d"}
+{"key": "exe/OV12#a528d8", "es": "operador '%s' desconocido"}
+{"key": "exe/OV12#a528f8", "es": "operador booleano desconocido %d (índice %d)"}
+{"key": "exe/OV12#a52c80", "es": "sin heap 3"}
+{"key": "exe/OV12#a539d8", "es": "'%s' error en 'cont'"}
+{"key": "exe/OV12#a53fc8", "es": "mano izquierda"}
+{"key": "exe/OV12#a53fd8", "es": "codo izquierdo"}
+{"key": "exe/OV12#a53fe8", "es": "hombro izquierdo"}
+{"key": "exe/OV12#a53ff8", "es": "mano derecha"}
+{"key": "exe/OV12#a54008", "es": "codo derecho"}
+{"key": "exe/OV12#a54018", "es": "hombro derecho"}
+{"key": "exe/OV12#a54028", "es": "atrás izquierda"}
+{"key": "exe/OV12#a54038", "es": "atrás derecha"}
+{"key": "exe/OV12#a54338", "es": "no hay textura '%s' para la partícula"}
+{"key": "exe/OV12#a54508", "es": "tipo de parámetro desconocido %d"}
+{"key": "exe/OV12#a545a8", "es": "est. lock-on desc. %d"}
+{"key": "exe/OV12#a54bb0", "es": "ID estudio desc. %d"}
+{"key": "exe/OV12#a54c50", "es": "ID de dibujo desc. %d"}
+{"key": "exe/OV12#a54f68", "es": "error: vector nulo (%s)"}
+{"key": "exe/OV12#a55818", "es": "falta indicar 'file'"}
+{"key": "exe/OV12#a558c0", "es": "Falso"}
+{"key": "exe/OV12#a558e0", "es": "opción desc. '%s'"}
+{"key": "exe/OV12#a55950", "es": "clave desc. '%s'"}
+{"key": "exe/OV12#a55ad0", "es": "prepare '%s' referenciado (%d)"}
+{"key": "exe/OV12#a55af0", "es": "prepare '%s' junta y libera"}
+{"key": "exe/OV12#a565f8", "es": "tipo de efector desc."}
+{"key": "exe/OV12#a56808", "es": "No se puede equipar para el combate"}
+{"key": "exe/OV12#a56820", "es": "No se pueden equipar juntos"}
+{"key": "exe/OV12#a56ba0", "es": "Confirmar"}
 {"key": "exe/OV12#a56ba8", "es": "Anular"}
+{"key": "exe/OV12#a56c58", "es": "modo selec. desc. %d"}
+{"key": "exe/OV12#a56eb8", "es": "est. Act desc. %d"}
+{"key": "exe/OV12#a572d8", "es": "no se halla imagen %d"}
+{"key": "exe/OV12#a572f0", "es": "ID cursor título desc. %d"}
+{"key": "exe/OV12#a589d8", "es": "lista mat. padre nula (char %d)"}
