@@ -78,7 +78,7 @@ Obligatorio: sin él, `loc.py prepare` no arma lotes.
 - [x] Campo
 - [x] Escenas
 - [x] U.M.N.
-- [ ] Combate
+- [x] Combate
 - [x] Cartas
 
 ### Fase 7. Prueba en el juego
