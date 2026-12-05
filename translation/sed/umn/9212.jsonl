@@ -1,0 +1,3 @@
+{"key": "sed/umn/9212#001", "es": "Pulso de la U.M.N."}
+{"key": "sed/umn/9212#005", "es": " Una señal de navegación que la columna de transferencia\n de la U.M.N. emite constantemente."}
+{"key": "sed/umn/9212#007", "es": " Cada columna emite un pulso distinto, así que durante un\n salto por el portal hay que recibir el pulso de una\n columna ubicada en el destino, o el conjunto de pulsos\n de las columnas ubicadas a lo largo de la ruta del\n salto.\n"}
