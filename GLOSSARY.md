@@ -61,24 +61,24 @@ Por sección. *Oficial* (G-1) o *decidido* por el usuario (G-2), con fecha. La p
 | Scott | Scott | DECISIONS 2026-11-27 | Personaje: ayudante del Profesor (habla como «Assistant Scott»). |
 | Febronia | Febronia | DECISIONS 2026-11-27 | Personaje. |
 | Pellegri | Pellegri | DECISIONS 2026-11-27 | Personaje (también nombre de carta). |
-| Kevin | Kevin | DECISIONS 2026-11-27 | Nombre propio (base de datos del U.M.N.). |
-| Wilhelm | Wilhelm | DECISIONS 2026-11-27 | Personaje (base de datos del U.M.N.). |
-| Jin | Jin | DECISIONS 2026-11-27 | Nombre propio (correo y base de datos del U.M.N.). |
-| Yuriev | Yuriev | DECISIONS 2026-11-27 | Apellido (base de datos del U.M.N.). |
-| Lev Vandevorst | Lev Vandevorst | DECISIONS 2026-11-27 | Personaje de los correos del U.M.N. Se lo nombra «Lev». |
-| Raz Vandevorst | Raz Vandevorst | DECISIONS 2026-11-27 | Personaje de los correos del U.M.N. Se la nombra «Raz». |
-| Ange Roppa | Ange Roppa | DECISIONS 2026-11-27 | Firma de correos del U.M.N. (Vector N.S.S.). |
-| Boris | Boris | DECISIONS 2026-11-27 | Nombre en correos del U.M.N. |
-| Ross | Ross | DECISIONS 2026-11-27 | Contacto en correos del U.M.N. («Contact: Ross»). |
-| Lane | Lane | DECISIONS 2026-11-27 | Contacto en correos del U.M.N. («Contact: Lane»). |
-| K.T. | K.T. | DECISIONS 2026-11-27 | Contacto en correos del U.M.N. Con punto final (el script cortó «K.T»). |
-| FNM | FNM | DECISIONS 2026-11-27 | Firma en correos del U.M.N. |
+| Kevin | Kevin | DECISIONS 2026-11-27 | Nombre propio (base de datos de la U.M.N.). |
+| Wilhelm | Wilhelm | DECISIONS 2026-11-27 | Personaje (base de datos de la U.M.N.). |
+| Jin | Jin | DECISIONS 2026-11-27 | Nombre propio (correo y base de datos de la U.M.N.). |
+| Yuriev | Yuriev | DECISIONS 2026-11-27 | Apellido (base de datos de la U.M.N.). |
+| Lev Vandevorst | Lev Vandevorst | DECISIONS 2026-11-27 | Personaje de los correos de la U.M.N. Se lo nombra «Lev». |
+| Raz Vandevorst | Raz Vandevorst | DECISIONS 2026-11-27 | Personaje de los correos de la U.M.N. Se la nombra «Raz». |
+| Ange Roppa | Ange Roppa | DECISIONS 2026-11-27 | Firma de correos de la U.M.N. (Vector N.S.S.). |
+| Boris | Boris | DECISIONS 2026-11-27 | Nombre en correos de la U.M.N. |
+| Ross | Ross | DECISIONS 2026-11-27 | Contacto en correos de la U.M.N. («Contact: Ross»). |
+| Lane | Lane | DECISIONS 2026-11-27 | Contacto en correos de la U.M.N. («Contact: Lane»). |
+| K.T. | K.T. | DECISIONS 2026-11-27 | Contacto en correos de la U.M.N. Con punto final (el script cortó «K.T»). |
+| FNM | FNM | DECISIONS 2026-11-27 | Firma en correos de la U.M.N. |
 | François | François | DECISIONS 2026-11-27 | Nombre propio. En el original se escribe `Fran#27ois` (`#27` = ç, TECH.md); en español se escribe «François», sin el código [DECISIONS 2026-12-01]. |
-| C.G. Jung | C.G. Jung | DECISIONS 2026-11-27 | Psicólogo real, citado en la base de datos del U.M.N. |
+| C.G. Jung | C.G. Jung | DECISIONS 2026-11-27 | Psicólogo real, citado en la base de datos de la U.M.N. |
 | Woglinde | Woglinde | DECISIONS 2026-11-27 | Nave de la Federación. Artículo: «la Woglinde» [DECISIONS 2026-11-30]. |
 | Elsa | Elsa | DECISIONS 2026-11-27 | Nave de Matthews. Artículo: «el Elsa» [DECISIONS 2026-11-30]. |
 | Durandal | Durandal | DECISIONS 2026-11-27 | Nave de la Kukai Foundation. Artículo: «el Durandal» [DECISIONS 2026-11-30]. |
-| Dämmerung | Dämmerung | DECISIONS 2026-11-27 | Sede de Vector. En el original se escribe `D#23mmerung` (`#23` = ä, TECH.md); el código queda. No estaba en la lista del script (19 veces). Artículo: «la Dämmerung» [DECISIONS 2026-11-30]. |
+| Dämmerung | Dämmerung | DECISIONS 2026-11-27 | Sede de Vector. En el original se escribe `D#23mmerung` (`#23` = ä); el español escribe «Dämmerung» (TECH.md, T-1) [DECISIONS 2026-12-01]. No estaba en la lista del script (19 veces). Artículo: «la Dämmerung» [DECISIONS 2026-11-30]. |
 | Proto Merkabah | Proto Merkabah | DECISIONS 2026-11-27 | Nombre propio de un lugar. |
 | Encephalon | Encéfalo | DECISIONS 2026-11-30 | Espacio virtual de Vector al que se entra por inmersión («Encephalon dive» → «inmersión en el Encéfalo»); también rótulo de lugar en los mapas. Oficial en Xenoblade 2 («Encéfalo»). |
 | Miltia | Miltia | DECISIONS 2026-11-27 | Planeta. Compuestos («Second Miltia», «Old Miltia», «Miltian Conflict»): ver PENDING. |
@@ -89,25 +89,25 @@ Por sección. *Oficial* (G-1) o *decidido* por el usuario (G-2), con fecha. La p
 | Gnosis | Gnosis | DECISIONS 2026-11-27 | Término de la serie. Igual en singular y plural («los Gnosis»). |
 | Realian | Realian | DECISIONS 2026-11-27 | Término de la serie. Plural «Realians», como en el original. |
 | A.G.W.S. | A.G.W.S. | DECISIONS 2026-11-27 | Sigla de «Anti-Gnosis Weapon System». Siempre con punto final (el script cortó «A.G.W.S»). Artículo: «el A.G.W.S., los A.G.W.S. (sistema)» [DECISIONS 2026-11-30]. |
-| U.M.N. | U.M.N. | DECISIONS 2026-11-27 | Sigla de «Unus Mundus Network», la red. Con punto final. Artículo: «la U.M.N. (red)» [DECISIONS 2026-11-30]. |
+| U.M.N. | U.M.N. | DECISIONS 2026-11-27 | Sigla de «Unus Mundus Network», la red. Con punto final. Siempre en femenino («la U.M.N.»), también en departamentos y organismos [DECISIONS 2026-11-30, 2026-12-05]. |
 | U-TIC | U-TIC | DECISIONS 2026-11-27 | Nombre de una organización («U-TIC Organization»: ver PENDING). Artículo: «la U-TIC (organización)» [DECISIONS 2026-11-30]. |
-| U.R.T.V. | U.R.T.V. | DECISIONS 2026-11-27 | Sigla de la serie (base de datos del U.M.N.). Con punto final. |
-| U-DO | U-DO | DECISIONS 2026-11-27 | Término de la serie (base de datos del U.M.N.). |
+| U.R.T.V. | U.R.T.V. | DECISIONS 2026-11-27 | Sigla de la serie (base de datos de la U.M.N.). Con punto final. |
+| U-DO | U-DO | DECISIONS 2026-11-27 | Término de la serie (base de datos de la U.M.N.). |
 | Zohar | Zohar | DECISIONS 2026-11-27 | Término de la serie. Compuestos («Zohar Emulator», «Zohar Project»): ver PENDING. |
 | T.C. | T.C. | DECISIONS 2026-11-27 | Era del calendario («T.C. 4767»). Con punto final. |
 | M.W.S. | M.W.S. | DECISIONS 2026-11-27 | Sigla de un sistema de combate que se compara con el A.G.W.S. Con punto final. |
-| D.S.S.S. | D.S.S.S. | DECISIONS 2026-11-27 | Sigla de un equipo (base de datos del U.M.N.). Con punto final. |
+| D.S.S.S. | D.S.S.S. | DECISIONS 2026-11-27 | Sigla de un equipo (base de datos de la U.M.N.). Con punto final. |
 | S.O.C.E. | S.O.C.E. | DECISIONS 2026-11-27 | Sigla de un subcomité de la Federación. Con punto final. |
-| C.U.D.C. | C.U.D.C. | DECISIONS 2026-11-27 | Sigla de una empresa farmacéutica (correos del U.M.N.). Con punto final. |
+| C.U.D.C. | C.U.D.C. | DECISIONS 2026-11-27 | Sigla de una empresa farmacéutica (correos de la U.M.N.). Con punto final. |
 | DME | DME | DECISIONS 2026-11-27 | Sigla de una droga («DME addict»). |
 | ECM | ECM | DECISIONS 2026-11-27 | Sigla de contramedidas electrónicas; en español se usa igual. |
 | EPR | EPR | DECISIONS 2026-11-27 | Sigla de física («EPR radar»; «EPR Paradox»: ver PENDING). |
-| Panspelmia | Panspelmia | DECISIONS 2026-11-27 | Nombre de un grupo en los correos del U.M.N. Así escrito en el original. |
+| Panspelmia | Panspelmia | DECISIONS 2026-11-27 | Nombre de un grupo en los correos de la U.M.N. Así escrito en el original. |
 | Mercury | Mercury | DECISIONS 2026-11-27 | Nombre de un clúster de computadoras de Vector. Es un nombre propio: no se traduce como el planeta. |
-| Rigel | Rigel | DECISIONS 2026-11-27 | En «Rigel particle» (correos del U.M.N.). |
+| Rigel | Rigel | DECISIONS 2026-11-27 | En «Rigel particle» (correos de la U.M.N.). |
 | RIOS | RIOS | DECISIONS 2026-11-27 | Serie de modelos de Connection Gear («RIOS 680RR», «RIOS 650RS»). |
 | ANGE | ANGE | DECISIONS 2026-11-27 | Nombre de un Procurator de los RIOS. |
-| CLAN | CLAN | DECISIONS 2026-11-27 | Nombre de un servicio del U.M.N. («CLAN/ForThinClient»). |
+| CLAN | CLAN | DECISIONS 2026-11-27 | Nombre de un servicio de la U.M.N. («CLAN/ForThinClient»). |
 | Vector | Vector | DECISIONS 2026-11-27 | Empresa (Vector Industries). El nombre de la empresa completa: ver PENDING. |
 | Hasegawa | Hasegawa | DECISIONS 2026-11-27 | Empresa (forma corta de Hasegawa Biochemical). |
 | Hamilton | Hamilton | DECISIONS 2026-11-27 | Empresa (forma corta de Hamilton Heavy Industries). |
@@ -115,10 +115,10 @@ Por sección. *Oficial* (G-1) o *decidido* por el usuario (G-2), con fecha. La p
 | Alkimia | Alkimia | DECISIONS 2026-11-27 | Empresa (forma corta de Alkimia Industries). |
 | Mercedes | Mercedes | DECISIONS 2026-11-27 | Empresa (forma corta de Mercedes Technologies). |
 | Dawson | Dawson | DECISIONS 2026-11-27 | Empresa (forma corta de Dawson Pharmaceuticals). |
-| Namco | Namco | DECISIONS 2026-11-27 | Empresa real; firma de correos del U.M.N. |
+| Namco | Namco | DECISIONS 2026-11-27 | Empresa real; firma de correos de la U.M.N. |
 | Xenosaga | Xenosaga | DECISIONS 2026-11-27 | Título de la serie. |
-| ACECOMBAT 04 | ACECOMBAT 04 | DECISIONS 2026-11-27 | Título real de un juego (correos del U.M.N.). En el original se escribe `ACECOMBAT#49 04` (`#49`, un signo de la fuente); el código queda. |
-| SoulCalibur II | SoulCalibur II | DECISIONS 2026-11-27 | Título real de un juego (correos del U.M.N.). En el original se escribe `SoulCalibur#47 II` (`#47`, un signo de la fuente); el código queda. |
+| ACECOMBAT 04 | ACECOMBAT 04 | DECISIONS 2026-11-27 | Título real de un juego (correos de la U.M.N.). En el original se escribe `ACECOMBAT#49 04` (`#49`, un signo de la fuente); el código queda. |
+| SoulCalibur II | SoulCalibur II | DECISIONS 2026-11-27 | Título real de un juego (correos de la U.M.N.). En el original se escribe `SoulCalibur#47 II` (`#47`, un signo de la fuente); el código queda. |
 
 ### Sistema
 
@@ -194,16 +194,16 @@ Las propuestas del terminólogo, aprobadas en bloque [DECISIONS 2026-11-30].
 | Vector First R&D Division | Primera División de I+D de Vector | DECISIONS 2026-11-30 | Grupo «Vector First R&D Division». lenguaje común; «I+D» se entiende en España y América. El script lo cortó en el «&»: «D Division», «Vector First R», «Second R», «First R». |
 | First R&D | Primera División de I+D | DECISIONS 2026-11-30 | Grupo «Vector First R&D Division». |
 | Second R&D | Segunda División de I+D | DECISIONS 2026-11-30 | Grupo «Vector First R&D Division». |
-| Second Division | Segunda División | DECISIONS 2026-11-30 | Grupo «Second Division». lenguaje común (correos del U.M.N. y escenas). |
+| Second Division | Segunda División | DECISIONS 2026-11-30 | Grupo «Second Division». lenguaje común (correos de la U.M.N. y escenas). |
 | Third Division | Tercera División | DECISIONS 2026-11-30 | Grupo «Second Division». |
 | Investigations Unit | Unidad de Investigación | DECISIONS 2026-11-30 | nombre descriptivo de una unidad de la Woglinde. |
 | Marine | infante de marina | DECISIONS 2026-11-30 | Grupo «Marine». lenguaje común; «marine» es anglicismo. |
 | Marines | infantes de marina | DECISIONS 2026-11-30 | Grupo «Marine». |
 | Headquarters | sede central | DECISIONS 2026-11-30 | Grupo «Headquarters». lenguaje común; el sentido depende de quién habla. |
 | HQ | cuartel general | DECISIONS 2026-11-30 | Grupo «Headquarters». |
-| U.M.N. Administration | Administración del U.M.N. | DECISIONS 2026-11-30 | Grupo «U.M.N. Administration». nombres descriptivos; el artículo depende del género de U.M.N. (ver abajo). |
-| U.M.N. Business Department | Departamento Comercial del U.M.N. | DECISIONS 2026-11-30 | Grupo «U.M.N. Administration». |
-| U.M.N. Control Center | Centro de Control del U.M.N. | DECISIONS 2026-11-30 | Grupo «U.M.N. Administration». |
+| U.M.N. Administration | Administración de la U.M.N. | DECISIONS 2026-11-30 | Grupo «U.M.N. Administration». nombres descriptivos. |
+| U.M.N. Business Department | Departamento Comercial de la U.M.N. | DECISIONS 2026-11-30 | Grupo «U.M.N. Administration». |
+| U.M.N. Control Center | Centro de Control de la U.M.N. | DECISIONS 2026-11-30 | Grupo «U.M.N. Administration». |
 | Vector Industries, Inc. | Vector Industries, Inc. | DECISIONS 2026-11-30 | Grupo «Empresas». son razones sociales, y las marcas no se traducen; pero llevan palabras comunes («Industries», «Securities»), y la regla dice que el lenguaje común se traduce. |
 | Vector Com., Inc. | Vector Com., Inc. | DECISIONS 2026-11-30 | Grupo «Empresas». |
 | Vector Net Secure Service, Inc. | Vector Net Secure Service, Inc. | DECISIONS 2026-11-30 | Grupo «Empresas». |
@@ -222,7 +222,7 @@ Las propuestas del terminólogo, aprobadas en bloque [DECISIONS 2026-11-30].
 | Venture Link | Venture Link | DECISIONS 2026-11-30 | Grupo «Empresas». |
 | ACM | ACM | DECISIONS 2026-11-30 | Grupo «Empresas». |
 | Quad Inventor | Quad Inventor | DECISIONS 2026-11-30 | Grupo «Empresas». |
-| UM Fund | Fondo UM | DECISIONS 2026-11-30 | «Fund» es lenguaje común (correos de inversiones del U.M.N.). |
+| UM Fund | Fondo UM | DECISIONS 2026-11-30 | «Fund» es lenguaje común (correos de inversiones de la U.M.N.). |
 | Seraphim Sisters | Seraphim Sisters | DECISIONS 2026-11-30 | nombre artístico de un grupo musical; se deja como marca. |
 | Shelley & Mary Fan Club | Club de Fans de Shelley y Mary | DECISIONS 2026-11-30 | nombre descriptivo. |
 | Small Munitions Group | Grupo de Armamento Ligero | DECISIONS 2026-12-01 | unidad de la Segunda División de I+D (correo de la U.M.N.). |
@@ -282,9 +282,9 @@ Las propuestas del terminólogo, aprobadas en bloque [DECISIONS 2026-11-30].
 | Segment Address | Segment Address | DECISIONS 2026-11-30 | mecánica de la serie (puertas que se abren con objetos «Segment»); queda en inglés [DECISIONS 2026-12-04]. «No.» → «n.º» también en «Door No. 4» → «puerta n.º 4». |
 | Y Data | Datos Y | DECISIONS 2026-11-30 | Grupo «Y Data». lenguaje común con una letra; término de la serie. |
 | the Y Data | los Datos Y | DECISIONS 2026-11-30 | Grupo «Y Data». |
-| Procurator | procurador | DECISIONS 2026-11-30 | Grupo «Procurator». tipo de A.I. asistente del U.M.N.; palabra latina con forma española. |
+| Procurator | procurador | DECISIONS 2026-11-30 | Grupo «Procurator». tipo de A.I. asistente de la U.M.N.; palabra latina con forma española. |
 | Procurators | procuradores | DECISIONS 2026-11-30 | Grupo «Procurator». |
-| Porter | Porter | DECISIONS 2026-11-30 | Grupo «Porter». tipo de A.I. del U.M.N.; «portero» o «mozo» confundirían. |
+| Porter | Porter | DECISIONS 2026-11-30 | Grupo «Porter». tipo de A.I. de la U.M.N.; «portero» o «mozo» confundirían. |
 | Porters | Porters | DECISIONS 2026-11-30 | Grupo «Porter». |
 | Mail Porter | Porter de correo | DECISIONS 2026-11-30 | Grupo «Porter». |
 | Logic Drive | Logic Drive | DECISIONS 2026-11-30 | nombre de un sistema de propulsión; el texto ya lo explica entre paréntesis. |
@@ -292,8 +292,8 @@ Las propuestas del terminólogo, aprobadas en bloque [DECISIONS 2026-11-30].
 | CIC | CIC | DECISIONS 2026-11-30 | Grupo «CIC». es el nombre naval real en español y conserva la sigla. |
 | Combat Intelligence Center | Centro de Información y Combate | DECISIONS 2026-11-30 | Grupo «CIC». |
 | Rhine Maiden | Rhine Maiden | DECISIONS 2026-11-30 | nombre propio de un desarrollo de Vector, en la línea de «Woglinde» y «Dämmerung»; por decidir porque son palabras comunes. |
-| Snake Charmer | Encantador de Serpientes | DECISIONS 2026-11-30 | alias de un hacker en los correos del U.M.N.; lenguaje común. |
-| Psychology and Alchemy | Psicología y alquimia | DECISIONS 2026-11-30 | libro real de C. G. Jung con título publicado en español (base de datos del U.M.N.). |
+| Snake Charmer | Encantador de Serpientes | DECISIONS 2026-11-30 | alias de un hacker en los correos de la U.M.N.; lenguaje común. |
+| Psychology and Alchemy | Psicología y alquimia | DECISIONS 2026-11-30 | libro real de C. G. Jung con título publicado en español (base de datos de la U.M.N.). |
 | Environmental Simulator | Simulador de entornos | DECISIONS 2026-11-30 | Forma larga del EVS («EVS (Simulador de entornos)»); la sigla queda. `max` 23 en el menú de la U.M.N. |
 | Objective Mode | Modo Objetivo | DECISIONS 2026-12-01 | modo de una prueba de combate (escenas); nombre de función, con mayúsculas. |
 | A-LINE | A-LINE | DECISIONS 2026-12-01 | queda en inglés (escenas). |

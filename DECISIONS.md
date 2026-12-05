@@ -48,3 +48,5 @@ Lo que el usuario decidió, con fecha, para no volver a discutirlo. Una regla de
   - El posible relleno de desarrollo queda traducido; se excluye solo si en la prueba en el juego no aparece (T-6). Los avisos «venga», «más vale» y «harto» se aceptan.
 
 - **2026-12-04** Prueba: u-m-n-005 va con 500 líneas (~58.600 caracteres), solo como prueba. El tamaño de U.M.N. sigue en 200 hasta que el usuario decida.
+- **2026-12-05** «U.M.N.» va siempre en femenino, también en departamentos y organismos («Centro de Control de la U.M.N.») (GLOSSARY.md).
+- **2026-12-05** Se aprueban las correcciones de la segunda revisión de U.M.N. y las de consistencia con las escenas: «ariete», «fenómenos posibles», «ruta señuelo».

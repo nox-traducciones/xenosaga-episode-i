@@ -75,7 +75,6 @@ Lote u-m-n-002, decisiones del traductor sin regla (ya guardadas en `translation
 - [ ] `sed/umn/0010`, `0012`, `0017` a `0020`, `0025` (traductor, E-): tratos. De usted: publicidad firmada desde una empresa (aunque informal), correos de inversiones y el aviso de la Primera División de I+D. `0024#010` a `#018`: de tú. → confirmar.
 - [ ] `sed/umn/0012` y otros (traductor, G-): «anomalías de estado», «insumos médicos», «medicamento para recuperar la salud», «fuerza mental», «empresa conjunta», «Aviso de inversión», «Dividendo», «Monto de inversión», «Grupo Comercial del U.M.N.» (el original dice *Group* solo en `0019#020`), «Centro de atención al cliente», «Dämmerung DRL (laboratorio de investigación de fármacos)», «Nueva Sendai», «botón Triángulo», «placa del EVS», «★ Complemento», «acelerador de partículas», «arma láser», «robots multiuso», «Prêt-à-porter». → aprobar y pasar al glosario.
 - [ ] `sed/umn/0011#002` (traductor): «Here's a Sprinkle» → «Aquí tienes un Sprinkle». Si juega con el sentido común de *sprinkle*, se pierde.
-- [ ] `translation/` (revisor y corrector, G-3): conviven «del U.M.N.» (nombres de departamentos y otros) y «de la U.M.N.» (la red). → confirmar el criterio y revisar los casos de fuera del lote.
 
 Lote u-m-n-002, para ver en pantalla:
 
@@ -166,7 +165,7 @@ Lote u-m-n-005, dudas del revisor y del corrector (sin hallazgo):
 
 - [ ] `9051#007`: «alimentación externa» puede ser entrada de datos y no energía.
 - [ ] `9054#011`: «la convierte» sin antecedente femenino a la vista (el glosario fija «el Elsa»).
-- [ ] `9040#007`: «un aficionado» marca un género que el original no marca (E-40).
+- [ ] `9040#007`: «un estadounidense» marca un género que el original no marca (E-40).
 - [ ] `9006#009`, `9077#005`: «n.º ##667/669» puede duplicar el signo de número en pantalla.
 - [ ] `9043`: «DIG-#91» y «Dig-#91». `9035#005`: «un PDA» o «una PDA». `9063#002`: «Especial» en la expansión de la sigla.
 - [ ] `0078#018`–`#038`: «casillas que se pueden equipar» / «que puedes equipar».
@@ -199,10 +198,10 @@ Lote u-m-n-006, decisiones del traductor sin regla (ya guardadas en `translation
 Lote u-m-n-006, dudas del traductor, el revisor y el corrector (sin hallazgo):
 
 - [ ] `9132#001` y `#005`: «Servicio conmemorativo»; el glosario fija «Memorial → memorial», quizá solo para la escena.
-- [ ] `9123#009` y `#011`: comprobar el sentido; «la interferencia para los Gnosis» suena a calco.
+- [ ] `9123#009` y `#011`: comprobar el sentido.
 - [ ] `9155#009`: «criminales peligrosos» (*vicious*) o «violentos».
 - [ ] `9136#009`: «la compañera más joven» puede leerse como la más joven de sus compañeras (en `9141#007` ya se cambió).
-- [ ] `9146#007`: espacio doble antes del año. `9148#005`: concordancia de «simbolizado». `9161#007`: «cuando se presente a Jr.» ambiguo. `9162#009`: «usurpar los derechos adquiridos del planeta».
+- [ ] `9146#007`: espacio doble antes del año. `9148#005`: concordancia de «simbolizado». `9162#009`: «usurpar los derechos adquiridos del planeta».
 - [ ] `9244#001` (sin traducir): nombra la misma flota que `9161#005`; usar la misma forma.
 - [ ] `9140#001`, `9147#007`, `9156#011`, `9158#001`: citan frases que, cuando se traduzcan, deben coincidir.
 
@@ -217,12 +216,6 @@ Lote u-m-n-007, líneas delicadas (solución provisional, ya guardada en `transl
 - [ ] `sed/umn/9227#001` (delicadas, E-23, G-3): «Wells' Aliens» → «Los marcianos de Wells» (sin cambios). Por qué: es la forma del glosario; los invasores de *La guerra de los mundos* se conocen en español como «los marcianos», y la misma entrada aclara que son los marcianos de H. G. Wells (`#005`). El artículo va con mayúscula por abrir el título. Alternativa: «Marcianos de Wells», sin artículo.
 - [ ] `sed/umn/9227#009` (delicadas, E-23, E-58): «"You're usually so hardheaded with your logic and preconceptions, I was a little worried that you'd become like one of Wells' aliens."» → ««Normalmente eres tan terco con tu lógica y tus prejuicios que estaba un poco preocupada de que te volvieras como uno de los marcianos de Wells».» Antes: el mismo texto, con un solo espacio de sangría en el segundo y el tercer renglón. Por qué: cita la línea `small/scene/ST0520:0977` y copia su traducción palabra por palabra, para que se reconozca; el punto va fuera de las comillas (E-58), como en `9097#005` y `9146#007`. Los tres renglones llevan ahora los dos espacios de sangría del original, como las otras citas de la base de datos (`9145#009`, `9146#007`); los dos primeros llegan justo a 60 columnas. Alternativa: la de `#011`, con «cabeza dura».
 - [ ] `sed/umn/9227#011` (delicadas, E-23, E-20): «For better or worse, it appears as though Shion believes that Wells' Aliens have very hard heads.» → «Para bien o para mal, parece que Shion cree que los marcianos de Wells tienen la cabeza muy dura.» (sin cambios). Por qué: el chiste toma al pie de la letra el *hardheaded* («terco») de la cita, porque los marcianos de Wells son casi pura cabeza. «Tener la cabeza dura» hace lo mismo en español: se entiende como «ser terco» y, al pie de la letra, como una cabeza dura. Pero la cita (`#009`) dice «terco», como la línea del juego, así que el lector une las dos por el sentido y no por la palabra repetida, como en inglés. Alternativa: que la línea del juego y la cita digan «cabeza dura» en lugar de «terco» («Normalmente eres tan cabeza dura con tu lógica y tus prejuicios que...»), y el chiste queda igual de directo que en inglés. Habría que cambiar a la vez `small/scene/ST0520:0977` (fuera de este lote) y `#009`, que se partiría así: «  «Normalmente eres tan cabeza dura con tu lógica y tus / prejuicios que estaba un poco preocupada de que te / volvieras como uno de los marcianos de Wells».» (hasta 55 columnas). La versión japonesa de la línea del juego también habla de la cabeza (*頭ガチガチ*), aunque por E-1 eso no decide el texto.
-
-### Lote u-m-n-007 (2026-12-05)
-
-- [ ] `sed/umn/9173#001` (reviewer, sin regla): «Espolón» → «Ariete». La entrada define una parte de una nave que el diálogo de campo ya llama «ariete» (small/scene/ST1780:0452, original «battering ram»), así que el jugador ve dos nombres para lo mismo.
-- [ ] `sed/umn/9173#007` (reviewer, sin regla): «su espolón» → «su ariete». Misma parte de la nave que el diálogo de campo llama «ariete» (small/scene/ST1780:0452); va junto con R-1.
-- [ ] `sed/umn/9168#001` (reviewer, sin regla): «Fenómenos potenciales» → «Fenómenos posibles». La entrada explica un término que ya está traducido como «fenómenos posibles» en la escena donde se dice (mpeg2/scene/SCE03027:2226, original «potential phenomena»).
 
 Lote u-m-n-007, decisiones del traductor sin regla (ya guardadas en `translation/`):
 
@@ -251,11 +244,6 @@ Lote u-m-n-008, líneas delicadas (solución provisional, ya guardada en `transl
 
 - [ ] `sed/umn/9236#007` (delicadas, E-23, E-50, E-2, G-3): «The word originates from Zohar ('Book of Splendor'), a central literary work of the Kabbalah.» → «La palabra proviene del Zohar («Libro del Esplendor»), una obra literaria fundamental de la cábala.» Antes: «...una obra literaria central de la Cábala.» Por qué: es el libro real que da nombre al término de la serie, así que se escribe «Zohar», como en el glosario y en el título de la entrada (en español también circula «Zóhar», con tilde). «Libro del Esplendor» es el nombre con que se lo conoce en español; va con mayúsculas, como los nombres de libros sagrados («el Cantar de los Cantares»), y entre « » porque el original lo pone entre comillas simples (T-5: no hay otras). «Cábala» pasó a minúscula, como escribe la RAE los nombres de doctrinas y religiones («el judaísmo», «la mística»); el código de realce la sigue envolviendo, en su orden (T-1). «Central» pasó a «fundamental», que es lo que se dice en español de un libro clave, y así no se repite el «punto central» del párrafo anterior (`#005`), que el original no repite (*focal point* / *central*). No se agrega nada más sobre el libro (E-3). El corte de renglón sigue al original («, una» al final del primero) y llega a 59 columnas de 61. De memoria, sin cotejar con una fuente en español. Alternativa: «...una obra literaria central de la Cábala», como estaba: la mayúscula es habitual en los textos sobre el tema y separa la tradición de «hacer cábalas»; o «Libro del esplendor», con minúscula, como los títulos de obras de la base de datos («Psicología y alquimia», «El rey Lear»).
 
-### Lote u-m-n-008 (2026-12-05)
-
-- [ ] `sed/umn/event10#02` (reviewer, sin regla): «ruta falsa» → «ruta señuelo». «dummy route» se tradujo antes como «rutas señuelo» (sed/umn/0006#024 y #036), sobre el mismo asunto; no está en el glosario.
-- [ ] `sed/umn/event10#03` (reviewer, sin regla): «ruta falsa» → «ruta señuelo». Mismo caso que en event10#02: «dummy route» ya aparece como «ruta señuelo» en sed/umn/0006.
-
 Lote u-m-n-008, decisiones del traductor sin regla (ya guardadas en `translation/`):
 
 - [ ] Tratos: Ukun y Shion se tutean (Ukun no tiene ficha); la base de datos va en tercera persona y `9237#007` tutea al lector.
@@ -266,7 +254,6 @@ Lote u-m-n-008, decisiones del traductor sin regla (ya guardadas en `translation
 Lote u-m-n-008, dudas del traductor, el revisor y el corrector (sin hallazgo):
 
 - [ ] `9241#001`, `9242#001`: «Teniente primero Virgil» conserva el grado del original; el glosario trae «teniente Virgil» y el control avisa.
-- [ ] `event01#21`: «del U.M.N.» (glosario) frente a «de la U.M.N.» en `9166#007`; decidir junto con la duda de género de «U.M.N.».
 - [ ] `event07#00`: dos rótulos difieren entre el inglés y el japonés, y «Complemento» coincide con el término del glosario para *Plug-in*.
 - [ ] `event08#02`, `event14#02`, `event18#02`: el inglés y el japonés difieren; se siguió el inglés. En `event14#02`, «perversa» o «está más...».
 - [ ] `event14#01`: el parentesco se reparte distinto en el japonés; cotejar con `sed/umn/0061#010`.
