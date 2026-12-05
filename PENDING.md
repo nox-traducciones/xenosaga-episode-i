@@ -183,7 +183,6 @@ Lote combate-003, para ver en pantalla:
 
 - [ ] `think039#077a` (traductor, T-3): aviso algo más ancho que el original.
 
-De la decisión sobre *beam* (2026-12-05):
+De las decisiones sobre *beam* (2026-12-05):
 
-- [ ] `exe/OV01#a492a8` y `think011`, `think013` (orquestador, E-61): *Anti-Beam Armor* quedó «Blindaje antirrayos», y *Anti-lightning shield* ya era «Escudo antirrayos». → ver si hay que distinguirlos. Por qué: «rayos» sirve para los dos.
-- [ ] `think084#04c0`-`#0530` (orquestador, G-): «(Beam def 25%)» quedó «Def. láser», como tipo de daño, junto a «Escudo de rayos». → confirmar.
+- [ ] `think084#04c0`-`#0530` (orquestador, G-): «(Beam def 25%)» quedó «Def. láser», como tipo de daño, junto a «Escudo de haz». → confirmar.

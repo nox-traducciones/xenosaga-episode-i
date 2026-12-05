@@ -1,9 +1,9 @@
 {"key": "think/think084#0288", "es": "　No se puede fijar el blanco\n"}
-{"key": "think/think084#042e", "es": "　¡Escudo de rayos activado!\n"}
-{"key": "think/think084#0496", "es": "　¡Escudo de rayos destruido!"}
-{"key": "think/think084#04c0", "es": "　¡Escudo de rayos dañado!\n　(Def. láser 25%)"}
-{"key": "think/think084#04f8", "es": "　¡Escudo de rayos dañado!\n　(Def. láser 50%)"}
-{"key": "think/think084#0530", "es": "　¡Escudo de rayos dañado!\n　(Def. láser 75%)"}
+{"key": "think/think084#042e", "es": "　¡Escudo de haz activado!\n"}
+{"key": "think/think084#0496", "es": "　¡Escudo de haz destruido!"}
+{"key": "think/think084#04c0", "es": "　¡Escudo de haz dañado!\n　(Def. láser 25%)"}
+{"key": "think/think084#04f8", "es": "　¡Escudo de haz dañado!\n　(Def. láser 50%)"}
+{"key": "think/think084#0530", "es": "　¡Escudo de haz dañado!\n　(Def. láser 75%)"}
 {"key": "think/think084#0722", "es": "　¡Comienza la recarga de energía!\n"}
 {"key": "think/think084#077a", "es": "Comandante\n«¡Auxilio, auxilio!\n　¡Solicito suministros de emergencia!»"}
 {"key": "think/think084#07dc", "es": "Operador A\n«Recibido, comandante»."}
@@ -13,7 +13,7 @@
 {"key": "think/think084#0926", "es": "Operador\nNo se preocupe, comandante,\n　¡sé que puede lograrlo!"}
 {"key": "think/think084#0996", "es": "　Prensa de acero　　P\n"}
 {"key": "think/think084#09c4", "es": "　Triturador de acero　　P\n"}
-{"key": "think/think084#09f4", "es": "　Rayo　　E\n"}
+{"key": "think/think084#09f4", "es": "　Haz　　E\n"}
 {"key": "think/think084#0a28", "es": "　Destructor sónico　　E\n"}
 {"key": "think/think084#0a64", "es": "　Suministros de emergencia　　\n"}
 {"key": "think/think084#0ae2", "es": "Piloto A\n«¡Buena suerte, comandante!»"}

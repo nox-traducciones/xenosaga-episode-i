@@ -90,7 +90,7 @@
 {"key": "enemy/carddata/card#044.efecto", "es": "La regla de una carta por turno no se aplica a esta carta. Solo M puede equipar esta carta. Las cartas equipadas reciben -1 de daño de los ataques normales durante la fase de batalla."}
 {"key": "enemy/carddata/card#045.nombre", "es": "Aird"}
 {"key": "enemy/carddata/card#045.efecto", "es": "La regla de una carta por turno no se aplica a esta carta. Solo M puede equipar esta carta. Ataca directamente al mazo. Esta carta ataca una fase de batalla sí y otra no."}
-{"key": "enemy/carddata/card#046.nombre", "es": "Rayo"}
+{"key": "enemy/carddata/card#046.nombre", "es": "Haz"}
 {"key": "enemy/carddata/card#046.efecto", "es": "La regla de una carta por turno no se aplica a esta carta. Solo M puede equipar esta carta. Esta carta ataca una fase de batalla sí y otra no. Tras un uso, esta carta se descarta."}
 {"key": "enemy/carddata/card#047.nombre", "es": "Traje de combate"}
 {"key": "enemy/carddata/card#047.efecto", "es": "La regla de una carta por turno no se aplica a esta carta. Solo H y R pueden equipar esta carta. Las cartas equipadas reciben -1 de daño de los ataques normales durante la fase de batalla."}

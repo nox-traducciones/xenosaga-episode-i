@@ -62,3 +62,4 @@ Lo que el usuario decidió, con fecha, para no volver a discutirlo. Una regla de
 - **2026-12-05** Trato de la interfaz: ayudas, descripciones de menú y mensajes con tú en imperativo; opciones y rótulos en infinitivo; descripciones de efectos en tercera persona (STYLE.md, E-33).
 - **2026-12-05** Nombres de carta: mayúscula solo en la primera palabra y en los nombres propios (STYLE.md, E-65).
 - **2026-12-05** *beam* va siempre «de rayos» («rayo» en los nombres de ataque), también donde antes decía «láser»; *laser* sigue siendo «láser». La excepción es el tipo de daño *Beam*, que queda «Láser», letra L; *Lightning* sigue «Rayo», letra R (GLOSSARY.md).
+- **2026-12-05** *beam* pasa a «haz» («arma de haz», «Haz disperso»), en lugar de «de rayos»; *lightning* sigue «rayo». El tipo de daño *Beam* sigue «Láser», letra L, y *laser*, «láser» (GLOSSARY.md).
