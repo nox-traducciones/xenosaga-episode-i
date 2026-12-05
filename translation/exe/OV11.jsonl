@@ -5,6 +5,7 @@
 {"key": "exe/OV11#a0c1d8", "es": "No quedan fichas."}
 {"key": "exe/OV11#a0c1f8", "es": "¿Continuar?"}
 {"key": "exe/OV11#a0c208", "es": "¿Doble o nada?"}
+{"key": "exe/OV11#a0c358", "es": "{19:03}Comprar fichas"}
 {"key": "exe/OV11#a0c658", "es": "U.M.N."}
 {"key": "exe/OV11#a0c724", "es": "Imagen CG de KOS-MOS, usada también en una expo\nde juegos. El arma en su mano suele ir\nen un estuche en su cadera derecha."}
 {"key": "exe/OV11#a0c7b4", "es": "Imagen CG de Shion. Versión de muchos polígonos\ndel modelo 3D del juego, creada para una expo\nde videojuegos. Allí se exhibió en un cartel\nde más de 3 m de alto."}
@@ -14,8 +15,10 @@
 {"key": "exe/OV11#a0ca0c", "es": "Diseños de un A.G.W.S. del señor Mugitani.\nLa idea de este diseño fue la imagen de un\nauto conceptual."}
 {"key": "exe/OV11#a0ca94", "es": "Diseño de un A.G.W.S. del señor Ishigaki. Este\nmodelo se pensó para el combate cuerpo a cuerpo,\ncon detalles únicos en brazos y piernas. Las\npiernas se transforman y mejoran la movilidad."}
 {"key": "exe/OV11#a0cb6c", "es": "Diseño de un A.G.W.S. de Kouichi Mugitani. Se\nhizo justo después del VX-10000, y su concepto\nfue usar armazones de fibra de carbono a la\nvista."}
+{"key": "exe/OV11#a0cc30", "es": "{0C:DEB6FF}Diseños de una cabina. Aunque aquí no se ve, el\ninterior funciona como un molde que se ajusta al\ncontorno del cuerpo del piloto. Un gel sensible a\nseñales de EMG llena el interior.\n "}
 {"key": "exe/OV11#a0ccec", "es": "Cabina"}
 {"key": "exe/OV11#a0ccfc", "es": "Diseño inicial de un A.G.W.S. del señor Ishigaki.\nSe hicieron muchas versiones antes de llegar a\neste. Las articulaciones de las piernas exigieron\nmucho ensayo y error por su forma peculiar."}
+{"key": "exe/OV11#a0cdd0", "es": "{0C:DEB6FF}Diseños del Elsa. La imagen del Elsa se basa en\nuna combinación de un cisne, un avión caza y un\nauto de carreras. Las partes ovaladas de ambos\nlados contienen un «secreto extraordinario».\n "}
 {"key": "exe/OV11#a0ce9c", "es": "Elsa"}
 {"key": "exe/OV11#a0ceac", "es": "Diseños de cuerpo entero de Gaignun. Muestran\nsu estilo elegante."}
 {"key": "exe/OV11#a0cf04", "es": "Gaignun 2"}
@@ -46,4 +49,5 @@
 {"key": "exe/OV11#a0dab4", "es": "Shion 3"}
 {"key": "exe/OV11#a0dac4", "es": "Diseños de cuerpo entero de Shion. Se hicieron\nmuy al inicio de la producción, así que aún no\nlleva su gargantilla (un accesorio que se usa\nal cuello)."}
 {"key": "exe/OV11#a0db64", "es": "Shion 2"}
+{"key": "exe/OV11#a0db70", "es": "{0C:DEB6FF}Ilustración conceptual de Kunihiko Tanaka. Hecha\ncon acrílico sobre papel B3. La ilustración\nmuestra que el uniforme de Shion es de color\ncrema con un toque de amarillo.\n "}
 {"key": "exe/OV11#a0dc1c", "es": "Shion 1"}

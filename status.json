@@ -1,15 +1,15 @@
 {
  "updated": "2026-12-05",
- "status": "translation",
+ "status": "beta",
  "stage": "Traducción (Otros)",
  "version": null,
  "lines": 15573,
- "done": 15447,
+ "done": 15573,
  "sections": [
   {
    "name": "Interfaz",
    "lines": 2263,
-   "done": 2137,
+   "done": 2263,
    "common": true
   },
   {
@@ -84,7 +84,7 @@
    "n": 6,
    "name": "Traducción",
    "state": "in_progress",
-   "note": "99,2 %"
+   "note": "100,0 %"
   },
   {
    "n": 7,
