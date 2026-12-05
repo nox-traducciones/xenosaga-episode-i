@@ -4,12 +4,12 @@
  "stage": "Traducción (Otros)",
  "version": null,
  "lines": 15466,
- "done": 12319,
+ "done": 12527,
  "sections": [
   {
    "name": "Interfaz",
    "lines": 2156,
-   "done": 1049,
+   "done": 1050,
    "common": true
   },
   {
@@ -27,7 +27,7 @@
   {
    "name": "U.M.N.",
    "lines": 1873,
-   "done": 573,
+   "done": 780,
    "common": false
   },
   {
@@ -84,7 +84,7 @@
    "n": 6,
    "name": "Traducción",
    "state": "in_progress",
-   "note": "79,7 %"
+   "note": "81,0 %"
   },
   {
    "n": 7,

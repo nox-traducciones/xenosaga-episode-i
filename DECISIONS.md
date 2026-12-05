@@ -33,6 +33,7 @@ Lo que el usuario decidió, con fecha, para no volver a discutirlo. Una regla de
   - Donde el inglés y el japonés no coinciden (SCE03004:2382 y :2171, SCE03051:2065), se sigue el inglés (E-1). Lo que depende de quién dice una línea sin hablante pasa a la prueba en el juego.
 - **2026-12-04** Tamaño de los lotes: cada lote pesa como uno de Campo, unos 13.000 caracteres del original, y no 250 líneas fijas. Líneas por lote = 13.000 ÷ largo medio de la sección: Interfaz (18 caracteres) ~700, Combate (28) ~450, U.M.N. (138) ~100. El primer lote de Interfaz sirve de prueba: se comparan sus tokens y hallazgos con los de campo-021.
 - **2026-12-04** Líneas delicadas: el traductor marca para el agente de delicadas solo lo que nombra E-23 (juegos de palabras, muletillas, referencias y acertijos). Los nombres, los gritos, las líneas partidas, los cargos y los letreros se resuelven con TECH.md y GLOSSARY.md; lo que quede en duda va a PENDING.md.
+- **2026-12-04** U.M.N. pasa a lotes de 200 líneas (antes ~100): el ahorro medido deja subir el tamaño. u-m-n-004 es la prueba: se comparan hallazgos y consumo por cada 1.000 caracteres con u-m-n-003; si baja la calidad, 150 líneas.
 - **2026-12-04** PENDING de Campo, primera parte:
   - Las líneas delicadas de campo-001 a campo-022 se aprueban como están.
   - El español neutro no borra la forma de hablar de un personaje: si el original lo hace hablar raro, se marca (el infante de marina de ST0040 conserva «pa'», «usté» y «verdá») (STYLE.md, E-22).
