@@ -30,6 +30,11 @@ Se deciden al ver la pantalla.
 
 ## De los lotes
 
+Prueba de la 0.9.0, textos que el extractor se salta:
+
+- [ ] `exe/OV01` (técnico, extractor): comandos del combate en mayúsculas que salen en inglés: «PUNCH», «BLASTER» (y en la misma tabla «NEEDLE», «SWORD», «S-SAULT»). Otros de la tabla ya van en español («Knuckle» → «Nudillo», que se ve en el mismo botón). → agregarlos a `CAPS_UI` y traducirlos. Por qué: los nombres no tienen regla.
+- [ ] `exe/SLUS_204` (técnico, extractor): rótulos que empiezan con el byte 01 y por eso no se exportan: «Clear Time», «Money», «Time», «Nextlv» (resultado del combate y menú). → exportarlos y traducirlos. Por qué: abreviaturas y nombres sin regla.
+
 - [ ] `think/` (orquestador, G-): la letra «S» de las etiquetas («Hyper-rocket Launcher P/S», «E/B/S») no se sabe a qué tipo corresponde (la llevan los ataques que causan un estado: ¿«Special» o «Status»?). → mirarlo en el juego o en el tutorial del combate; si es la inicial de un tipo, adaptarla como las demás (DECISIONS 2026-12-01). Por qué: sin saberlo no se puede adaptar.
 
 - [ ] `golden.jsonl` O-1 (set de oro, E-40): el caso exige «preocupada», pero el traductor evitó marcar el género («me preocupan todos») y es válido. → la próxima vez que se toque el set, dejar solo `no_debe: ["preocupado"]`. Por qué: cambiar el set obliga a aprobarlo y probarlo otra vez; la prueba oro-001 se aceptó así.

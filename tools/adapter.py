@@ -33,6 +33,7 @@ import fixed            # noqa: E402
 import mapex            # noqa: E402
 import card             # noqa: E402
 import think            # noqa: E402
+import battlepack       # noqa: E402
 import font             # noqa: E402
 import tagfont          # noqa: E402
 
@@ -173,9 +174,17 @@ def build(tr, out, fix_font=True):
         for path in tagfont.TEXTURES if fix_font else ():
             if path in g.by_path:
                 files[path] = tagfont.patch_texture(g.file(path))
+        thinks = []         # (original, traducido): sus copias en los paquetes de combate
         for path, mod in data_paths(g):
             data = g.file(path)
             new = mod.import_file(path, data, tr, encode)
+            if new != data:
+                files[path] = new
+                if mod is think:
+                    thinks.append((data, new))
+        for path in (e[0] for e in g.entries if battlepack.handles(e[0])) if thinks else ():
+            data = g.file(path)
+            new = battlepack.import_file(data, thinks)
             if new != data:
                 files[path] = new
         if any(p.endswith('.uml') for p in files):
