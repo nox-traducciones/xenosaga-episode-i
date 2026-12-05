@@ -403,6 +403,23 @@ Lote campo-021, decidido sin regla (informe del traductor y los revisores):
 - [ ] Términos sin glosario: «Alcalde», «plataforma de lanzamiento», «PIN», «la patita», «sacos de boxeo», «distorsión en el espacio-tiempo», «mascota del parque».
 - [ ] Mascota de King (E-40): pasó a femenino en campo-021; revisar `ST2100:0623` y `0626`.
 
+Lote campo-022, líneas delicadas (solución provisional, ya guardada en `translation/`):
+
+- [ ] `small/scene/ST2470#ST2470:0291`, `0309`, `0310`, `0303` y `0373` (delicadas, E-1, E-20, E-54): la frase de `0291` vuelve como un eco que se va cortando, en dos mensajes de tres renglones: `0292` + `0309` + `0310`, y `0303` + `0373` + `0301` («¡Gwaaah!»).
+  - `0291`: «*Sigh* Oh well. We haven't been on a date in a while, so I'm really looking forward to it.» → «*Suspiro* Bueno, ya. Hace tiempo que no tenemos una cita, así que la espero con muchas ganas.» (la del traductor, sin cambios).
+  - `0309` y `0310`: «Looking forward to it...\n» + «Looking forward to...» → «Con muchas ganas...\n» + «Con muchas...» (sin cambios).
+  - `0303` y `0373`: «I am... looking...\n» + «forward...\n» → «Con... muchas...\n» + «ganas...\n». Antes: «Tenía... muchas...\n» + «ganas...\n».
+  - Por qué: el eco repite el núcleo de la frase (*looking forward* → «con muchas ganas»): primero entero, después truncado y al final palabra por palabra, hasta el grito, como en el inglés. «Tenía» seguía al japonés («ダッタ…ノ…ニ…», en pasado), pero el inglés dice *I am*, en presente (E-1), y además metía en el eco una palabra que no estaba en la frase. Así, los tres pedazos son la misma frase que ya se leyó dos veces.
+  - Alternativa: «tengo muchas ganas» en las cinco, con el verbo que vuelve en `0303` como *I am*: `0291` «... así que tengo muchas ganas.», `0309` «Tengo muchas ganas...\n», `0310` «Tengo muchas...», `0303` «Tengo... muchas...\n», `0373` «ganas...\n». Calca mejor el inglés, pero «tengo muchas ganas» sin complemento, justo después de hablar de una cita, puede leerse con doble sentido.
+- [ ] `small/scene/ST2560#ST2560:0363` (delicadas, E-58, E-61, T-5): «'◇Eternal Peace for the Children◇\n» → ««◇Paz eterna para los niños◇\n» (la del traductor, sin cambios), seguida de `0362`: «                       Miltia Park'» → «             Parque de Miltia»» (13 espacios). Antes: los 23 espacios del inglés. Por qué: es una inscripción de dos renglones partida en dos cadenas (en japonés, «「◇永遠の平和を子供たちに◇\n　　　　　　　　ミルチアパーク」»), con la firma corrida a la derecha. Las comillas abren en la primera y cierran en la segunda, como en el letrero de `ST2410` (campo-021, E-58), y se conservan los rombos. «Parque de Miltia», según el glosario. En japonés y en inglés, la firma termina dos caracteres después del primer renglón (14 y 16; 33 y 35). Con los 23 espacios del inglés, en español terminaba doce después (28 y 40), porque el primer renglón es más corto y la firma más larga; con 13 vuelve a sobresalir dos (28 y 30). La copia de `ST2569` (`0372`, `0371`) quedó igual. Alternativa: los 23 espacios del inglés, sin cambios.
+  - Ojo (para la prueba en el juego): el juego convierte el espacio en un espacio japonés (`ascii2euc`: 0x20 → A1A1), cuyo ancho no sale de la tabla de la fuente proporcional sino de un valor por defecto, probablemente el de un signo de ancho completo, más ancho que una letra. Por eso la alineación por caracteres es aproximada, y con 23 espacios el segundo renglón podría pasar del ancho de la ventana y partirse solo. Conviene mirarlo en el juego.
+
+Lote campo-022, decidido sin regla (informe del traductor y los revisores):
+
+- [ ] Tratos en `small/scene/ST2470` a `ST3150`: Bunnie usa «ustedes» con el grupo (`ST2510`, y `0621`, sin hablante, en el mismo registro); MOMO, de usted en singular al salir del grupo de combate (`ST2870:0583` y `0584`); los mensajes del examen de objetos, impersonales o con infinitivo, salvo «Obtuviste» y «¿Quieres saltar abajo?», que tutean al jugador.
+- [ ] Términos sin glosario: «alcantarilla» (*manhole*), «armadura de combate», «grupo de combate» (*battle members*, como la propuesta de campo-009), «jefa de ingeniería» (como en `ST0110`), «instalaciones de mantenimiento», «Lamech Modelo 3», «Tyrrell» sin cambios, «núcleo del reactor», «huecos de ascensor», «sala de monitoreo», «Eje de coordenadas», «(temp)» sin cambios (ver el aviso de 【temp】 en campo-015), «Song of Nephilim» sin artículo, «las Kirschwasser».
+- [ ] «Ascensor» o «elevador» (*elevator*): este lote usa «ascensor», como las líneas ya traducidas, pero en otros lotes hay «elevador». Conviene elegir uno.
+
 ## De las fichas
 
 

@@ -4,7 +4,7 @@
  "stage": "Traducción (Otros)",
  "version": null,
  "lines": 15466,
- "done": 11069,
+ "done": 11236,
  "sections": [
   {
    "name": "Interfaz",
@@ -15,7 +15,7 @@
   {
    "name": "Campo",
    "lines": 7846,
-   "done": 7679,
+   "done": 7846,
    "common": false
   },
   {
@@ -84,7 +84,7 @@
    "n": 6,
    "name": "Traducción",
    "state": "in_progress",
-   "note": "71,6 %"
+   "note": "72,6 %"
   },
   {
    "n": 7,

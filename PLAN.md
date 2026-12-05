@@ -75,7 +75,7 @@ Obligatorio: sin él, `loc.py prepare` no arma lotes.
 ### Fase 6. Traducción
 - [ ] Otros
 - [ ] Interfaz
-- [ ] Campo
+- [x] Campo
 - [x] Escenas
 - [ ] U.M.N.
 - [ ] Combate
