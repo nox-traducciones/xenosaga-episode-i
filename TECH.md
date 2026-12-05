@@ -59,3 +59,7 @@ Lo que mostró la prueba técnica (fase 1). Las herramientas están en `tools/`;
 - **T-6** Lo que no se traduce ni cuenta (restos sin localizar, textos de prueba) va en `excluded` de `loc.json`. Aquí: `sed/umn/event00` (conversación de prueba con nombres de procesadores), los correos `0062` y `0073` («Dummy») y las líneas de depuración de los guiones y del ejecutable («Debug Chick», «For Debugging», «Temp message during debugging», «Flag ON (for debugging)», «unknown debug edit mode»). Las cadenas en japonés de los guiones son depuración y no se exportan (T-7).
 - **T-7** Solo se traducen los textos que ve el jugador. Los nombres internos (archivos, etiquetas) no se exportan y no se tocan.
 - **T-8** Toda línea del lote se traduce completa: ninguna queda vacía, igual al original ni con frases del original (o de la versión de apoyo) mezcladas. (`vacia`, `sin_traducir`, `ingles_mezclado`, `japones_mezclado`)
+
+## Parche e instalador
+
+`tools/release.py` arma el paquete de cada versión en `../local/xenosaga-episode-i/dist/`. La ISO que espera es la USA de 8.468.299.776 bytes, MD5 `542ecb80b46c710664d3c9eb1547692e`. El parche es un `.xdelta` (VCDIFF) hecho con `xdelta3 -e -9 -S none -B 2147483648`; el instalador (`tools/release/patcher.cs`, compilado con el `csc.exe` de .NET Framework 4) lo lleva adentro y comprueba la copia antes y después.

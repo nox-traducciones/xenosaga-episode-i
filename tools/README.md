@@ -5,6 +5,7 @@ Lo que se programó para este juego: el adaptador del kit y lo propio. Lo que se
 | Script | Qué hace |
 |---|---|
 | `adapter.py` | Adaptador del kit. `python3 tools/adapter.py export` escribe el texto original en el formato común; `import [--pseudo] [--out ISO]` arma la ISO traducida (o pseudolocalizada); `roundtrip` comprueba que exportar e importar sin cambios da la ISO idéntica. |
+| `release.py` | Paquete de una versión (parche `.xdelta`, instalador y LEEME): `python3 -I tools/release.py VERSIÓN ISO_ORIGINAL`. Las plantillas van en `release/`. |
 | `iso.py` | Lee y reconstruye la ISO de doble capa. |
 | `xsarc.py` | Índices y grupos de los contenedores `XENOSAGA.NN`. |
 | `fl00.py`, `scripts.py` | Guiones de campo y escenas (clases Java dentro de contenedores `FL00`). |

@@ -7,7 +7,33 @@ Traducción fan al español neutro de *Xenosaga Episode I: Der Wille zur Macht*,
 ## Instalar
 
 <!-- loc:install -->
-Todavía no hay una versión para descargar.
+**Requisitos:**
+
+- Copia propia de Xenosaga Episode I: Der Wille zur Macht para PS2, versión USA (`SLUS-20469`).
+- Imagen en formato `.iso`.
+- Unos 8 GB libres para la imagen traducida.
+
+**Windows:**
+
+1. Descarga y descomprime el `.zip` de la [última versión](https://github.com/nox-traducciones/xenosaga-episode-i/releases/latest).
+2. Abre **Instalar Xenosaga Episode I en español.exe**, arrastra tu `.iso` a la ventana y pulsa **Enter**.
+3. Abre el archivo generado `Xenosaga Episode I (Español).iso` en PCSX2.
+
+- Tu `.iso` original no se modifica.
+- Si Windows muestra un aviso de seguridad, elige **Más información** > **Ejecutar de todas formas** (el instalador no está firmado).
+- Solo se probó en PCSX2.
+
+<details>
+<summary>Linux o macOS</summary>
+
+1. Descarga y descomprime el `.zip` de la [última versión](https://github.com/nox-traducciones/xenosaga-episode-i/releases/latest).
+2. Coloca tu `.iso` en la misma carpeta y ejecuta:
+
+```sh
+xdelta3 -d -s "Xenosaga Episode I.iso" xenosaga-episode-i-esp-*.xdelta "Xenosaga Episode I (Español).iso"
+```
+
+</details>
 <!-- /loc:install -->
 
 ## Avance

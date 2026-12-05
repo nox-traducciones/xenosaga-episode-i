@@ -4,12 +4,49 @@
   "platform_long": "PlayStation 2",
   "game_version": "USA (SLUS-20469)",
   "translated_from": "Inglés",
-  "untranslated": [],
+  "untranslated": [
+    "Voces",
+    "Imágenes con texto (siglas del combate, texto impreso en las cartas)",
+    "Logos y pantalla de título",
+    "Algunos nombres"
+  ],
   "owner": "Monolith Soft",
   "tagline": "Un RPG de ciencia ficción en el que la humanidad, dispersa por la galaxia, enfrenta a los Gnosis.",
-  "requirements": [],
-  "install": [],
+  "requirements": [
+    "Copia propia de Xenosaga Episode I: Der Wille zur Macht para PS2, versión USA (`SLUS-20469`).",
+    "Imagen en formato `.iso`.",
+    "Unos 8 GB libres para la imagen traducida."
+  ],
+  "install": [
+    {
+      "system": "Windows",
+      "steps": [
+        "Descarga y descomprime el `.zip` de la [última versión](https://github.com/nox-traducciones/xenosaga-episode-i/releases/latest).",
+        "Abre **Instalar Xenosaga Episode I en español.exe**, arrastra tu `.iso` a la ventana y pulsa **Enter**.",
+        "Abre el archivo generado `Xenosaga Episode I (Español).iso` en PCSX2."
+      ],
+      "notes": [
+        "Tu `.iso` original no se modifica.",
+        "Si Windows muestra un aviso de seguridad, elige **Más información** > **Ejecutar de todas formas** (el instalador no está firmado).",
+        "Solo se probó en PCSX2."
+      ]
+    },
+    {
+      "system": "Linux o macOS",
+      "steps": [
+        "Descarga y descomprime el `.zip` de la [última versión](https://github.com/nox-traducciones/xenosaga-episode-i/releases/latest).",
+        "Coloca tu `.iso` en la misma carpeta y ejecuta:"
+      ],
+      "code": "xdelta3 -d -s \"Xenosaga Episode I.iso\" xenosaga-episode-i-esp-*.xdelta \"Xenosaga Episode I (Español).iso\""
+    }
+  ],
   "uninstall": [],
-  "downloads": [],
+  "downloads": [
+    {
+      "asset": "xenosaga-episode-i-esp-*.zip",
+      "label": "Descargar",
+      "primary": true
+    }
+  ],
   "igdb": 1227
 }
