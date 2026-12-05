@@ -59,7 +59,19 @@ IDENT = re.compile(rb'^[A-Z]{3,5}\d{2,3}[A-Z]?\s*$|^(Code|SourceFile|LineNumberT
                    rb'|ABCDEFGHIJ|0123456789')
 # rótulos en mayúsculas que sí se ven: los títulos de la ayuda de Xeno Card
 # (OV10, un bloque seguido), «AP MAX» y «HARD MODE»
-CAPS_UI = (('OV10.OVL', 0xA47F00, 0xA482E0), ('OV01.OVL', 0xA4DAA0, 0xA4DAA1), ('OV12.OVL', 0xA51658, 0xA51659))
+CAPS_UI = (('OV10.OVL', 0xA47F00, 0xA482E0), ('OV01.OVL', 0xA4DAA0, 0xA4DAA1), ('OV12.OVL', 0xA51658, 0xA51659),
+           # comandos del combate: NEEDLE, SWORD, S-SAULT, BLASTER y PUNCH
+           ('OV01.OVL', 0xA4C4B8, 0xA4C4E0))
+
+# rótulos de los títulos que empiezan con el byte 01: se traduce lo que sigue y el
+# byte se conserva. Solo los confirmados en el juego (hay más: PENDING.md)
+TAG = b'\x01'
+TAGGED = {
+    'SLUS_204.69': (0x4c72e0,                                       # Clear Time
+                    0x4da8c0, 0x4da960, 0x4daa68, 0x4db070, 0x4db190,   # Money
+                    0x4da8c8, 0x4daa70,                              # Time
+                    0x4da8f0),                                       # Nextlv
+}
 
 # cadenas con códigos que ve el jugador (el filtro de abajo no sirve: el primer
 # 00 de un parámetro las parte). Quedan fuera las de depuración, los nombres
@@ -191,6 +203,13 @@ class Program:
             for a, t in self._strings(e, secs, n).items():
                 self.strings[(n, a)] = t
         self._coded()
+        self.tagged = set()
+        for n, addrs in TAGGED.items():
+            for a in addrs:
+                t = bytes(self.data[n][self.elf[n].off(a):]).split(b'\0', 1)[0]
+                assert t.startswith(TAG), f'{n} {a:#x}: no es un rótulo'
+                self.strings[(n, a)] = t
+                self.tagged.add((n, a))
         self._refs()
 
     def _coded(self):
@@ -356,7 +375,7 @@ def visible_keys(prog):
     out = []
     for key, t in prog.strings.items():
         n, a = key
-        if key in prog.coded:
+        if key in prog.coded or key in prog.tagged:
             out.append(key)
             continue
         if n == 'SLUS_204.69' and not prog.refs[key]:
@@ -379,7 +398,10 @@ def export(files):
     for key in visible_keys(prog):
         n, a = key
         t = prog.strings[key]
-        en = decode_coded(t, prog.sizes) if key in prog.coded else t.decode('euc-jp')
+        if key in prog.tagged:
+            en = t[len(TAG):].decode('euc-jp')
+        else:
+            en = decode_coded(t, prog.sizes) if key in prog.coded else t.decode('euc-jp')
         item = {'key': f'exe/{n.split(".")[0]}#{a:06x}', 'en': en}
         if any(r[0] == 'inline' for r in prog.refs[key]) or (key in prog.coded and n == 'SLUS_204.69'
                                                                and not prog.refs[key]):
@@ -387,6 +409,8 @@ def export(files):
             item['max'] = len(t)
         elif not prog.movable(key):
             item['max'] = prog.slot(key)
+        if key in prog.tagged and 'max' in item:
+            item['max'] -= len(TAG)
         lines.append(item)
     return lines
 
@@ -441,6 +465,8 @@ def build(files, tr, encode, fix_font=True):
         if es is None:
             continue
         new = encode_coded(es, encode) if key in prog.coded else encode(es)
+        if key in prog.tagged:
+            new = TAG + new
         old = prog.strings[key]
         if new == old:
             continue

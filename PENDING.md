@@ -32,8 +32,8 @@ Se deciden al ver la pantalla.
 
 Prueba de la 0.9.0, textos que el extractor se salta:
 
-- [ ] `exe/OV01` (técnico, extractor): comandos del combate en mayúsculas que salen en inglés: «PUNCH», «BLASTER» (y en la misma tabla «NEEDLE», «SWORD», «S-SAULT»). Otros de la tabla ya van en español («Knuckle» → «Nudillo», que se ve en el mismo botón). → agregarlos a `CAPS_UI` y traducirlos. Por qué: los nombres no tienen regla.
-- [ ] `exe/SLUS_204` (técnico, extractor): rótulos que empiezan con el byte 01 y por eso no se exportan: «Clear Time», «Money», «Time», «Nextlv» (resultado del combate y menú). → exportarlos y traducirlos. Por qué: abreviaturas y nombres sin regla.
+- [ ] `exe/SLUS_204` (técnico, extractor): quedan más rótulos de los menús que empiezan con el byte 01 y no se exportan: «Reserve», «Current», «Price», «Equip», «Target», «Stock», «Result», «Total», «Weight», «Wait», «Speed», «Tech», «Num» y las siglas de las características («Str», «Vit», «Eatk», «Edef», «Dex», «Eva», «Agl»...). → verlos en el juego, decidir los nombres y agregarlos a `TAGGED` (`tools/exe.py`). Por qué: sin ver el ancho ni decidir las siglas.
+- [ ] Combate, barra de abajo (técnico): «CHANGE» y «BOOST» salen en inglés y no se sabe si son texto o imagen. → ubicarlos. Por qué: no se buscaron a fondo.
 
 - [ ] `think/` (orquestador, G-): la letra «S» de las etiquetas («Hyper-rocket Launcher P/S», «E/B/S») no se sabe a qué tipo corresponde (la llevan los ataques que causan un estado: ¿«Special» o «Status»?). → mirarlo en el juego o en el tutorial del combate; si es la inicial de un tipo, adaptarla como las demás (DECISIONS 2026-12-01). Por qué: sin saberlo no se puede adaptar.
 

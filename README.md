@@ -41,7 +41,7 @@ xdelta3 -d -s "Xenosaga Episode I.iso" xenosaga-episode-i-esp-*.xdelta "Xenosaga
 <!-- loc:progress -->
 | Sección | Líneas | Traducidas | Avance |
 |---|---:|---:|---:|
-| Interfaz | 2.263 | 2.263 | 100,0 % |
+| Interfaz | 2.277 | 2.277 | 100,0 % |
 
 **Propio de este juego**
 
