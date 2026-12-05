@@ -568,7 +568,7 @@
 {"key": "exe/OV01#a4a9e8", "es": "Uno/Aire/Láser EA130%/Defensa\nRifle láser con escudo del Ejército de la Federación"}
 {"key": "exe/OV01#a4aa38", "es": "Todos/Aire/Golpe\nLanzamisiles grande del Ejército de la Federación"}
 {"key": "exe/OV01#a4aa70", "es": "Uno/Línea/Perforación\nCañón largo del Ejército de la Federación"}
-{"key": "exe/OV01#a4aaa8", "es": "Todos/Aire/Láser EA130%\nLanzaláser de haz ancho fabricado por Vector"}
+{"key": "exe/OV01#a4aaa8", "es": "Todos/Aire/Láser EA130%\nLanzaláser ancho fabricado por Vector"}
 {"key": "exe/OV01#a4ab00", "es": "Enemigos y todos los aliados/Aire/S\nCaja de señuelos fabricada por Vector"}
 {"key": "exe/OV01#a4ab48", "es": "Uno/Línea/Láser EA200%\nLanzaláser del Ejército de la Federación"}
 {"key": "exe/OV01#a4ab90", "es": "Todos/Aire/Golpe\nLanzamisiles de mano del Ejército de la Federación"}
@@ -609,7 +609,7 @@
 {"key": "exe/OV01#a4b4b8", "es": "Vara de combate"}
 {"key": "exe/OV01#a4b4c8", "es": "Todos/Línea/No elemental EA300%\nGuadaña que emite un campo de Éter"}
 {"key": "exe/OV01#a4b510", "es": "Uno/Línea/Perforación\nCañón de riel corto"}
-{"key": "exe/OV01#a4b548", "es": "Uno/Línea/Láser EA120%\nCráneo de Dragón"}
+{"key": "exe/OV01#a4b548", "es": "Uno/Línea/Láser EA120%\nCráneo de dragón"}
 {"key": "exe/OV01#a4b580", "es": "Todos/Aire/Golpe\nLanzamisiles de brazo"}
 {"key": "exe/OV01#a4b5b0", "es": "Uno/Línea/Perforación\nAmetralladora Gatling triple"}
 {"key": "exe/OV01#a4b620", "es": "Guantes agujereados"}
@@ -741,7 +741,7 @@
 {"key": "exe/OV01#a4caa8", "es": "Todos los enemigos/Aire/Fuego\nAtaque de fuego desde el aire"}
 {"key": "exe/OV01#a4cad8", "es": "Disparo meteórico"}
 {"key": "exe/OV01#a4cae8", "es": "Un enemigo/Línea/Rayo\nAtaque de rayo desde el suelo"}
-{"key": "exe/OV01#a4cb28", "es": "Puño relámpago"}
+{"key": "exe/OV01#a4cb28", "es": "Puño de rayo"}
 {"key": "exe/OV01#a4cb38", "es": "Un enemigo/Cerca/Golpe/Fuego\nCien patadas de fuego"}
 {"key": "exe/OV01#a4cb68", "es": "Ciberpatada"}
 {"key": "exe/OV01#a4cb78", "es": "Todos los enemigos/Aire/Láser\nLluvia de láseres"}
@@ -756,14 +756,14 @@
 {"key": "exe/OV01#a4ccd0", "es": "Estallido térmico"}
 {"key": "exe/OV01#a4cce0", "es": "Un enemigo/Cerca/Perforación/S\nEl efecto de estado cambia según el cartucho equipado"}
 {"key": "exe/OV01#a4cd28", "es": "Hoja de choque"}
-{"key": "exe/OV01#a4cd38", "es": "Un enemigo/Línea/Láser\nRayo de Éter concentrado"}
+{"key": "exe/OV01#a4cd38", "es": "Un enemigo/Línea/Láser\nLáser de Éter concentrado"}
 {"key": "exe/OV01#a4cd68", "es": "Rayo Hechizo"}
 {"key": "exe/OV01#a4cd78", "es": "Un enemigo/Cerca/Golpe/Rayo\nAtaque de rayo"}
-{"key": "exe/OV01#a4cda8", "es": "Estallido Relámpago"}
+{"key": "exe/OV01#a4cda8", "es": "Estallido de rayo"}
 {"key": "exe/OV01#a4cdb8", "es": "Un enemigo/Cerca/Golpe\nAtaca con un brazo dragón"}
 {"key": "exe/OV01#a4cdf8", "es": "Un enemigo/Cerca/Golpe\nAtaca con un brazo martillo"}
 {"key": "exe/OV01#a4ce38", "es": "Un enemigo/Línea/S\nVarios estados en tipos B, G y M"}
-{"key": "exe/OV01#a4ce90", "es": "Todos los enemigos/Línea/Láser\nArma de rayos abdominal de dispersión"}
+{"key": "exe/OV01#a4ce90", "es": "Todos los enemigos/Línea/Láser\nArma láser abdominal de dispersión"}
 {"key": "exe/OV01#a4ced8", "es": "Un enemigo/Cerca/Perforación\nAtaca con un brazo taladro"}
 {"key": "exe/OV01#a4cf18", "es": "Un enemigo/Línea/Láser\nAtaca con un brazo láser"}
 {"key": "exe/OV01#a4cf58", "es": "Un enemigo/Cerca/Corte\nAtaca con un brazo espada"}

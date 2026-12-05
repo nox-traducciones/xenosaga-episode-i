@@ -622,7 +622,7 @@ Los que decidió el traductor en los lotes de escenas, aprobados en bloque [DECI
 | Combat Realian M | Realian de combate (hombre) | DECISIONS 2026-12-01 | nombre de carta; «Combat Realian F» → «Realian de combate (mujer)». La palabra entera, porque «M» ya es una letra de tipo. |
 | Gov't Realian | Realian del gobierno | DECISIONS 2026-12-01 | nombre de carta. |
 | 100 Series | Serie 100 | DECISIONS 2026-12-01 | nombre de carta. |
-| Third Armament | Tercer Armamento | DECISIONS 2026-12-01 | nombre de carta. |
+| Third Armament | Tercer armamento | DECISIONS 2026-12-01 | nombre de carta. |
 | H, R, M, G | H, R, M, G | DECISIONS 2026-12-01 | letras de tipo de las cartas (Humano, Realian, Mec, Gnosis): coinciden con el español y quedan igual. |
 
 #### Técnicas y éteres nombrados en diálogos
@@ -635,7 +635,7 @@ Los que decidió el traductor en los lotes de escenas, aprobados en bloque [DECI
 | MOMO's Kiss | Beso de MOMO | DECISIONS 2026-11-30 | Grupo «Técnicas y éteres». |
 | Dark Scepter | Cetro Oscuro | DECISIONS 2026-11-30 | Grupo «Técnicas y éteres». |
 | Soul Rhapsody | Rapsodia del Alma | DECISIONS 2026-11-30 | Grupo «Técnicas y éteres». |
-| Lightning Blast | Estallido Relámpago | DECISIONS 2026-11-30 | Grupo «Técnicas y éteres». |
+| Lightning Blast | Estallido de rayo | DECISIONS 2026-12-05 | Grupo «Técnicas y éteres». |
 | Spell Ray | Rayo Hechizo | DECISIONS 2026-11-30 | Grupo «Técnicas y éteres». |
 | Laser Blade | Hoja Láser | DECISIONS 2026-11-30 | Grupo «Técnicas y éteres». |
 | Transfiguration | Transfiguración | DECISIONS 2026-11-30 | Grupo «Técnicas y éteres». |
@@ -675,7 +675,7 @@ Nombres de los ataques enemigos y de sus efectos (`think/`), del piloto. «Demon
 |---|---|---|---|
 | Hyper-rocket Launcher | Hipercohetes | DECISIONS 2026-12-01 | |
 | Hyper-grenade | Hipergranada | DECISIONS 2026-12-01 | |
-| Rapid Beam Gun | Pistola láser rápida | DECISIONS 2026-12-01 | |
+| Rapid Beam Gun | Pistola láser rápida | DECISIONS 2026-12-05 | |
 | Laser Rifle | Rifle láser | DECISIONS 2026-12-01 | |
 | Sonic Shot | Disparo sónico | DECISIONS 2026-12-01 | |
 | Sonic Buster | Destructor sónico | DECISIONS 2026-12-01 | |
@@ -726,7 +726,7 @@ Nombres de los ataques enemigos y de sus efectos (`think/`), del piloto. «Demon
 | EP drain | Absorción de EP | DECISIONS 2026-12-01 | |
 | Pilot sleep | Piloto dormido | DECISIONS 2026-12-01 | |
 | Push to the rear row | Empuja a la fila trasera | DECISIONS 2026-12-01 | |
-| Beam Shield | Escudo láser | DECISIONS 2026-12-01 | |
+| Beam Shield | Escudo láser | DECISIONS 2026-12-05 | |
 | Strategic positioning | Posicionamiento estratégico | DECISIONS 2026-12-01 | |
 
 ### Rótulos de menú
@@ -774,10 +774,10 @@ Palabras sueltas de los menús, el combate y Xeno Card que también salen como p
 | Speed | Velocidad | DECISIONS 2026-11-30 | Grupo «Estadísticas». |
 | Vitality | Vitalidad | DECISIONS 2026-11-30 | Grupo «Estadísticas». |
 | KO | KO | DECISIONS 2026-11-30 | Grupo «KO». estados, accesorios y mensajes del combate; «KO» es de uso común en español. |
-| Slash | Corte | DECISIONS 2026-11-30 | Grupo «Tipos de ataque». descripciones de armas, técnicas y éteres («Single/Line/Pierce»). «Beam» → «Láser» para que «Rayo» quede para Lightning. Las letras de daño se adaptan [DECISIONS 2026-12-01]: «B-type, L-type, I-type, F-type» → «de tipo L, R, H, F» (Láser, Rayo, Hielo, Fuego), y las etiquetas de los ataques enemigos (`think`), igual: «E/B» → «E/L», «E/L» → «E/R», «E/I» → «E/H», «E/F» → «E/F», «E/Sp» → «E/Esp»; E = Éter y P = Físico quedan; «S» («P/S», «E/B/S») queda igual hasta saber qué tipo es (PENDING.md). Abreviaturas del combate («Slsh, Prce, Hit, Beam, Sprt, Ltng, Fire, Ice», 4 letras) → «Cort., Perf., Golpe, Láser, Esp., Rayo, Fuego, Hielo» (ancho sin medir, T-3). |
+| Slash | Corte | DECISIONS 2026-11-30 | Grupo «Tipos de ataque». descripciones de armas, técnicas y éteres («Single/Line/Pierce»). «Beam» → «Láser» y «Lightning» → «Rayo», en el tipo y en los nombres [DECISIONS 2026-12-05]. Las letras de daño: «B-type, L-type, I-type, F-type» → «de tipo L, R, H, F» (Láser, Rayo, Hielo, Fuego), y las etiquetas de los ataques enemigos (`think`), igual: «E/B» → «E/L», «E/L» → «E/R», «E/I» → «E/H», «E/F» → «E/F», «E/Sp» → «E/Esp»; E = Éter y P = Físico quedan; «S» («P/S», «E/B/S») queda igual hasta saber qué tipo es (PENDING.md). Abreviaturas del combate («Slsh, Prce, Hit, Beam, Sprt, Ltng, Fire, Ice», 4 letras) → «Cort., Perf., Golpe, Láser, Esp., Rayo, Fuego, Hielo» (ancho sin medir, T-3). |
 | Pierce | Perforación | DECISIONS 2026-11-30 | Grupo «Tipos de ataque». |
 | Hit | Golpe | DECISIONS 2026-11-30 | Grupo «Tipos de ataque». |
-| Beam | Láser | DECISIONS 2026-11-30 | Grupo «Tipos de ataque». |
+| Beam | Láser | DECISIONS 2026-12-05 | Grupo «Tipos de ataque». Letra L. |
 | Spirit | Espíritu | DECISIONS 2026-11-30 | Grupo «Tipos de ataque». |
 | Lightning | Rayo | DECISIONS 2026-11-30 | Grupo «Tipos de ataque». |
 | Fire | Fuego | DECISIONS 2026-11-30 | Grupo «Tipos de ataque». |
@@ -1065,7 +1065,7 @@ Salieron en los lotes de U.M.N. y se aprobaron en bloque [DECISIONS 2026-12-05].
 
 | Palabra | Español | Fuente | Nota |
 |---|---|---|---|
-| beam weapon | arma de rayos | DECISIONS 2026-12-05 | |
+| beam weapon | arma láser | DECISIONS 2026-12-05 | |
 | sub-weapon | subarma | DECISIONS 2026-12-05 | |
 | mass driver | impulsor de masa | DECISIONS 2026-12-05 | |
 | space battleship | acorazado espacial | DECISIONS 2026-12-05 | |

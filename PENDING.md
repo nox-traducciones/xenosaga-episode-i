@@ -42,15 +42,13 @@ Lote interfaz-001, líneas delicadas (solución provisional, ya guardada en `tra
 Lote cartas-002, decisiones del traductor sin regla (ya guardadas en `translation/`):
 
 - [ ] `enemy/carddata/card` (traductor, E-59): nombres de carta traducidos sin entrada en el glosario (Nave Santuario, Correo de Miyuki, Mary y Shelley —«&» pasó a «y»—, Abrirse paso por *Break Through*, Baja de guerra, Colectivo, Gnosificar, Una rata atrapada, ¡Qué débil!, entre otros); se dejaron sin traducir Gaignun, Testament, Kobold, Kirschwasser, Curry, Rhine Maiden, Wilhelm, Cherenkov, Tony y Pellegri. → revisar la lista en `translation/enemy/carddata/card.jsonl`, cartas 057 a 147, y pasar al glosario los que se aprueben. Por qué: el glosario no los cubre.
-- [ ] `enemy/carddata/card` (traductor, corrector y revisor, E-59): la mayúscula dentro de los nombres de carta no es pareja: «Cráneo de Dragón» y «Crucero de la Federación», frente a «Hombre lagarto» y «Cañón de fase». Tampoco «Pérdidas» (fijada así en el glosario) frente a «la chatarra», «el mazo» y «la mano» en minúscula. → decidir si se escribe en mayúscula solo la primera palabra salvo los nombres propios. Por qué: no hay regla para la mayúscula en los nombres de carta ni en los nombres de las pilas.
+- [ ] `enemy/carddata/card` (corrector y revisor, E-59): «Pérdidas» (fijada así en el glosario) va con mayúscula, frente a «la chatarra», «el mazo» y «la mano» en minúscula. → decidir la mayúscula en los nombres de las pilas. Por qué: no hay regla.
 - [ ] `enemy/carddata/card` (traductor): verbos de reglas sin glosario: *revive* → «reanima», *swap/trade* → «intercambia», *stack* → «acumular», *round* → «ronda», *withdraw from the field* → «retirarse del campo», *deploy* → «desplegar» (concuerda con «Fase de despliegue»). Los efectos usan *tú* en imperativo, como las cartas 000 a 056. → confirmar y pasar al glosario o a STYLE. Por qué: sin regla escrita.
 - [ ] `enemy/carddata/card#058.efecto` (traductor, E-1): el inglés dice «removed from this hand», que parece una errata de *card*; se tradujo «de esta carta». Alternativa: «de esta mano», literal. Por qué: corregir el original no está cubierto.
 - [ ] `enemy/carddata/card#092.efecto` (traductor, corrector): *hand attack cards* → «cartas de ataque de mano», que suena calcado. → ver en Xeno Card qué son. Por qué: no se sabe el término del juego.
 
 Lote interfaz-002, decisiones del traductor sin regla (ya guardadas en `translation/`):
 
-- [ ] `exe/`, `endou/` (traductor, E-): tratos. Menús, ayudas, objetos y mensajes de guardado tutean en imperativo; opciones y rótulos van en infinitivo; las descripciones de efectos, en tercera persona. → confirmar y pasar a STYLE. Por qué: sin regla escrita.
-- [ ] `exe/SLUS_204#4c6c48`, `4c9380`, `4c9460` (revisor): descripciones de menú que mezclan imperativo e infinitivo. → unificar según el trato que se apruebe.
 - [ ] `exe/SLUS_204`, `exe/OV01` (traductor, G-): términos sin glosario. *Set* «Asignar»; *Draw/Set* «Retirar/Colocar» (sentido de *Draw* dudoso, `4c6058`); *Unequip* «Quitar»; *Ether skill* «habilidad de Éter»; *evolve* «evolucionar»; *Slot range* «alcance de la casilla»; slot de la tarjeta «Ranura N de MEMORY CARD»; *Off/Default: On* «Desactivado/Predeterminado: Activado»; *AG/VX Series* «Serie AG/VX»; recuperación «Baja/Media/Alta/Máx.»; *Status Clear* «Cura estados...». → aprobar y pasar al glosario.
 - [ ] `exe/SLUS_204` (traductor, T-3): abreviaturas por límite de bytes: «Datos rotos» (`4c48d8`), «No se guarda» (`4c48e8`), «：Busc. asig.» (`4c82de`, sentido dudoso), «Asig. Habilidad» (`4c99f8`), «Anular» (`4daa58`), «Result.» (`4db2f8`). → revisarlas al verlas en pantalla.
 - [ ] `exe/OV01#a46c40` a `a48530` (traductor y revisor, E-59): nombres de técnicas, Éter y objetos de lenguaje común traducidos sin glosario; quedan como en el original Misty y Medica. «Éter DES Le/Fa/Ra» (`a47510`, `a47540`, `a47570`): sufijos sin identificar. «Cierre de moneda» (`a46e80`) podría aludir a una consigna de monedas. Confirmar los nombres sin traducir de `a47968` y `a47a38`. → revisar la lista y pasar al glosario lo aprobado.
@@ -109,13 +107,11 @@ U.M.N., lo que queda después de revisar las dudas:
 
 Lote interfaz-003, decisiones del traductor sin regla (ya guardadas en `translation/`; claves de `exe/OV01` salvo indicación):
 
-- [ ] `exe/OV02` (traductor y revisor, E-): las ayudas del menú de la U.M.N. van en imperativo con tú (`a11f58`-`a12000`, `a12488`, `a12eb0`, `a12ee0`); las acciones y opciones del correo, en infinitivo (`a12420`-`a12458`, `a12aa8`-`a12ac0`, `a123f8`); los efectos y ataques, en tercera persona. → decidir junto con el trato de interfaz-002.
 - [ ] (traductor, E-59): sin entrada en el glosario: nombres de equipo (`a492a8`-`a4b750`), armas y munición (`a4a908`, `a4b800`-`a4c128`; «Armor» del A.G.W.S. → «Blindaje», *chaff box* → «Caja de señuelos»), técnicas (`a4c328`-`a4d1e0`) y enemigos (`a4d260`-`a4d978`). Los nombres propios y los modelos de arma quedan como en el original. → revisar y pasar al glosario lo aprobado.
 - [ ] (traductor, T-3): formas cortas: «Reduce N% el daño de tipo L/R/H/F/Cort./Perf.», «Espada-20», «Daño-10», «Combate BC+1», «Pts.T +25», «Buscar índ.:» (`exe/OV02#a1073a`).
 - [ ] (traductor, G-): siglas sin identificar, dejadas igual: AC, AE, UD, U/D, BG, EA%, S, DEFE+4, DEFF+4 y BC.
 - [ ] (traductor, G-): «Focus … Atk» → «Foco en…» y «Engine Stop» → «Motor parado», pero el glosario tiene además «Concentra…» y «Motor detenido» para `think/`. → unificar o confirmar que son cosas distintas.
 - [ ] `exe/OV10` (revisor y corrector, T-4): los rótulos de fase quedan mezclados: «Fase de robo», «de evento» y «de ajuste» enteras (caben), las demás con «F.». → confirmar o abreviar todas.
-- [ ] `a4ce90`, `a47580` (revisor, G-3): *beam* es «rayos» en el glosario, que reserva «Rayo» para *Lightning*; `a47580` (interfaz-002) dice «Arma láser satelital». → decidir el término y unificar.
 - [ ] `a49a48` (revisor y corrector): «la Barra de Impulso se llena 1/2» es ambiguo (hasta la mitad o a la mitad del ritmo). → ver en el juego.
 - [ ] `a4b708` (revisor): «Guantes de la marina»: puede ser la Marina (en la U.M.N., *The Navy* es «La Armada») o el color. → decidir.
 - [ ] `a49b40` (revisor, E-1): *Kobold Ring* parece errata del original por *Cobalt*; se siguió el original.
@@ -142,7 +138,6 @@ Lote interfaz-005, para ver en pantalla:
 
 Lote interfaz-004, decisiones sin regla (ya guardadas en `translation/`; claves de `exe/OV10` salvo indicación):
 
-- [ ] (traductor, E-): ayudas, descripciones de menú y mensajes en imperativo con tú; opciones y rótulos en infinitivo; mensajes de turno «１P puede...». → decidir junto con el trato de interfaz-002 y 003.
 - [ ] (traductor, G-): sin glosario: «pila/zona de Pérdidas», «la chatarra», «zona de descarte», *draw* «robar», *open* «abrir», *neutralize* «anular», *deploy/set* «desplegar», «ATRAVESAR», «DERRIBO», «tapete», «rival», «control 2P», «Desconocido», «MODO DIFÍCIL»; en la galería (`exe/OV11`), «ilustración conceptual», «diseño», «muchos polígonos», «fundas». → aprobar y pasar al glosario.
 - [ ] (traductor y corrector): la misma zona aparece como «zona de descarte», «zona de Pérdidas» y «pila de Pérdidas». → ver si el original también varía y unificar.
 - [ ] (traductor, T-3): formas cortas por bytes: «U.M.N.» (`a4c938`), «¿Cargar?», «¿Salir?», «Guardado», «Crear mazo», «Giro aut.: sí», «¿Terminar fase?», «cartas vend. a», «arte conceptual» (`exe/OV11#a0d984`) y «desc.», «est.», «descon.», «selec.», «mat.» en `exe/OV12`.
@@ -171,7 +166,6 @@ Lote combate-002, decisiones sin regla (ya guardadas en `translation/`; claves d
 - [ ] (traductor, G-): nombres de ataques enemigos fuera del glosario, propuestos en este lote; quedan sin traducir *Aird*, *Gigapure*, R・BLADE, R・CANNON, F・GSHOT y F・MSHOT. → revisarlos antes de pasarlos al glosario.
 - [ ] `think040#0ae4`, `#0b2c`, `#0b78`, `#0bb0` (revisor y corrector, E-2): sentido dudoso de «one move ago» (quedó «un movimiento antes») y de «consciousness». → verlo en el juego.
 - [ ] `think003#014a` (corrector, E-50): los iconos quedan entre el verbo y el sustantivo, como en el original. → ver si se lee bien. No se movieron.
-- [ ] `think042#0446`, `#052a`, `think006#026e`, `think059#03ac` (revisor, G-3): «Beam» en nombres de ataque pasó a «Láser»; para *beam weapon* DECISIONS fija «arma de rayos». → confirmar el término.
 - [ ] `think000#219a`, `#21bc`, `#245a`, `think011#0706`, `#073a` (traductor y revisor, E-40): género sin datos del destinatario o del hablante.
 - [ ] `think001#174a`, `#17a8` (revisor y corrector, E-59): «Golpes críticos» con mayúscula a media frase.
 - [ ] (corrector, E-50): «Embestida campeona» (`think051#0238`), «Shion y Jr...» (`think040#0be6`), «Haaa... haaa...» (`think000#247e`), «los Éter» (`think001#0d22`).

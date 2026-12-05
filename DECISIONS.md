@@ -59,3 +59,9 @@ Lo que el usuario decidió, con fecha, para no volver a discutirlo. Una regla de
 - **2026-12-05** `sed/umn/0038#012`, *munitions appropriations*: se lee como el uso armamentístico del acelerador.
 - **2026-12-05** Ficha de Ukun aprobada: masculino (por *ボク* en la versión de apoyo), tú con Shion y voz casual (characters/ukun.md).
 - **2026-12-05** Textos del ejecutable con largo fijo de 4 bytes (`exe/OV02#a12268`, `a13028`): quedan «Mail» y «Menu», sin tilde. «Save clear data?» (`exe/SLUS_204#4c0650`) → «¿Guardar datos?».
+- **2026-12-05** Trato de la interfaz: ayudas, descripciones de menú y mensajes con tú en imperativo; opciones y rótulos en infinitivo; descripciones de efectos en tercera persona (STYLE.md, E-33).
+- **2026-12-05** Nombres de carta: mayúscula solo en la primera palabra y en los nombres propios (STYLE.md, E-65).
+- **2026-12-05** *beam* va siempre «de rayos» («rayo» en los nombres de ataque), también donde antes decía «láser»; *laser* sigue siendo «láser». La excepción es el tipo de daño *Beam*, que queda «Láser», letra L; *Lightning* sigue «Rayo», letra R (GLOSSARY.md).
+- **2026-12-05** *beam* pasa a «haz» («arma de haz», «Haz disperso»), en lugar de «de rayos»; *lightning* sigue «rayo». El tipo de daño *Beam* sigue «Láser», letra L, y *laser*, «láser» (GLOSSARY.md).
+- **2026-12-05** *Beam* es «Haz» y *Lightning* es «Rayo» en todo: nombres, descripciones y tipo de daño. Reemplaza lo anterior sobre «Láser», «de rayos» y «Relámpago» para estos dos. La letra del tipo *Beam* es B, como en el original (no L; la H es de Hielo). *laser* sigue «láser» y *thunder*, «trueno».
+- **2026-12-05** Decisión final: *Beam* es «Láser» en todo (nombres, descripciones y tipo de daño, letra L), igual que *laser*; *Lightning* sigue «Rayo», letra R. Reemplaza lo anterior sobre «Haz» y «de rayos».

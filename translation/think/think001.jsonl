@@ -10,7 +10,7 @@
 {"key": "think/think001#0806", "es": "　Como recibes 4 AP en cada turno, se suman a los\n　2 que pasaron, para un total de 6 AP."}
 {"key": "think/think001#088a", "es": "　Si solo atacas una vez y usas {1E:1E} para terminar el turno,\n　2 AP pasan al turno siguiente.\n\n　(Defenderse es otro método eficaz.)"}
 {"key": "think/think001#0930", "es": "　Ahora puedes usar una Técnica con los 6 AP.\n　Para usar una Técnica hay que ingresar\n　comandos específicos."}
-{"key": "think/think001#0a04", "es": "　<Técnicas de Shion>\n　{1E:1C}{1E:1C}{1E:1B}　 Estallido Relámpago\n　{1E:1D}{1E:1D}{1E:1B}　 Rayo Hechizo"}
+{"key": "think/think001#0a04", "es": "　<Técnicas de Shion>\n　{1E:1C}{1E:1C}{1E:1B}　 Estallido de rayo\n　{1E:1D}{1E:1D}{1E:1B}　 Rayo Hechizo"}
 {"key": "think/think001#0a72", "es": "　<Técnicas de KOS-MOS>\n　{1E:1C}{1E:1C}{1E:1B}　 R・BLADE\n　{1E:1D}{1E:1D}{1E:1B}　 R・CANNON\n　{1E:1B}          F・GSHOT o F・MSHOT"}
 {"key": "think/think001#0ae8", "es": "　¡Advertencia!\n　Los ataques de subarma, que se hacen al presionar  {1E:1B},\n　solo se pueden usar cierto número de veces por combate."}
 {"key": "think/think001#0b66", "es": "　Para saber si se puede usar, mira el panel a la derecha\n　del panel de botones. El contenido es:\n　Munición→EP consumido→AP requerido. El ataque solo\n　se puede usar si se cumplen todos los requisitos."}
