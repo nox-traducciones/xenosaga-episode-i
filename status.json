@@ -1,10 +1,10 @@
 {
  "updated": "2026-12-05",
- "status": "translation",
+ "status": "beta",
  "stage": "Traducción (Otros)",
  "version": null,
  "lines": 15466,
- "done": 15449,
+ "done": 15466,
  "sections": [
   {
    "name": "Interfaz",
@@ -33,7 +33,7 @@
   {
    "name": "Combate",
    "lines": 941,
-   "done": 924,
+   "done": 941,
    "common": false
   },
   {
@@ -84,7 +84,7 @@
    "n": 6,
    "name": "Traducción",
    "state": "in_progress",
-   "note": "99,9 %"
+   "note": "100,0 %"
   },
   {
    "n": 7,

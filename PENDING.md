@@ -170,3 +170,12 @@ Lote combate-002, decisiones sin regla (ya guardadas en `translation/`; claves d
 Lote combate-002, para ver en pantalla:
 
 - [ ] (traductor, T-3): etiquetas de ataque y avisos más anchos que el original, sobre todo `think021` y `think008`; alineación de la tabla de técnicas (`think001#0a72`).
+
+Lote combate-003, decisiones sin regla (ya guardadas en `translation/`; claves de `think/`):
+
+- [ ] (traductor, G-): sin glosario: *Dispell* → «[Disipar]» (`think000#2a8c`; la doble «l» parece errata del original), *Insanity Punch* → «Puñetazo demencial», *Gravity Punch* → «Puñetazo gravitatorio», *Psychowave* → «Psicoonda», *Extra* → «Extra». → revisar antes de pasarlos al glosario.
+- [ ] `think039#06a6`, `#06d6`, `#0708`, `#0742` (traductor, revisor y corrector, E-2): la misma duda de «consciousness» que en `think040`. → verlo en el juego.
+
+Lote combate-003, para ver en pantalla:
+
+- [ ] `think039#077a` (traductor, T-3): aviso algo más ancho que el original.
