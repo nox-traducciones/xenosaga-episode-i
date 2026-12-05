@@ -1,3 +1,25 @@
 {"key": "sed/umn/0080#000", "es": "Asunto:"}
+{"key": "sed/umn/0080#002", "es": "Si el juego te resulta difícil"}
 {"key": "sed/umn/0080#004", "es": "Remitente:"}
 {"key": "sed/umn/0080#006", "es": "Primera División de I+D de Vector"}
+{"key": "sed/umn/0080#008", "es": "{15:020407}{0C:808080}\n┏━━━━━━━━━━━━━━━━━━━┓\n{0C:404080}▼{0C:808080}   Si el comienzo de las batallas   {0C:404080}▼{0C:808080}\n{0C:404080}▼{0C:808080}  te resulta difícil, prueba esto.  {0C:404080}▼{0C:808080}\n┗━━━━━━━━━━━━━━━━━━━┛"}
+{"key": "sed/umn/0080#010", "es": " @*{0C:782A2A}●{0C:808080} Prueba a fortalecer tu Técnica.{0C:545448}\n    Las Técnicas se componen de los tres\n    elementos importantes siguientes."}
+{"key": "sed/umn/0080#012", "es": "   {0C:808080}  (1) TECH:  Potencia\n     (2) SPEED: Velocidad\n     (3) WAIT:  Tiempo de espera tras\n                usar un movimiento{0C:545448}"}
+{"key": "sed/umn/0080#014", "es": "  {0C:545448}Veamos {0C:808080}(2) SPEED{0C:545448}. SPEED es la rapidez con\n  la que un personaje puede lanzar una\n  Técnica, y existen dos niveles: {0C:808080}[LW]{0C:545448} y{0C:808080}\n  [HI]{0C:545448}."}
+{"key": "sed/umn/0080#016", "es": "  La SPEED de una Técnica recién adquirida es\n  [LW]. Las Técnicas LW solo se pueden\n  asignar en la [Casilla LW], y{0C:808080} la Técnica de\n  la Casilla LW no se puede ejecutar si no se\n  presiona el botón dos veces. {0C:545448}"}
+{"key": "sed/umn/0080#018", "es": "                        {0C:808080} 1: Dos botones{0C:545448}\n                        {0C:808080} 2: Técnica asignada{0C:545448}\n{0C:808080}\n    ┗┛┗━━━━━┛\n     1       2"}
+{"key": "sed/umn/0080#020", "es": "  {0C:545448}Del mismo modo, la SPEED de una Técnica HI\n  se asigna en la Casilla HI. {0C:808080}El ataque se\n  puede ejecutar presionando el botón una\n  vez.{0C:545448}"}
+{"key": "sed/umn/0080#022", "es": "                        {0C:808080} 1: Un botón{0C:545448}\n                        {0C:808080} 2: Técnica asignada{0C:545448}\n{0C:808080}\n   ┗┛ ┗━━━━━┛\n    1        2"}
+{"key": "sed/umn/0080#024", "es": "  {0C:782A2A}※ Nota: {0C:545448}La SPEED de las Técnicas HI se\n           puede asignar tanto en la Casilla\n           LW como en la Casilla HI."}
+{"key": "sed/umn/0080#026", "es": "  Las Técnicas LW requieren dos\n  pulsaciones. Con HI puedes ejecutar una\n  Técnica con una sola pulsación. En otras\n  palabras, la SPEED de ejecución es mayor."}
+{"key": "sed/umn/0080#028", "es": "  {0C:808080}Las Técnicas con SPEED LW solo se pueden\n  usar {0C:782A2A}un turno sí y otro no{0C:808080}. En cambio, si\n  se fortalece a HI, ¡podrás usar esta\n  técnica {0C:782A2A}en cada turno{0C:808080}!{0C:545448}"}
+{"key": "sed/umn/0080#030", "es": "  En otras palabras, al fortalecer la SPEED\n  de las Técnicas, puedes causar más daño al\n  grupo enemigo."}
+{"key": "sed/umn/0080#032", "es": "  {0C:808080}※ Cuando los Pts.T del personaje superan\n     150."}
+{"key": "sed/umn/0080#034", "es": "                             ←La SPEED se\n                               puede\n                               fortalecer\n                               de LW a HI{0C:545448}"}
+{"key": "sed/umn/0080#036", "es": "  Para fortalecer las Técnicas, los\n  personajes necesitan Pts.T, pero al\n  principio del juego se acumulan pocos\n  puntos."}
+{"key": "sed/umn/0080#038", "es": "  {0C:782A2A}※ Aclaración: {0C:545448}Los Pts.T se acumulan al\n                 vencer enemigos en batalla.\n                 Además, los puntos varían\n                 según el enemigo."}
+{"key": "sed/umn/0080#040", "es": "  @*Para aprovechar bien los pocos puntos del\n  principio del juego, se recomienda usar los\n  Pts.T {0C:545448}para aumentar la SPEED{0C:545448}."}
+{"key": "sed/umn/0080#044", "es": " @*{0C:782A2A}●{0C:808080} En batalla, concéntrate en atacar a un\n    solo enemigo. {0C:545448}Si atacas a enemigos\n    distintos, tardarás más en derrotarlos."}
+{"key": "sed/umn/0080#048", "es": " @*{0C:782A2A}●{0C:808080} Presta atención a la pérdida de HP.\n    {0C:545448}Cuando el HP de un personaje llegue a\n    cero, no podrá participar en la batalla.\n    Como resultado, disminuirá la cantidad de\n    veces que se puede recibir daño. Así que\n    asegúrate de reponer a tus personajes con\n    objetos de recuperación y Éter. Como\n    preparación para las misiones y las\n    batallas que vienen, restaura por\n    completo el HP y el EP."}
+{"key": "sed/umn/0080#052", "es": " @*{0C:782A2A}●{0C:808080} Guarda a menudo. {0C:545448}Cuando tengas poco HP,\n    EP y dinero, crea un nuevo archivo de\n    guardado.{0C:808080}"}
+{"key": "sed/umn/0080#054", "es": "━━━━━━━━━━━━━━━━━━━━━\n Vector Industries, Inc.\n Primera División de I+D / Contacto: Ross\n━━━━━━━━━━━━━━━━━━━━━{0D:00}{15:020400}\n"}
