@@ -73,7 +73,7 @@ Por sección. *Oficial* (G-1) o *decidido* por el usuario (G-2), con fecha. La p
 | Lane | Lane | DECISIONS 2026-11-27 | Contacto en correos del U.M.N. («Contact: Lane»). |
 | K.T. | K.T. | DECISIONS 2026-11-27 | Contacto en correos del U.M.N. Con punto final (el script cortó «K.T»). |
 | FNM | FNM | DECISIONS 2026-11-27 | Firma en correos del U.M.N. |
-| François | François | DECISIONS 2026-11-27 | Nombre propio. En el original se escribe `Fran#27ois` (`#27` = ç, TECH.md); el código queda. |
+| François | François | DECISIONS 2026-11-27 | Nombre propio. En el original se escribe `Fran#27ois` (`#27` = ç, TECH.md); en español se escribe «François», sin el código [DECISIONS 2026-12-01]. |
 | C.G. Jung | C.G. Jung | DECISIONS 2026-11-27 | Psicólogo real, citado en la base de datos del U.M.N. |
 | Woglinde | Woglinde | DECISIONS 2026-11-27 | Nave de la Federación. Artículo: «la Woglinde» [DECISIONS 2026-11-30]. |
 | Elsa | Elsa | DECISIONS 2026-11-27 | Nave de Matthews. Artículo: «el Elsa» [DECISIONS 2026-11-30]. |
@@ -278,7 +278,8 @@ Las propuestas del terminólogo, aprobadas en bloque [DECISIONS 2026-11-30].
 | Zohar Emulator | Emulador Zohar | DECISIONS 2026-11-30 | «Zohar» queda; «Emulator» es lenguaje común. Ojo: también es nombre de carta («Nombres de sistema»). |
 | Zohar Project | Proyecto Zohar | DECISIONS 2026-11-30 | Grupo «Zohar Project». lenguaje común. |
 | Project Zohar | Proyecto Zohar | DECISIONS 2026-11-30 | Grupo «Zohar Project». |
-| Segment Address | Segment Address | DECISIONS 2026-11-30 | mecánica de la serie (puertas que se abren con objetos «Segment»); por decidir si queda en inglés o pasa a «Dirección de Segmento». «No.» → «n.º» también en «Door No. 4» → «puerta n.º 4». |
+| elevator | ascensor | DECISIONS 2026-12-04 | También «ascensor de carga»; no «elevador». |
+| Segment Address | Segment Address | DECISIONS 2026-11-30 | mecánica de la serie (puertas que se abren con objetos «Segment»); queda en inglés [DECISIONS 2026-12-04]. «No.» → «n.º» también en «Door No. 4» → «puerta n.º 4». |
 | Y Data | Datos Y | DECISIONS 2026-11-30 | Grupo «Y Data». lenguaje común con una letra; término de la serie. |
 | the Y Data | los Datos Y | DECISIONS 2026-11-30 | Grupo «Y Data». |
 | Procurator | procurador | DECISIONS 2026-11-30 | Grupo «Procurator». tipo de A.I. asistente del U.M.N.; palabra latina con forma española. |
@@ -508,7 +509,7 @@ Los que decidió el traductor en los lotes de escenas, aprobados en bloque [DECI
 | Vaporizer Plug-in | Complemento vaporizador | DECISIONS 2026-11-30 | Grupo «Plug-in». |
 | Code Disarm Key Plug-in | Complemento descifrador | DECISIONS 2026-11-30 | Grupo «Plug-in». |
 | Code Disarm Key Support Plug-in | Compl. apoyo descifrador | DECISIONS 2026-11-30 | Grupo «Plug-in». |
-| Environmental Simulator | Simulador de entorno | DECISIONS 2026-11-30 | Grupo «U.M.N.: servicios». |
+| Environmental Simulator | Simulador de entornos | DECISIONS 2026-11-30 | Grupo «U.M.N.: servicios». |
 | Memory Card | Memory Card | DECISIONS 2026-11-30 | Grupo «Memory Card y botones». unas 40 cadenas de guardado, opciones, tutorial y ayuda de Xeno Card. Se dejan «Memory Card (PS2)» y «MEMORY CARD» como marca de Sony. `max` 23 en las ranuras (20). |
 | Hard Disk Drive | disco duro | DECISIONS 2026-11-30 | Grupo «Memory Card y botones». |
 | ○ Button | botón ○ | DECISIONS 2026-11-30 | Grupo «Memory Card y botones». |
@@ -553,7 +554,7 @@ Los que decidió el traductor en los lotes de escenas, aprobados en bloque [DECI
 | Golden Dice | Dados dorados | DECISIONS 2026-11-30 | Grupo «Accesorios de las salas». |
 | Bravesoul | Alma valiente | DECISIONS 2026-11-30 | Grupo «Accesorios de las salas». |
 | Yamato Belt | Cinturón Yamato | DECISIONS 2026-11-30 | Grupo «Accesorios de las salas». |
-| Hunter Goggle | Gafas de cazador | DECISIONS 2026-11-30 | Grupo «Accesorios de las salas». |
+| Hunter Goggle | Lentes de cazador | DECISIONS 2026-12-04 | Grupo «Accesorios de las salas». |
 | Swimsuit | Traje de baño | DECISIONS 2026-11-30 | Grupo «Accesorios de las salas». |
 | Mission Key | Llave de misión | DECISIONS 2026-11-30 | Grupo «Objetos clave». objetos de evento (`max` 31 a 45, todos caben) nombrados en diálogos. «Jugo» se usa en América y «zumo» en España; «jugo» se entiende en todas partes, pero el usuario decide. |
 | Master Key | Llave maestra | DECISIONS 2026-11-30 | Grupo «Objetos clave». |
@@ -568,7 +569,7 @@ Los que decidió el traductor en los lotes de escenas, aprobados en bloque [DECI
 | Flower Seed | Semilla de flor | DECISIONS 2026-11-30 | Grupo «Objetos clave». |
 | Maintenance Data | Datos de mantenimiento | DECISIONS 2026-11-30 | Grupo «Objetos clave». |
 | S. Carrot Juice | Jugo S. de zanahoria | DECISIONS 2026-11-30 | Grupo «Objetos clave». |
-| Segment File | Archivo segm. | DECISIONS 2026-11-30 | objeto de evento con `max` 15 (13), menú y diálogos; depende de cómo se traduzca «Segment Address No.» (sección de mayúsculas): con «Dirección de segmento», «Archivo de segmento» no cabe y va abreviado. |
+| Segment File | Archivo segm. | DECISIONS 2026-11-30 | objeto de evento con `max` 15 (13), menú y diálogos; va abreviado también en los diálogos [DECISIONS 2026-12-04]. |
 | Decoder | Decodificador | DECISIONS 2026-11-30 | serie numerada de objetos de evento (`max` 30; 16). |
 | Robot Part | Pieza de robot | DECISIONS 2026-11-30 | objetos de evento y salas de los segmentos (el original alterna «Part» y «Parts»; se unifica). `max`: «Left Arm» 31 y la propuesta ocupa 31 justo; las demás caben. |
 | Battle Passport | Pase de combate | DECISIONS 2026-11-30 | Grupo «Pases». objetos de evento (`max` 24 a 36, caben) y diálogos de los minijuegos. |
@@ -897,3 +898,163 @@ Palabras comunes que se traducen siempre igual en las escenas, aprobadas en bloq
 | CEO | director ejecutivo | DECISIONS 2026-12-01 |  |
 | Momma | Mamá | DECISIONS 2026-12-01 | Con mayúscula cuando es el nombre que le dan (como el inglés). |
 | Mom | mamá | DECISIONS 2026-12-01 |  |
+
+### Palabras y términos de Campo
+
+Salieron en los lotes de campo y se aprobaron en bloque [DECISIONS 2026-12-04]. Como los rótulos, no se comprueban solos: varios salen en inglés con otros sentidos.
+
+| Palabra | Español | Fuente | Nota |
+|---|---|---|---|
+| Researcher | Personal de investigación | DECISIONS 2026-12-04 | |
+| bulkhead, partition switch | mamparo | DECISIONS 2026-12-04 | |
+| Petty Officer | suboficial | DECISIONS 2026-12-04 | |
+| First Officer | primer oficial | DECISIONS 2026-12-04 | |
+| red Vector box | caja roja de Vector | DECISIONS 2026-12-04 | |
+| Vector R&D | Desarrollo de Vector | DECISIONS 2026-12-04 | |
+| Realian service data | datos de ajuste para Realians | DECISIONS 2026-12-04 | |
+| dummy data | datos simulados | DECISIONS 2026-12-04 | |
+| self-preservation | autopreservación | DECISIONS 2026-12-04 | |
+| Warning | Advertencia | DECISIONS 2026-12-04 | |
+| Athena | Atenea | DECISIONS 2026-12-04 | |
+| Emergency Override Code | Código de control de emergencia | DECISIONS 2026-12-04 | |
+| Lt. Grable | Teniente Grable | DECISIONS 2026-12-04 | |
+| Red Star, Black Star | Estrella Roja, Estrella Negra | DECISIONS 2026-12-04 | |
+| flotsam | objetos a la deriva | DECISIONS 2026-12-04 | |
+| OS | sistema operativo | DECISIONS 2026-12-04 | |
+| \*Sigh\* | \*Suspiro\* | DECISIONS 2026-12-04 | |
+| honeycake | pastelito de miel | DECISIONS 2026-12-04 | |
+| Ship Broadcast | Anuncio de la nave | DECISIONS 2026-12-04 | |
+| play tag | un juego de persecución | DECISIONS 2026-12-04 | |
+| skim stuff | desviar mercancía | DECISIONS 2026-12-04 | |
+| Only Designed to Go Straight | Diseñado solo para ir recto | DECISIONS 2026-12-04 | |
+| picket | nave piquete | DECISIONS 2026-12-04 | |
+| port, starboard | babor, estribor | DECISIONS 2026-12-04 | |
+| hypergol | hipergol | DECISIONS 2026-12-04 | |
+| Zuisei Model 2 | Zuisei Modelo 2 | DECISIONS 2026-12-04 | |
+| logical drive | propulsor lógico | DECISIONS 2026-12-04 | |
+| Gnosis holo | holograma de un Gnosis | DECISIONS 2026-12-04 | |
+| puppets (Realians) | muñecos | DECISIONS 2026-12-04 | |
+| DME toxicosis | toxicosis por DME | DECISIONS 2026-12-04 | |
+| notebook | libreta | DECISIONS 2026-12-04 | |
+| decoder | decodificador | DECISIONS 2026-12-04 | |
+| key | llave | DECISIONS 2026-12-04 | |
+| Left Analog Stick | palanca analógica izquierda | DECISIONS 2026-12-04 | |
+| □/R2/× Button | botón □/R2/× | DECISIONS 2026-12-04 | |
+| drill crane | grúa taladro | DECISIONS 2026-12-04 | |
+| drill strut | soporte del taladro | DECISIONS 2026-12-04 | |
+| drill bit | punta del taladro | DECISIONS 2026-12-04 | |
+| driller | perforador, perforadora | DECISIONS 2026-12-04 | |
+| Drill Council | Consejo del Taladro | DECISIONS 2026-12-04 | |
+| Drilling Championship | Campeonato de Perforación | DECISIONS 2026-12-04 | |
+| Drill Angel | Ángel del Taladro | DECISIONS 2026-12-04 | |
+| Free Mode, Mission Mode | Modo Libre, Modo Misión | DECISIONS 2026-12-04 | |
+| white demons | demonios blancos | DECISIONS 2026-12-04 | |
+| mechanical dolls | muñecos mecánicos | DECISIONS 2026-12-04 | |
+| Card Game set | set de juego de cartas | DECISIONS 2026-12-04 | |
+| Mr. Holgar | Señor Holgar | DECISIONS 2026-12-04 | |
+| Retired Old Man | Anciano jubilado | DECISIONS 2026-12-04 | |
+| Driller Fan | Aficionada al taladro | DECISIONS 2026-12-04 | |
+| Unlucky Man | Hombre sin suerte | DECISIONS 2026-12-04 | |
+| hollow points | balas de punta hueca | DECISIONS 2026-12-04 | |
+| soft targets | blancos blandos | DECISIONS 2026-12-04 | |
+| APs | munición perforante | DECISIONS 2026-12-04 | |
+| tracer | munición trazadora | DECISIONS 2026-12-04 | |
+| Bunnie (plural) | Bunnie (invariable) | DECISIONS 2026-12-04 | |
+| Hardcore Driller | Perforador empedernido | DECISIONS 2026-12-04 | |
+| Virtual Tutorial | Tutorial virtual | DECISIONS 2026-12-04 | |
+| target drones | drones objetivo | DECISIONS 2026-12-04 | |
+| subroute | subruta | DECISIONS 2026-12-04 | |
+| airlock | esclusa | DECISIONS 2026-12-04 | |
+| No.7 Key | Llave n.º 7 | DECISIONS 2026-12-04 | |
+| flag | indicador | DECISIONS 2026-12-04 | |
+| crew man's quarters | camarote del tripulante | DECISIONS 2026-12-04 | |
+| Cards, Card Game | Cartas, Juego de Cartas | DECISIONS 2026-12-04 | |
+| jerry-rigged | armada de forma improvisada | DECISIONS 2026-12-04 | |
+| fire control seat | asiento de control de tiro | DECISIONS 2026-12-04 | |
+| Cabin 1, Cabin 2 | camarote 1, camarote 2 | DECISIONS 2026-12-04 | |
+| PA announcement | anuncio por altavoz | DECISIONS 2026-12-04 | |
+| column area | zona de la columna | DECISIONS 2026-12-04 | |
+| hazard pay | paga por riesgo | DECISIONS 2026-12-04 | |
+| standby orders | órdenes de espera | DECISIONS 2026-12-04 | |
+| a piece of cake | pan comido | DECISIONS 2026-12-04 | |
+| Environmental Simulator Service | Servicio de Simulador de entornos | DECISIONS 2026-12-04 | |
+| game centers | salas de juegos | DECISIONS 2026-12-04 | |
+| online shop terminal | terminal de tienda en línea | DECISIONS 2026-12-04 | |
+| Danger | Peligro | DECISIONS 2026-12-04 | |
+| Auto-Techs | Auto-Techs | DECISIONS 2026-12-04 | |
+| mother ship | nave nodriza | DECISIONS 2026-12-04 | |
+| slide deck | cubierta deslizante | DECISIONS 2026-12-04 | |
+| electromagnetic floor | suelo electromagnético | DECISIONS 2026-12-04 | |
+| cargo elevator | ascensor de carga | DECISIONS 2026-12-04 | |
+| maintenance lab, bed, chair | laboratorio, cama, silla de mantenimiento | DECISIONS 2026-12-04 | |
+| escape pod | cápsula de escape | DECISIONS 2026-12-04 | |
+| fork arm | brazo de horquilla | DECISIONS 2026-12-04 | |
+| passenger freighter | carguero (civil) de pasajeros | DECISIONS 2026-12-04 | |
+| landing ship | nave de desembarco | DECISIONS 2026-12-04 | |
+| online purchase service | servicio de compra en línea | DECISIONS 2026-12-04 | |
+| bartending robot | robot camarero | DECISIONS 2026-12-04 | |
+| Hangar 1, Hangar 2 | hangar 1, hangar 2 | DECISIONS 2026-12-04 | |
+| women's quarters, men's cabin | cuarto de las mujeres, camarote de los hombres | DECISIONS 2026-12-04 | |
+| Ship Intercom | Intercomunicador de la nave | DECISIONS 2026-12-04 | |
+| Autonomous Combat Terminals | terminales de combate autónomos | DECISIONS 2026-12-04 | |
+| anti-intruder program | programa antiintrusos | DECISIONS 2026-12-04 | |
+| induction panels | paneles de inducción | DECISIONS 2026-12-04 | |
+| accelerator room | sala de aceleración | DECISIONS 2026-12-04 | |
+| battle party, battle members | grupo de combate | DECISIONS 2026-12-04 | |
+| lift | ascensor | DECISIONS 2026-12-04 | |
+| Type Mercurio | Tipo Mercurio | DECISIONS 2026-12-04 | |
+| Remote Activation Unit | Unidad de activación remota | DECISIONS 2026-12-04 | |
+| Soldier A–D | Soldado A–D | DECISIONS 2026-12-04 | |
+| Captain (rótulo) | Capitán | DECISIONS 2026-12-04 | |
+| Durandal Crew Member 1, 2 | Tripulante del Durandal 1, 2 | DECISIONS 2026-12-04 | |
+| Command Room | Sala de Mando | DECISIONS 2026-12-04 | |
+| Shrine Ruins | Ruinas del Santuario | DECISIONS 2026-12-04 | |
+| Solitary Confinement | Aislamiento | DECISIONS 2026-12-04 | |
+| Back Toss | Lanzamiento atrás | DECISIONS 2026-12-04 | |
+| key card, card reader | tarjeta llave, lector de tarjetas | DECISIONS 2026-12-04 | |
+| critical hit | golpe crítico | DECISIONS 2026-12-04 | |
+| Iron Fist | Puño de Hierro | DECISIONS 2026-12-04 | |
+| Realian nursery | centro de crianza de Realians | DECISIONS 2026-12-04 | |
+| Tuxedo | Esmoquin | DECISIONS 2026-12-04 | |
+| Key to Hidden Corridor | Llave del pasillo oculto | DECISIONS 2026-12-04 | |
+| tuning room | sala de calibración | DECISIONS 2026-12-04 | |
+| the Song | el Song | DECISIONS 2026-12-04 | |
+| Ariadne Flower | Flor de Ariadne | DECISIONS 2026-12-04 | |
+| sector 27 (urbano) | sector urbano 27 | DECISIONS 2026-12-04 | |
+| bartender | cantinero | DECISIONS 2026-12-04 | |
+| waitress | mesera | DECISIONS 2026-12-04 | |
+| fan club newsletter | boletín del club de fans | DECISIONS 2026-12-04 | |
+| security team, staff | equipo, personal de seguridad | DECISIONS 2026-12-04 | |
+| shuttle area | zona de lanzaderas | DECISIONS 2026-12-04 | |
+| observation room | sala de observación | DECISIONS 2026-12-04 | |
+| armory | armería | DECISIONS 2026-12-04 | |
+| V.I.P. | V.I.P. | DECISIONS 2026-12-04 | |
+| Mr. King | señor King | DECISIONS 2026-12-04 | |
+| dry cleaner's | tintorería | DECISIONS 2026-12-04 | |
+| Mysterious old man | Anciano misterioso | DECISIONS 2026-12-04 | |
+| chest | cofre del tesoro | DECISIONS 2026-12-04 | |
+| Segment Key | Segment Key | DECISIONS 2026-12-04 | |
+| special reward | recompensa especial | DECISIONS 2026-12-04 | |
+| junk shop | chatarrería | DECISIONS 2026-12-04 | |
+| status symbol | símbolo de estatus | DECISIONS 2026-12-04 | |
+| beta wave | onda beta | DECISIONS 2026-12-04 | |
+| mecha | meca | DECISIONS 2026-12-04 | |
+| super weapon | superarma | DECISIONS 2026-12-04 | |
+| ether technique | técnica etérica | DECISIONS 2026-12-04 | |
+| B Unit 8 | Unidad B-8 | DECISIONS 2026-12-04 | |
+| Kaiser GO!! | ¡¡Káiser GO!! | DECISIONS 2026-12-04 | |
+| Iron 3, Iron 4, Iron Man, Rising Sun, Element DX, Destroy Runner | quedan en inglés | DECISIONS 2026-12-04 | |
+| Mayor | Alcalde | DECISIONS 2026-12-04 | |
+| launch pad | plataforma de lanzamiento | DECISIONS 2026-12-04 | |
+| PIN | PIN | DECISIONS 2026-12-04 | |
+| punching bags | sacos de boxeo | DECISIONS 2026-12-04 | |
+| park mascot | mascota del parque | DECISIONS 2026-12-04 | |
+| manhole | alcantarilla | DECISIONS 2026-12-04 | |
+| battle armor | armadura de combate | DECISIONS 2026-12-04 | |
+| chief engineer (mujer) | jefa de ingeniería | DECISIONS 2026-12-04 | |
+| maintenance facilities | instalaciones de mantenimiento | DECISIONS 2026-12-04 | |
+| Lamech Model 3 | Lamech Modelo 3 | DECISIONS 2026-12-04 | |
+| Tyrrell | Tyrrell | DECISIONS 2026-12-04 | |
+| reactor core | núcleo del reactor | DECISIONS 2026-12-04 | |
+| elevator shafts | huecos de ascensor | DECISIONS 2026-12-04 | |
+| Kirschwasser (plural) | las Kirschwasser | DECISIONS 2026-12-04 | |

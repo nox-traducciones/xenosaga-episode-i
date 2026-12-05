@@ -124,6 +124,12 @@ def check(key, item, es):
 ACCEPTED = [
     # la pregunta empieza en el subtítulo anterior (SCE03031B:1966), que lleva el «¿» (E-52) [DECISIONS 2026-12-01]
     ("falta_apertura", "mpeg2/scene/SCE03031B#SCE03031B:1519"),
+    # usos corrientes, no regionales: «por más gente que venga», «más vale», «estoy harto de» [DECISIONS 2026-12-04]
+    ("regional", "small/scene/ST1742#ST1742:0677"),
+    ("regional", "small/scene/ST1805#ST1805:0741"),
+    ("regional", "small/scene/ST1860#ST1860:0551"),
+    ("regional", "small/scene/ST1862#ST1862:0655"),
+    ("regional", "small/scene/ST2110#ST2110:3213"),
 ]
 
 
