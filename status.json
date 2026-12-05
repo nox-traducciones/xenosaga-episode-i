@@ -1,15 +1,15 @@
 {
  "updated": "2026-12-05",
- "status": "beta",
+ "status": "translation",
  "stage": "Traducción (Otros)",
  "version": null,
- "lines": 15466,
- "done": 15466,
+ "lines": 15573,
+ "done": 15447,
  "sections": [
   {
    "name": "Interfaz",
-   "lines": 2156,
-   "done": 2156,
+   "lines": 2263,
+   "done": 2137,
    "common": true
   },
   {
@@ -60,7 +60,7 @@
    "n": 2,
    "name": "Inventario y costo",
    "state": "done",
-   "note": "15.466 líneas"
+   "note": "15.573 líneas"
   },
   {
    "n": 3,
@@ -84,7 +84,7 @@
    "n": 6,
    "name": "Traducción",
    "state": "in_progress",
-   "note": "100,0 %"
+   "note": "99,2 %"
   },
   {
    "n": 7,

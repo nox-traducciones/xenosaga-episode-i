@@ -21,6 +21,12 @@ fijo), una que se usa por gp ni una cuyo lui se comparte con otra cosa: esas
 llevan «max» (bytes, T-4). Tampoco una que el código lee directamente (el
 compilador copia en línea las cadenas constantes con lwl/lwr o ldl/ldr y su
 largo fijo: «Changed to »): esas no pueden crecer, «max» es su largo original.
+
+Códigos de la fuente. Un byte menor que 0x20 (salvo tabulador y salto) es una
+orden de xglFont con parámetros, que pueden ser 00: «0B 19 03 0D 00» devuelve
+el color normal. El largo de cada una está en la tabla de xglFontGetSPcodeSize.
+Las cadenas con texto entre códigos se listan en CODED y se exportan enteras,
+con cada código como {XX} o {XX:PARÁMETROS}.
 """
 import bisect
 import re
@@ -29,6 +35,7 @@ import struct
 import battlefont
 import tagfont
 from elfstr import Elf, TEXT
+from hooks import encode_coded
 
 GP = 0x4DFB70
 # lecturas: lb lh lwl lw lbu lhu lwr lwu ld lq ldl ldr
@@ -53,6 +60,38 @@ IDENT = re.compile(rb'^[A-Z]{3,5}\d{2,3}[A-Z]?\s*$|^(Code|SourceFile|LineNumberT
 # rótulos en mayúsculas que sí se ven: los títulos de la ayuda de Xeno Card
 # (OV10, un bloque seguido), «AP MAX» y «HARD MODE»
 CAPS_UI = (('OV10.OVL', 0xA47F00, 0xA482E0), ('OV01.OVL', 0xA4DAA0, 0xA4DAA1), ('OV12.OVL', 0xA51658, 0xA51659))
+
+# cadenas con códigos que ve el jugador (el filtro de abajo no sirve: el primer
+# 00 de un parámetro las parte). Quedan fuera las de depuración, los nombres
+# internos (ListEp, HairTest) y los títulos que son solo un nombre.
+CODE_SIZES = 0x490990       # un byte por código: cuántos parámetros lleva
+CODED = {
+    'SLUS_204.69': (
+        # pausa de las escenas, disco y guardado
+        0x362720, 0x362730, 0x362760, 0x4c02a8, 0x4c0650, 0x4c0698, 0x4c0738,
+        # tarjeta de memoria
+        0x4c3f88, 0x4c4088, 0x4c40f0, 0x4c4100, 0x4c4140, 0x4c4150, 0x4c4180, 0x4c4220, 0x4c4238,
+        0x4c4278, 0x4c42d0, 0x4c4310, 0x4c43a8, 0x4c43d8, 0x4c4428, 0x4c4498, 0x4c4500, 0x4c4568,
+        # menús
+        0x4c5a48, 0x4c5a98, 0x4c5ac8, 0x4c5ae0, 0x4c5b30, 0x4c5b48, 0x4c5be0, 0x4c6088, 0x4c6e70,
+        0x4c74e0, 0x4c7590, 0x4c7630, 0x4c80a0, 0x4c8a90, 0x4c96f8, 0x4ca4e0, 0x4ca508, 0x4ca530,
+        0x4db128),
+    'OV01.OVL': (0xa465f8,),
+    'OV02.OVL': (0xa114c8, 0xa11520, 0xa124d0, 0xa124e0, 0xa12c10, 0xa12c30, 0xa12c50,
+                 0xa13108, 0xa13118, 0xa13128),
+    'OV10.OVL': (
+        0xa42050, 0xa42070, 0xa420a0, 0xa420d0, 0xa42120, 0xa424d8, 0xa42b20, 0xa42b30, 0xa42b88,
+        0xa42bb8, 0xa42be8,
+        # nombres de los sobres y mazos
+        *range(0xa437f0, 0xa43988, 0x18), 0xa43988, 0xa439a0, 0xa439b8,
+        # páginas de la ayuda de Xeno Card
+        0xa43db8, 0xa43ef0, 0xa44cc0, 0xa45030, 0xa450f8, 0xa452f0, 0xa45a70, 0xa45bd8, 0xa45cc0,
+        0xa45df0, 0xa461d0, 0xa46368, 0xa46628, 0xa467b0, 0xa468d0, 0xa46a50, 0xa46b38, 0xa46f38,
+        0xa47160, 0xa47b08, 0xa47e38,
+        0xa49008, 0xa49020, 0xa49038, 0xa49050, 0xa49068, 0xa49080, 0xa49098, 0xa49780, 0xa497d0,
+        0xa49818, 0xa49828, 0xa4cd90, 0xa4ce48, 0xa4daa0, 0xa4f330),
+    'OV11.OVL': (0xa0c358, 0xa0cc30, 0xa0cdd0, 0xa0db70),
+}
 
 # funciones que reciben nombres internos o mensajes de depuración: una cadena que
 # solo se pasa a ellas no es texto del jugador
@@ -80,6 +119,32 @@ def visible(t, caps_ok=False):
         # una palabra suelta: nombre propio o rótulo con mayúscula (Hydra, Equip)
         return bool(re.fullmatch(rb"[A-Z][A-Za-z.'\-]+[0-9]*|[A-Z][A-Z0-9.\-]+", t.strip()))
     return True
+
+
+def coded_end(data, off, sizes):
+    """Posición del 00 que termina la cadena, saltando los parámetros de los códigos."""
+    while data[off]:
+        c = data[off]
+        if c < 32 and c not in (9, 10):
+            assert sizes[c] != 255, f'código {c:#x} de largo variable'
+            off += sizes[c]
+        off += 1
+    return off
+
+
+def decode_coded(t, sizes):
+    out, i, start = [], 0, 0
+    while i < len(t):
+        c = t[i]
+        if c < 32 and c not in (9, 10):
+            args = t[i + 1:i + 1 + sizes[c]].hex().upper()
+            out += [t[start:i].decode('euc-jp'), '{%02X%s}' % (c, ':' + args if args else '')]
+            i += 1 + sizes[c]
+            start = i
+        else:
+            i += 1
+    out.append(t[start:].decode('euc-jp'))
+    return ''.join(out)
 
 
 def code_ranges(elf, name):
@@ -125,7 +190,22 @@ class Program:
                 secs = [s for s in e.sections if s.startswith('ov')]
             for a, t in self._strings(e, secs, n).items():
                 self.strings[(n, a)] = t
+        self._coded()
         self._refs()
+
+    def _coded(self):
+        """Cambia los trozos de cada cadena de CODED por la cadena entera."""
+        slus = self.elf['SLUS_204.69']
+        self.sizes = bytes(self.data['SLUS_204.69'][slus.off(CODE_SIZES):slus.off(CODE_SIZES) + 32])
+        self.coded = set()
+        for n, addrs in CODED.items():
+            for a in addrs:
+                off = self.elf[n].off(a)
+                end = coded_end(self.data[n], off, self.sizes)
+                for k in [k for k in self.strings if k[0] == n and a <= k[1] < a + end - off]:
+                    del self.strings[k]
+                self.strings[(n, a)] = bytes(self.data[n][off:end])
+                self.coded.add((n, a))
 
     def _strings(self, e, secs, n):
         out = {}
@@ -276,6 +356,9 @@ def visible_keys(prog):
     out = []
     for key, t in prog.strings.items():
         n, a = key
+        if key in prog.coded:
+            out.append(key)
+            continue
         if n == 'SLUS_204.69' and not prog.refs[key]:
             continue        # en el ejecutable, sin referencias: restos (las tablas fijas están en los overlays)
         if len(t) <= 3:
@@ -296,9 +379,12 @@ def export(files):
     for key in visible_keys(prog):
         n, a = key
         t = prog.strings[key]
-        item = {'key': f'exe/{n.split(".")[0]}#{a:06x}', 'en': t.decode('euc-jp')}
-        if any(r[0] == 'inline' for r in prog.refs[key]):
-            item['max'] = len(t)        # se copia en línea con su largo: no puede crecer
+        en = decode_coded(t, prog.sizes) if key in prog.coded else t.decode('euc-jp')
+        item = {'key': f'exe/{n.split(".")[0]}#{a:06x}', 'en': en}
+        if any(r[0] == 'inline' for r in prog.refs[key]) or (key in prog.coded and n == 'SLUS_204.69'
+                                                               and not prog.refs[key]):
+            # se copia en línea con su largo, o el escáner no ve quién la usa: no puede crecer
+            item['max'] = len(t)
         elif not prog.movable(key):
             item['max'] = prog.slot(key)
         lines.append(item)
@@ -354,7 +440,7 @@ def build(files, tr, encode, fix_font=True):
         es = tr.get(k)
         if es is None:
             continue
-        new = encode(es)
+        new = encode_coded(es, encode) if key in prog.coded else encode(es)
         old = prog.strings[key]
         if new == old:
             continue

@@ -15,7 +15,7 @@ Todavía no hay una versión para descargar.
 <!-- loc:progress -->
 | Sección | Líneas | Traducidas | Avance |
 |---|---:|---:|---:|
-| Interfaz | 2.156 | 2.156 | 100,0 % |
+| Interfaz | 2.263 | 2.137 | 94,4 % |
 
 **Propio de este juego**
 

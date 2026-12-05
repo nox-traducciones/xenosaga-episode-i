@@ -127,9 +127,11 @@ Lote interfaz-003, para ver en pantalla:
 
 - [ ] `exe/OV02#a123e8`, `a123f8`, `a12488`, `a13220` (se unen con un nombre), `exe/OV10` (rótulos de fase) y `exe/OV01#a4a050`, `a4a3a8`, `a49ee8`, `a4b760`-`a4b7f0` (parecen entradas sin uso, posible T-6).
 
-Extracción, problema técnico (va aparte del lote):
+Extracción ampliada (por traducir, un lote de Interfaz):
 
-- [ ] `exe/OV10` (traductor y revisor, T-): cadenas de la ayuda de Xeno Card con códigos de color o icono no están en `source.jsonl` y quedarían en inglés (`a45cc0`, `a462f0`, `a471d0`, `a472e3`, `a47b38`; puede haber más). Las que siguen a un icono (`a45c43`, `a45e82`, `a46349`, `a46738`, `a4693c`, `a4723a`, `a47c20`) quedaron sin «botón»: la mitad anterior debe decirlo y no dejar espacio antes del punto. → ampliar el extractor (`tools/exe.py`) y traducir lo que salga.
+- [ ] (técnico, T-): el extractor ya saca enteras las cadenas con códigos (`CODED` en `tools/exe.py`): 126 nuevas. Reemplazan a 19 trozos de `exe/OV10` que quedan huérfanos en `translation/exe/OV10.jsonl` (`a42b52`, `a42baa`, `a42bde`, `a42c0c`, `a43ffb`, `a44d68`, `a45455`, `a45bbc`, `a45c43`, `a45e82`, `a46349`, `a46738`, `a46859`, `a4693c`, `a46f91`, `a4723a`, `a47c20`, `a497f0`, `a4dac4`): su español sirve de base y se borran al traducir.
+- [ ] `exe/OV10#a4ccf5`, `a4cd0d` (técnico, T-4): «Sobre de cartas #821/822» ocupa 20 bytes y caben 18; **la ISO no se puede armar** hasta acortarlo.
+- [ ] `exe/OV02#a12268`, `a13028` (técnico, T-4): «Correo» (6) y «Menú» (5) en cadenas que el juego copia con largo fijo (caben 4). → acortar o dejar en inglés.
 
 Lote interfaz-004, decisiones sin regla (ya guardadas en `translation/`; claves de `exe/OV10` salvo indicación):
 
