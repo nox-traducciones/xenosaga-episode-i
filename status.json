@@ -3,13 +3,13 @@
  "status": "beta",
  "stage": "Traducción (Otros)",
  "version": null,
- "lines": 15466,
- "done": 15466,
+ "lines": 15573,
+ "done": 15573,
  "sections": [
   {
    "name": "Interfaz",
-   "lines": 2156,
-   "done": 2156,
+   "lines": 2263,
+   "done": 2263,
    "common": true
   },
   {
@@ -60,7 +60,7 @@
    "n": 2,
    "name": "Inventario y costo",
    "state": "done",
-   "note": "15.466 líneas"
+   "note": "15.573 líneas"
   },
   {
    "n": 3,

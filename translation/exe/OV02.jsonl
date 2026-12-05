@@ -5,6 +5,8 @@
 {"key": "exe/OV02#a113e8", "es": "No hay espacio suficiente en la Memory Card (PS2)\n\nen la ranura 1 de MEMORY CARD."}
 {"key": "exe/OV02#a11430", "es": "No hay espacio suficiente en la Memory Card (PS2)\n\nen la ranura 2 de MEMORY CARD."}
 {"key": "exe/OV02#a11478", "es": "No hay espacio suficiente en la Memory Card (PS2)\n\nen las ranuras 1 y 2 de MEMORY CARD."}
+{"key": "exe/OV02#a114c8", "es": "\n\n¿Quieres continuar sin guardar?\n\n{0C:802020}○{0C:808080} Botón: SÍ / {0C:202080}×{0C:808080} Botón: NO "}
+{"key": "exe/OV02#a11520", "es": "Inserta una Memory Card (PS2) con al menos\n\n165 KB libres en la ranura 1 o 2 de MEMORY CARD.\n\n\n\n{0C:202080}×{0C:808080}Botón：Cancelar"}
 {"key": "exe/OV02#a11688", "es": "Inicio de instalación"}
 {"key": "exe/OV02#a116e0", "es": "Formatear partición"}
 {"key": "exe/OV02#a116f8", "es": "Montar partición"}
@@ -17,7 +19,7 @@
 {"key": "exe/OV02#a11f88", "es": "Simula lugares en los que ya\nhas estado."}
 {"key": "exe/OV02#a11fc0", "es": "Consulta la base de datos sobre\nlos personajes y los Gnosis."}
 {"key": "exe/OV02#a12000", "es": "Lee y responde correos.\nDescarga archivos adjuntos."}
-{"key": "exe/OV02#a12268", "es": "Correo"}
+{"key": "exe/OV02#a12268", "es": "Mail"}
 {"key": "exe/OV02#a123c8", "es": "Archivo adjunto."}
 {"key": "exe/OV02#a123d8", "es": "Sin archivos adjuntos."}
 {"key": "exe/OV02#a123e8", "es": "Correo de "}
@@ -28,6 +30,8 @@
 {"key": "exe/OV02#a12470", "es": "Cancelar."}
 {"key": "exe/OV02#a12488", "es": "Elige la respuesta para "}
 {"key": "exe/OV02#a124a8", "es": "Se responderá con el correo elegido."}
+{"key": "exe/OV02#a124d0", "es": "Respuesta enviada. {1F}"}
+{"key": "exe/OV02#a124e0", "es": "Adjunto guardado. {1F}"}
 {"key": "exe/OV02#a124f8", "es": "Monto de inversión: "}
 {"key": "exe/OV02#a12510", "es": "Monto necesario: "}
 {"key": "exe/OV02#a12a88", "es": "Sí\nNo"}
@@ -38,6 +42,9 @@
 {"key": "exe/OV02#a12ac0", "es": "Leer"}
 {"key": "exe/OV02#a12ac8", "es": "Elegir"}
 {"key": "exe/OV02#a12ad0", "es": "Menú"}
+{"key": "exe/OV02#a12c10", "es": "{0C:404040}{1E}{01:3A}Aceptar    {0C:808080}{1E}{03:3A}Cancelar"}
+{"key": "exe/OV02#a12c30", "es": "{0C:404040}{1E}{01:3A}Responder  {0C:808080}{1E}{03:3A}Volver"}
+{"key": "exe/OV02#a12c50", "es": "{1E}{02:3A}Historial"}
 {"key": "exe/OV02#a12d90", "es": "Base de datos"}
 {"key": "exe/OV02#a12ea8", "es": "Cancelar."}
 {"key": "exe/OV02#a12eb0", "es": "Consulta las palabras clave que has encontrado."}
@@ -45,8 +52,11 @@
 {"key": "exe/OV02#a13008", "es": "Anular"}
 {"key": "exe/OV02#a13010", "es": "Palabras clave"}
 {"key": "exe/OV02#a13020", "es": "Gnosis"}
-{"key": "exe/OV02#a13028", "es": "Menú"}
+{"key": "exe/OV02#a13028", "es": "Menu"}
 {"key": "exe/OV02#a130f2", "es": "：Ocultar menú"}
+{"key": "exe/OV02#a13108", "es": "{1E}4：Girar"}
+{"key": "exe/OV02#a13118", "es": "{1E}5：Acercar"}
+{"key": "exe/OV02#a13128", "es": "{1E}6：Alejar"}
 {"key": "exe/OV02#a13180", "es": "Song of Nephilim"}
 {"key": "exe/OV02#a13198", "es": "Encéfalo"}
 {"key": "exe/OV02#a131a8", "es": "Nave Catedral"}

@@ -96,9 +96,9 @@ def export():
     print(f'{len(lines)} líneas -> {out}')
 
 
-def encode(es):
+def encode(es, key=None):
     import hooks
-    return hooks.encode(None, es)
+    return hooks.encode(key, es)
 
 
 def read_translation():
@@ -137,10 +137,10 @@ def pseudo(lines, skip=()):
                     n = min(n, SUBTITLE_WIDTH - len(parts[i]))     # sin pasar el renglón (TECH.md)
                 parts[i] += sample[:max(0, n)]
         es = ''.join(parts)
-        if 'max' in x and len(encode(es)) > x['max']:
+        if 'max' in x and len(encode(es, x['key'])) > x['max']:
             # no se puede mover: solo las vocales con tilde, si caben
             es = s.translate(str.maketrans('aeiou', 'áéíóú'))
-            if len(encode(es)) > x['max']:
+            if len(encode(es, x['key'])) > x['max']:
                 es = s
         out[x['key']] = es
     return out

@@ -61,7 +61,24 @@ def _euc_for(row, col):
 SPANISH = {ch: _euc_for(*rc) for ch, rc in PROP.items()}
 
 
+# códigos de la fuente en los ejecutables (exe.py): {XX} o {XX:PARÁMETROS}
+EXE_CODE = re.compile(r'\{([0-9A-F]{2})(?::([0-9A-F]+))?\}')
+
+
+def encode_coded(es, encode_text):
+    """El inverso de exe.decode_coded; encode_text se aplica solo al texto."""
+    parts = EXE_CODE.split(es)      # texto, código, parámetros, texto...
+    out = bytearray(encode_text(parts[0]))
+    for i in range(1, len(parts), 3):
+        out.append(int(parts[i], 16))
+        out += bytes.fromhex(parts[i + 1] or '')
+        out += encode_text(parts[i + 2])
+    return bytes(out)
+
+
 def encode(key, es):
+    if key and key.startswith('exe/') and EXE_CODE.search(es):
+        return encode_coded(es, lambda t: encode(None, t))      # cada código ocupa sus bytes (T-4)
     out = bytearray()
     for ch in es:
         if ch in SPANISH:

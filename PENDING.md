@@ -127,9 +127,18 @@ Lote interfaz-003, para ver en pantalla:
 
 - [ ] `exe/OV02#a123e8`, `a123f8`, `a12488`, `a13220` (se unen con un nombre), `exe/OV10` (rótulos de fase) y `exe/OV01#a4a050`, `a4a3a8`, `a49ee8`, `a4b760`-`a4b7f0` (parecen entradas sin uso, posible T-6).
 
-Extracción, problema técnico (va aparte del lote):
+Lote interfaz-005 (extracción ampliada, ya guardada en `translation/`):
 
-- [ ] `exe/OV10` (traductor y revisor, T-): cadenas de la ayuda de Xeno Card con códigos de color o icono no están en `source.jsonl` y quedarían en inglés (`a45cc0`, `a462f0`, `a471d0`, `a472e3`, `a47b38`; puede haber más). Las que siguen a un icono (`a45c43`, `a45e82`, `a46349`, `a46738`, `a4693c`, `a4723a`, `a47c20`) quedaron sin «botón»: la mitad anterior debe decirlo y no dejar espacio antes del punto. → ampliar el extractor (`tools/exe.py`) y traducir lo que salga.
+- [ ] (traductor, T-4): `4c4310` sin artículos («Inserta Memory Card (PS2) en ranura...»); `4ca4e0` «Obtienes %s.» sin los dos puntos de `4ca508`/`4ca530`; `4c80a0` « listo.».
+- [ ] (traductor, G-, E-): sin regla: tipos de ataque «De mano», «Balístico», «Dispersión», «Autoguiado»; atributos «Humano», «Mec», «Arma», «Desconocido»; *Condition/Requirements* «Requisitos»; «Desarrollo de la partida»; «despliegue»/«retirada»; «Conservar / Cambiar»; *Set* «Aceptar»; «Historial», «Girar», «Acercar», «Alejar»; «error de búsqueda»; «PAUSA».
+- [ ] `exe/OV10#a45cc0`, `a45df0` (traductor y revisor): «PLAYER 1/2» y «１P/２P TURN» en inglés, como si fueran rótulos gráficos. → confirmar en pantalla.
+- [ ] `exe/OV10#a4f330` (corrector): «Si aceptas, elige carta» se lee raro.
+- [ ] `exe/OV02#a114c8`, `OV10#a4f330`, `OV11#a0cc30`, `a0cdd0`, `a0db70` (revisor, sin regla): espacio final que el original no tiene.
+
+Lote interfaz-005, para ver en pantalla:
+
+- [ ] Frases que el juego une: `4c5ac8`/`4c5ae0` cierran con «?» y el trozo anterior no abre con «¿» (E-52); concordancia con lo insertado en `4c4278`, `4c42d0`, `4c5be0`, `4c74e0`, `4c7590`, `4c7630`, `4c80a0`, `4c8a90`, `4c96f8`, `4db128` (E-42). En `4c8a90` «XX» cambió de posición (igual que `4c8a80`): ver que el valor salga bien.
+- [ ] Ayuda de Xeno Card (`exe/OV10`): `a43ef0` con renglones de 35 a 37 columnas; `a43db8` y `a450f8` con un renglón más; alineación de `a43db8`/`a43ef0`; que el punto no tape el icono del botón (`a45bd8`, `a461d0`, `a46368`, `a468d0`, `a47160`).
 
 Lote interfaz-004, decisiones sin regla (ya guardadas en `translation/`; claves de `exe/OV10` salvo indicación):
 
