@@ -33,3 +33,16 @@ Lo que el usuario decidió, con fecha, para no volver a discutirlo. Una regla de
   - Donde el inglés y el japonés no coinciden (SCE03004:2382 y :2171, SCE03051:2065), se sigue el inglés (E-1). Lo que depende de quién dice una línea sin hablante pasa a la prueba en el juego.
 - **2026-12-04** Tamaño de los lotes: cada lote pesa como uno de Campo, unos 13.000 caracteres del original, y no 250 líneas fijas. Líneas por lote = 13.000 ÷ largo medio de la sección: Interfaz (18 caracteres) ~700, Combate (28) ~450, U.M.N. (138) ~100. El primer lote de Interfaz sirve de prueba: se comparan sus tokens y hallazgos con los de campo-021.
 - **2026-12-04** Líneas delicadas: el traductor marca para el agente de delicadas solo lo que nombra E-23 (juegos de palabras, muletillas, referencias y acertijos). Los nombres, los gritos, las líneas partidas, los cargos y los letreros se resuelven con TECH.md y GLOSSARY.md; lo que quede en duda va a PENDING.md.
+- **2026-12-04** PENDING de Campo, primera parte:
+  - Las líneas delicadas de campo-001 a campo-022 se aprueban como están.
+  - El español neutro no borra la forma de hablar de un personaje: si el original lo hace hablar raro, se marca (el infante de marina de ST0040 conserva «pa'», «usté» y «verdá») (STYLE.md, E-22).
+  - `ST2200:0268` (pista de un acertijo): «Octubre, día 28», en el orden de la clave.
+  - «ascensor», no «elevador»; `【temp】`, no `【provisional】`; «Segment Address» queda en inglés y «Archivo segm.» no cambia; *Hunter Goggle* → «Lentes de cazador» (GLOSSARY.md).
+- **2026-12-04** PENDING de Campo, segunda parte:
+  - Tratos y géneros de los personajes sin ficha: se aprueban como los dejaron los lotes de campo (siguen la versión japonesa). En general: tripulantes, soldados, técnicos y obreros tratan a Shion de usted o de tú según el japonés; dependientes, máquinas de tienda, clínica y bibliotecas, de usted; niños, vecinos informales, mirones y clientes tutean; las tripulaciones y el personal tratan de usted a Jr. («joven amo») y usan «ustedes» con el grupo. Caspase y Shion se hablan de usted. Los mensajes al examinar objetos son impersonales o en infinitivo, salvo los que ya tutean al jugador.
+  - Cambia a usted, por el japonés cortés: ST1802:0902, ST1780:0419 y 0428, ST1800:1071.
+  - Términos de los lotes de campo: se aprueban en bloque (GLOSSARY.md, «Palabras y términos de Campo»).
+  - ST0060:1382 «no hay manera»; ST0110:0620 «una nave piquete»; ST0010:0874 «recogerla». ST0070:0636 se queda como está.
+  - Se quedan también: «¡A que no me atrapas!», el genérico «un científico» (ST0040:0906), «órdenes C.R.», «mi nieto», «la hija», «Mover una nave», «¿Quién demonios eres?».
+  - El posible relleno de desarrollo queda traducido; se excluye solo si en la prueba en el juego no aparece (T-6). Los avisos «venga», «más vale» y «harto» se aceptan.
+

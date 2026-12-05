@@ -26,7 +26,7 @@ Ficha del perfilador, aprobada por el usuario [DECISIONS 2026-11-30]. Los tratos
     - Gaignun (*はじめまして、お世話になります*; mpeg2/scene/SCE03003D). Son pocas líneas.
     - Holgar (*ホルガーさん*; small/scene/ST0140).
     - El sargento Swaine (*曹長さん*; small/scene/ST0100).
-    - Caspase, el oficial médico (small/scene/ST0060:1439, ST0060:1333).
+    - Caspase, el oficial médico (small/scene/ST0060:1439, ST0060:1333), que también le habla de usted [DECISIONS 2026-12-04].
     - Los marines y los desconocidos de la Woglinde (small/scene/ST0070).
     - Los funcionarios del gobierno en un trámite formal (mpeg2/scene/SCE03029:1932).
   - **Tony: usted** [DECISIONS 2026-11-30]. En la versión de apoyo le habla con *です/ます* (small/scene/ST0620:0720, ST0620:0598; ST0510:0786, ST0510:0776), aunque él le habla en confianza.
