@@ -1,0 +1,82 @@
+XENOSAGA EPISODE I EN ESPAÑOL — versión {VERSION}
+Traducción fan al español neutro de Xenosaga Episode I: Der Wille zur Macht
+(PlayStation 2, versión USA en inglés, SLUS-20469).
+https://github.com/nox-traducciones/xenosaga-episode-i
+
+Esta es una versión de prueba: todo el texto del juego está traducido, pero
+todavía no se jugó entero con la traducción. Si algo se ve cortado, se sale de
+un recuadro o quedó en inglés, avísanos en la página del proyecto (con una
+captura, mejor).
+
+
+QUÉ ESTÁ TRADUCIDO
+------------------
+- Los diálogos y los subtítulos de las escenas.
+- El correo y la base de datos de la U.M.N.
+- Menús, ayudas y mensajes del sistema (memory card incluida).
+- Los mensajes del combate y el juego de cartas.
+
+Quedan en inglés: las voces, las imágenes con texto (como las siglas de la
+pantalla de combate y lo impreso en las cartas), los logos, la pantalla de
+título y algunos nombres.
+
+
+QUÉ NECESITAS
+-------------
+Tu propia copia de Xenosaga Episode I para PlayStation 2, versión USA
+(SLUS-20469), en una imagen .iso. Este paquete NO trae el juego: solo el parche.
+La imagen traducida ocupa unos 8 GB libres.
+
+La imagen tiene que ser exactamente esta (el instalador lo comprueba solo):
+
+  Tamaño {ORIG_SIZE} bytes
+  CRC32  {ORIG_CRC32}
+  MD5    {ORIG_MD5}
+  SHA-1  {ORIG_SHA1}
+
+Si tu copia está en otro formato (.chd, .cso, .bin/.cue), conviértela primero a
+.iso.
+
+
+CÓMO SE APLICA
+--------------
+Windows:
+  1. Abre {EXE} con doble clic.
+     (Si Windows avisa que protegió tu equipo, elige «Más información» y
+     «Ejecutar de todas formas»: el programa no está firmado.)
+  2. Arrastra tu .iso a la ventana y presiona Enter.
+  3. Al lado de tu copia aparece otra, traducida: «Xenosaga Episode I
+     (Español).iso».
+     Tu ISO original no se toca.
+
+También sirve con Delta Patcher o xdelta UI:
+  Original/Source file: tu .iso. Patch file: {PATCH}.
+  Guarda el resultado como «Xenosaga Episode I (Español).iso».
+
+Linux o macOS:
+  xdelta3 -d -s "Xenosaga Episode I.iso" {PATCH} "Xenosaga Episode I (Español).iso"
+
+Para jugar, abre «Xenosaga Episode I (Español).iso» en PCSX2.
+
+La imagen traducida tiene que dar:
+
+  Tamaño {NEW_SIZE} bytes
+  CRC32  {NEW_CRC32}
+  MD5    {NEW_MD5}
+  SHA-1  {NEW_SHA1}
+
+
+PARTIDAS GUARDADAS
+------------------
+No se probó pasar partidas entre la versión en inglés y la traducida: haz una
+copia de tu memory card antes. En PCSX2, los save states no se pasan de una
+imagen a otra; usa la memory card.
+
+
+CRÉDITOS
+--------
+Traducción y herramientas: bmvargas-751.
+Xenosaga Episode I es una obra de Monolith Soft. Esta traducción no es oficial y
+no tiene relación con Monolith Soft ni con Bandai Namco.
+
+Los cambios de cada versión están en CHANGELOG.md, en la página del proyecto.

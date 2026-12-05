@@ -65,3 +65,4 @@ Lo que el usuario decidió, con fecha, para no volver a discutirlo. Una regla de
 - **2026-12-05** *beam* pasa a «haz» («arma de haz», «Haz disperso»), en lugar de «de rayos»; *lightning* sigue «rayo». El tipo de daño *Beam* sigue «Láser», letra L, y *laser*, «láser» (GLOSSARY.md).
 - **2026-12-05** *Beam* es «Haz» y *Lightning* es «Rayo» en todo: nombres, descripciones y tipo de daño. Reemplaza lo anterior sobre «Láser», «de rayos» y «Relámpago» para estos dos. La letra del tipo *Beam* es B, como en el original (no L; la H es de Hielo). *laser* sigue «láser» y *thunder*, «trueno».
 - **2026-12-05** Decisión final: *Beam* es «Láser» en todo (nombres, descripciones y tipo de daño, letra L), igual que *laser*; *Lightning* sigue «Rayo», letra R. Reemplaza lo anterior sobre «Haz» y «de rayos».
+- **2026-12-05** Release 0.9.0 para la prueba en el juego: paquete como el de Eternal Ring y Shadow Tower Abyss (`.zip` con parche `.xdelta`, instalador para Windows y LEEME.txt).
