@@ -129,8 +129,6 @@ Lote interfaz-003, para ver en pantalla:
 
 Lote interfaz-005 (extracción ampliada, ya guardada en `translation/`):
 
-- [ ] `exe/OV02#a12268`, `a13028` (técnico, T-4): «Correo» (6 bytes) y «Menú» (5) en cadenas que el juego copia con largo fijo (caben 4); **la ISO no se puede armar** hasta resolverlo. Opciones: «Mail» y «Menu» (sin tilde), o dejar el inglés.
-- [ ] `exe/SLUS_204#4c0650` (traductor, revisor y corrector, T-4): «Save clear data?» quedó «¿Guardar final?», ambiguo; «¿Guardar datos?» cabe justo pero pierde *clear*.
 - [ ] (traductor, T-4): `4c4310` sin artículos («Inserta Memory Card (PS2) en ranura...»); `4ca4e0` «Obtienes %s.» sin los dos puntos de `4ca508`/`4ca530`; `4c80a0` « listo.».
 - [ ] (traductor, G-, E-): sin regla: tipos de ataque «De mano», «Balístico», «Dispersión», «Autoguiado»; atributos «Humano», «Mec», «Arma», «Desconocido»; *Condition/Requirements* «Requisitos»; «Desarrollo de la partida»; «despliegue»/«retirada»; «Conservar / Cambiar»; *Set* «Aceptar»; «Historial», «Girar», «Acercar», «Alejar»; «error de búsqueda»; «PAUSA».
 - [ ] `exe/OV10#a45cc0`, `a45df0` (traductor y revisor): «PLAYER 1/2» y «１P/２P TURN» en inglés, como si fueran rótulos gráficos. → confirmar en pantalla.

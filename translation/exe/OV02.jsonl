@@ -19,7 +19,7 @@
 {"key": "exe/OV02#a11f88", "es": "Simula lugares en los que ya\nhas estado."}
 {"key": "exe/OV02#a11fc0", "es": "Consulta la base de datos sobre\nlos personajes y los Gnosis."}
 {"key": "exe/OV02#a12000", "es": "Lee y responde correos.\nDescarga archivos adjuntos."}
-{"key": "exe/OV02#a12268", "es": "Correo"}
+{"key": "exe/OV02#a12268", "es": "Mail"}
 {"key": "exe/OV02#a123c8", "es": "Archivo adjunto."}
 {"key": "exe/OV02#a123d8", "es": "Sin archivos adjuntos."}
 {"key": "exe/OV02#a123e8", "es": "Correo de "}
@@ -52,7 +52,7 @@
 {"key": "exe/OV02#a13008", "es": "Anular"}
 {"key": "exe/OV02#a13010", "es": "Palabras clave"}
 {"key": "exe/OV02#a13020", "es": "Gnosis"}
-{"key": "exe/OV02#a13028", "es": "Menú"}
+{"key": "exe/OV02#a13028", "es": "Menu"}
 {"key": "exe/OV02#a130f2", "es": "：Ocultar menú"}
 {"key": "exe/OV02#a13108", "es": "{1E}4：Girar"}
 {"key": "exe/OV02#a13118", "es": "{1E}5：Acercar"}

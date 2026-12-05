@@ -3,7 +3,7 @@
 {"key": "exe/SLUS_204#362760", "es": "{0B}{0D:03}{19:03}Botón START: Quitar PAUSA{19:02}"}
 {"key": "exe/SLUS_204#36d838", "es": "Sin datos."}
 {"key": "exe/SLUS_204#4c02a8", "es": "{0B}{0D:03}Ocurrió un error de búsqueda.\n\n\n{0C:802020}○{0C:808080}Botón: Repetir\n\n{0C:208020}△{0C:808080}Botón: Saltar"}
-{"key": "exe/SLUS_204#4c0650", "es": "{0B}{19:03}{0D:00}¿Guardar final?\n\n{0C:802020}○{0B}{19:03}{0D:00} Botón: Sí\n\n{0C:202080}×{0B}{19:03}{0D:00} Botón: No"}
+{"key": "exe/SLUS_204#4c0650", "es": "{0B}{19:03}{0D:00}¿Guardar datos?\n\n{0C:802020}○{0B}{19:03}{0D:00} Botón: Sí\n\n{0C:202080}×{0B}{19:03}{0D:00} Botón: No"}
 {"key": "exe/SLUS_204#4c0698", "es": "{0B}{19:03}{0D:00}¿Seguro que quieres salir sin guardar?\n\n{0C:802020}○{0B}{19:03}{0D:00} Botón: Sí\n\n{0C:202080}×{0B}{19:03}{0D:00} Botón: No"}
 {"key": "exe/SLUS_204#4c0738", "es": "{0B}{0E:0101000000}{0D:03}{19:03}¿Quieres guardar?\n\n{0C:802020}○ {0C:808080}{19:03}Botón: Sí\n\n{0C:202080}× {0C:808080}Botón: No"}
 {"key": "exe/SLUS_204#4c3380", "es": "Objetos\nÉter\nTécnicas\nHabilidades\nPersonajes\nA.G.W.S.\nFormación\nU.M.N.\nOpciones"}
