@@ -93,6 +93,7 @@ Aquí no se agrega ninguna regla sin fuente.
 - **E-30** *Tú* por defecto; *usted* solo si la ficha del personaje lo dice. El trato depende de con quién habla, y se mantiene igual entre dos personajes durante todo el juego. [THL]
 - **E-31** Los honoríficos japoneses (*-san*, *-sama*, *-kun*, *-chan*, *-sensei*, *-senpai*, *-dono*) no se conservan, aunque los traiga el original o la versión en inglés: el respeto pasa al trato (E-30), a un tratamiento en español (*señor*, *señorita*) o al nombre solo, según la ficha. Apoyarse en el japonés no es japonizar la traducción. [THL] (`loc.py check`: `honorifico`)
 - **E-32** U.M.N.: usted en los textos de empresas, inversiones, publicidad y avisos de I+D y de Vector (también los de «FNM»); tú entre conocidos de Shion y en los tutoriales; la base de datos va en tercera persona y, donde habla al lector, lo tutea [DECISIONS 2026-12-05].
+- **E-33** Interfaz (`exe/`, `endou/` y demás menús): las ayudas, las descripciones de menú y los mensajes tutean en imperativo; las opciones y los rótulos van en infinitivo; las descripciones de efectos, en tercera persona [DECISIONS 2026-12-05].
 
 ## Género
 
@@ -118,6 +119,7 @@ Aquí no se agrega ninguna regla sin fuente.
 - **E-57** Porcentajes sin espacio: `50%`. [THL]
 - **E-58** Comillas donde el original las usa para una cita. El punto final va fuera de las comillas; `?`, `!` y `...` van dentro si son de lo citado. Qué comillas se usan depende de la fuente del juego (TECH.md, T-5). [THL]
 - **E-59** Lugares y términos comunes del juego van en minúscula a media frase. Llevan mayúscula al inicio de la oración, en las etiquetas de menú y mapa, y en los nombres propios. [THL]
+- **E-65** Nombres de carta: mayúscula solo en la primera palabra y en los nombres propios («Cráneo de dragón», «Crucero de la Federación») [DECISIONS 2026-12-05].
 - **E-62** Separador decimal: coma («daño x2,5», «1,7 billones» por *1.7 trillion*, «0,1%») [DECISIONS 2026-12-01]. [IVA]
 - **E-64** Miles: punto desde 4 cifras («5.000», «16.000 kilómetros»). No llevan separador los años («4767»), los códigos, las frecuencias ni los números de serie («Núm. 0097») [DECISIONS 2026-12-01].
 - **E-63** Medidas en sistema métrico, aproximadas como el original («three feet» → «unos 90 centímetros»). [IVA]

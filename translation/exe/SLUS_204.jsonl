@@ -145,7 +145,7 @@
 {"key": "exe/SLUS_204#4c6bf0", "es": "/Hombro izq."}
 {"key": "exe/SLUS_204#4c6c00", "es": "/Hombro der."}
 {"key": "exe/SLUS_204#4c6c30", "es": "Elige un A.G.W.S."}
-{"key": "exe/SLUS_204#4c6c48", "es": "Ver armas y accesorios de A.G.W.S."}
+{"key": "exe/SLUS_204#4c6c48", "es": "Consulta armas y accesorios de A.G.W.S."}
 {"key": "exe/SLUS_204#4c6c78", "es": "Asigna pilotos a los A.G.W.S."}
 {"key": "exe/SLUS_204#4c6c98", "es": "Quita las armas y los accesorios actuales."}
 {"key": "exe/SLUS_204#4c6cc8", "es": "Equipa armas y accesorios."}
@@ -267,12 +267,12 @@
 {"key": "exe/SLUS_204#4c9228", "es": "Completo"}
 {"key": "exe/SLUS_204#4c9328", "es": "Opciones"}
 {"key": "exe/SLUS_204#4c9338", "es": "Configura todo el sonido del juego en estéreo o mono. \nPredeterminado: Estéreo"}
-{"key": "exe/SLUS_204#4c9380", "es": "Recordar la posición del cursor.\nPredeterminado: Activado"}
+{"key": "exe/SLUS_204#4c9380", "es": "Recuerda la posición del cursor.\nPredeterminado: Activado"}
 {"key": "exe/SLUS_204#4c93a8", "es": "Activa o desactiva la vibración.\nPredeterminado: Activado"}
 {"key": "exe/SLUS_204#4c93d0", "es": "Activa o desactiva el radar.\nPredeterminado: Activado"}
 {"key": "exe/SLUS_204#4c93f8", "es": "Ajusta la posición de la imagen del juego en el televisor."}
 {"key": "exe/SLUS_204#4c9428", "es": "Elige la ubicación de los datos.\nActivado: disco duro\nDesactivado: DVD-ROM"}
-{"key": "exe/SLUS_204#4c9460", "es": "Volver a la configuración predeterminada."}
+{"key": "exe/SLUS_204#4c9460", "es": "Vuelve a la configuración predeterminada."}
 {"key": "exe/SLUS_204#4c94a0", "es": "Ajustes de pantalla"}
 {"key": "exe/SLUS_204#4c94b8", "es": "Radar en pantalla"}
 {"key": "exe/SLUS_204#4c94c8", "es": "Vibración"}

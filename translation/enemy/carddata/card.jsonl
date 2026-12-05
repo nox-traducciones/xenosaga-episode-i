@@ -90,7 +90,7 @@
 {"key": "enemy/carddata/card#044.efecto", "es": "La regla de una carta por turno no se aplica a esta carta. Solo M puede equipar esta carta. Las cartas equipadas reciben -1 de daño de los ataques normales durante la fase de batalla."}
 {"key": "enemy/carddata/card#045.nombre", "es": "Aird"}
 {"key": "enemy/carddata/card#045.efecto", "es": "La regla de una carta por turno no se aplica a esta carta. Solo M puede equipar esta carta. Ataca directamente al mazo. Esta carta ataca una fase de batalla sí y otra no."}
-{"key": "enemy/carddata/card#046.nombre", "es": "Láser"}
+{"key": "enemy/carddata/card#046.nombre", "es": "Rayo"}
 {"key": "enemy/carddata/card#046.efecto", "es": "La regla de una carta por turno no se aplica a esta carta. Solo M puede equipar esta carta. Esta carta ataca una fase de batalla sí y otra no. Tras un uso, esta carta se descarta."}
 {"key": "enemy/carddata/card#047.nombre", "es": "Traje de combate"}
 {"key": "enemy/carddata/card#047.efecto", "es": "La regla de una carta por turno no se aplica a esta carta. Solo H y R pueden equipar esta carta. Las cartas equipadas reciben -1 de daño de los ataques normales durante la fase de batalla."}
@@ -102,7 +102,7 @@
 {"key": "enemy/carddata/card#050.efecto", "es": "La regla de una carta por turno no se aplica a esta carta. Solo H y R pueden equipar esta carta."}
 {"key": "enemy/carddata/card#051.nombre", "es": "Cohete"}
 {"key": "enemy/carddata/card#051.efecto", "es": "La regla de una carta por turno no se aplica a esta carta. Solo H y R pueden equipar esta carta."}
-{"key": "enemy/carddata/card#052.nombre", "es": "Tercer Armamento"}
+{"key": "enemy/carddata/card#052.nombre", "es": "Tercer armamento"}
 {"key": "enemy/carddata/card#052.efecto", "es": "Exclusiva para Nv. 10 KOS-MOS. Esta carta solo puede\njugarse cuando KOS-MOS y Shion están en el campo de batalla. Esta carta ataca una fase de batalla sí y otra no."}
 {"key": "enemy/carddata/card#053.nombre", "es": "Anteojos"}
 {"key": "enemy/carddata/card#053.efecto", "es": "Solo H y R pueden equipar esta carta. Convierte el ataque en dispersión. Tras un uso, esta carta se descarta."}
@@ -154,7 +154,7 @@
 {"key": "enemy/carddata/card#076.efecto", "es": "Descarta dos H y juega esta carta en su lugar. Cuando esta carta ataca, todas las cartas de batalla del campo enemigo reciben 1 de daño. Solo puede haber una de estas cartas en el campo."}
 {"key": "enemy/carddata/card#077.nombre", "es": "Unicornio"}
 {"key": "enemy/carddata/card#077.efecto", "es": "Descarta una H y juega esta carta en su lugar. Cuando esta carta está en el campo de batalla, recupera 3 HP durante la fase de ajuste."}
-{"key": "enemy/carddata/card#078.nombre", "es": "Nave Santuario"}
+{"key": "enemy/carddata/card#078.nombre", "es": "Nave santuario"}
 {"key": "enemy/carddata/card#078.efecto", "es": "Destruye todas las cartas de batalla del campo y juega esta carta en su lugar. Si esta carta está en el campo de batalla durante la fase de robo, su jugador roba dos cartas de las Pérdidas en lugar del mazo."}
 {"key": "enemy/carddata/card#079.nombre", "es": "Kirschwasser"}
 {"key": "enemy/carddata/card#079.efecto", "es": "Si esta carta está en el campo de batalla junto con Albedo o MOMO, esas cartas obtienen ATK+1 durante la fase de batalla."}
@@ -194,7 +194,7 @@
 {"key": "enemy/carddata/card#096.efecto", "es": "Destruye una carta de situación."}
 {"key": "enemy/carddata/card#097.nombre", "es": "Premonición"}
 {"key": "enemy/carddata/card#097.efecto", "es": "Destruye una carta con marca E."}
-{"key": "enemy/carddata/card#098.nombre", "es": "Cráneo de Dragón"}
+{"key": "enemy/carddata/card#098.nombre", "es": "Cráneo de dragón"}
 {"key": "enemy/carddata/card#098.efecto", "es": "Destruye una carta G derribada."}
 {"key": "enemy/carddata/card#099.nombre", "es": "Orden de expulsión"}
 {"key": "enemy/carddata/card#099.efecto", "es": "Destruye una carta de batalla H enemiga con marca E."}

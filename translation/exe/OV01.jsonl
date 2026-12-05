@@ -13,7 +13,7 @@
 {"key": "exe/OV01#a46920", "es": "Perf."}
 {"key": "exe/OV01#a46928", "es": "Cort."}
 {"key": "exe/OV01#a46930", "es": "Golpe"}
-{"key": "exe/OV01#a46938", "es": "Láser"}
+{"key": "exe/OV01#a46938", "es": "Rayo"}
 {"key": "exe/OV01#a46940", "es": "Esp."}
 {"key": "exe/OV01#a46948", "es": "Rayo"}
 {"key": "exe/OV01#a46950", "es": "Fuego"}
@@ -68,13 +68,13 @@
 {"key": "exe/OV01#a47120", "es": "Uno mismo/1 vez por combate\nUsa el poder del viento estelar para transformarse"}
 {"key": "exe/OV01#a47158", "es": "Viento Estelar"}
 {"key": "exe/OV01#a47168", "es": "Un enemigo\nReduce 50% la acción de enemigos M"}
-{"key": "exe/OV01#a47190", "es": "Láser chatarra"}
+{"key": "exe/OV01#a47190", "es": "Rayo chatarra"}
 {"key": "exe/OV01#a471a0", "es": "Un aliado\nRevivir + recuperación de HP/Baja"}
 {"key": "exe/OV01#a471c8", "es": "Refinar"}
 {"key": "exe/OV01#a471d0", "es": "Uno mismo\nUn regalo del cielo"}
 {"key": "exe/OV01#a471e8", "es": "Plegaria"}
 {"key": "exe/OV01#a471f0", "es": "Un enemigo\nDuerme a los pilotos de enemigos M"}
-{"key": "exe/OV01#a47218", "es": "Láser oveja"}
+{"key": "exe/OV01#a47218", "es": "Rayo oveja"}
 {"key": "exe/OV01#a47228", "es": "Un enemigo\nAtq. etérico No elemental"}
 {"key": "exe/OV01#a47250", "es": "Estrella milagrosa"}
 {"key": "exe/OV01#a47260", "es": "Un enemigo o aliado\nRecuperación de HP/Media"}
@@ -105,7 +105,7 @@
 {"key": "exe/OV01#a47540", "es": "Éter DES Fa"}
 {"key": "exe/OV01#a47550", "es": "Todos los enemigos/Hielo\nAtq. etérico de Hielo"}
 {"key": "exe/OV01#a47570", "es": "Éter DES Ra"}
-{"key": "exe/OV01#a47580", "es": "Todos los enemigos/Láser/1 vez por combate\nArma láser satelital"}
+{"key": "exe/OV01#a47580", "es": "Todos los enemigos/Láser/1 vez por combate\nArma de rayos satelital"}
 {"key": "exe/OV01#a475b8", "es": "Satélite"}
 {"key": "exe/OV01#a475c8", "es": "Uno mismo\nDaño y costo de Atq. etérico x2"}
 {"key": "exe/OV01#a475f0", "es": "Límite etérico"}
@@ -125,7 +125,7 @@
 {"key": "exe/OV01#a477c8", "es": "Dominion Tank"}
 {"key": "exe/OV01#a477e0", "es": "Todos los enemigos/Corte/1 vez por combate\nAtaque de trompo gigante"}
 {"key": "exe/OV01#a47818", "es": "Throni Blade"}
-{"key": "exe/OV01#a47828", "es": "Todos los enemigos/Láser/1 vez por combate\nAtaque de láser disperso"}
+{"key": "exe/OV01#a47828", "es": "Todos los enemigos/Láser/1 vez por combate\nAtaque de rayo disperso"}
 {"key": "exe/OV01#a47860", "es": "Seraphim Bird"}
 {"key": "exe/OV01#a47870", "es": "Un enemigo/A veces «KO instantáneo»\nRoba objetos"}
 {"key": "exe/OV01#a478a0", "es": "Beso de la reina"}
@@ -345,7 +345,7 @@
 {"key": "exe/OV01#a49260", "es": "Evita «Golpe crítico»"}
 {"key": "exe/OV01#a49278", "es": "Anti-CRÍT."}
 {"key": "exe/OV01#a49288", "es": "Reduce 25% el daño de tipo L"}
-{"key": "exe/OV01#a492a8", "es": "Blindaje antiláser"}
+{"key": "exe/OV01#a492a8", "es": "Blindaje antirrayos"}
 {"key": "exe/OV01#a492b8", "es": "Reduce 25% el daño de tipo R"}
 {"key": "exe/OV01#a492d8", "es": "Blindaje antirrayo"}
 {"key": "exe/OV01#a492f0", "es": "Reduce 25% el daño de tipo H"}
@@ -562,25 +562,25 @@
 {"key": "exe/OV01#a4a898", "es": "Todos/Aire/S\nLanzador ECM fabricado por Vector"}
 {"key": "exe/OV01#a4a8d0", "es": "Uno/Línea/S\nLanzador ECM fabricado por Vector"}
 {"key": "exe/OV01#a4a908", "es": "Todos/Aire/Láser EA250%\nAntenas del Ejército de la Federación"}
-{"key": "exe/OV01#a4a948", "es": "Uno/Línea/Láser EA600%\nCañón láser grande del Ejército de la Federación"}
+{"key": "exe/OV01#a4a948", "es": "Uno/Línea/Láser EA600%\nCañón de rayos grande del Ejército de la Federación"}
 {"key": "exe/OV01#a4a990", "es": "Defensa\nEscudo fabricado por Vector"}
 {"key": "exe/OV01#a4a9c0", "es": "Defensa\nEscudo del Ejército de la Federación"}
-{"key": "exe/OV01#a4a9e8", "es": "Uno/Aire/Láser EA130%/Defensa\nRifle láser con escudo del Ejército de la Federación"}
+{"key": "exe/OV01#a4a9e8", "es": "Uno/Aire/Láser EA130%/Defensa\nRifle de rayos con escudo del Ejército de la Federación"}
 {"key": "exe/OV01#a4aa38", "es": "Todos/Aire/Golpe\nLanzamisiles grande del Ejército de la Federación"}
 {"key": "exe/OV01#a4aa70", "es": "Uno/Línea/Perforación\nCañón largo del Ejército de la Federación"}
-{"key": "exe/OV01#a4aaa8", "es": "Todos/Aire/Láser EA130%\nLanzaláser de haz ancho fabricado por Vector"}
+{"key": "exe/OV01#a4aaa8", "es": "Todos/Aire/Láser EA130%\nLanzarrayos de haz ancho fabricado por Vector"}
 {"key": "exe/OV01#a4ab00", "es": "Enemigos y todos los aliados/Aire/S\nCaja de señuelos fabricada por Vector"}
-{"key": "exe/OV01#a4ab48", "es": "Uno/Línea/Láser EA200%\nLanzaláser del Ejército de la Federación"}
+{"key": "exe/OV01#a4ab48", "es": "Uno/Línea/Láser EA200%\nLanzarrayos del Ejército de la Federación"}
 {"key": "exe/OV01#a4ab90", "es": "Todos/Aire/Golpe\nLanzamisiles de mano del Ejército de la Federación"}
 {"key": "exe/OV01#a4abd0", "es": "Uno/Línea/Perforación/W-ACT\nAmetralladora Gatling del Ejército de la Federación"}
 {"key": "exe/OV01#a4ac10", "es": "Uno/Línea/Fuego/W-ACT\nLanzagranadas del Ejército de la Federación"}
 {"key": "exe/OV01#a4ac50", "es": "Uno/Línea/Fuego EA150%/W-ACT\nLanzallamas del Ejército de la Federación"}
 {"key": "exe/OV01#a4ac98", "es": "Uno/Cerca/Perforación\nRompebúnkeres del Ejército de la Federación"}
 {"key": "exe/OV01#a4acd8", "es": "Uno/Cerca/Corte/W-ACT\nBrazo lanza fabricado por Vector"}
-{"key": "exe/OV01#a4ad20", "es": "Uno/Cerca/Corte/Láser/W-ACT\nEspada láser del Ejército de la Federación"}
-{"key": "exe/OV01#a4ad60", "es": "Uno/Línea/Láser EA185%/W-ACT\nBrazo láser fabricado por Vector"}
-{"key": "exe/OV01#a4ada8", "es": "Uno/Línea/Láser EA300%\nRifle láser largo fabricado por Vector"}
-{"key": "exe/OV01#a4adf0", "es": "Uno/Línea/Láser EA120%/W-ACT\nRifle láser fabricado por Vector"}
+{"key": "exe/OV01#a4ad20", "es": "Uno/Cerca/Corte/Láser/W-ACT\nEspada de rayos del Ejército de la Federación"}
+{"key": "exe/OV01#a4ad60", "es": "Uno/Línea/Láser EA185%/W-ACT\nBrazo de rayos fabricado por Vector"}
+{"key": "exe/OV01#a4ada8", "es": "Uno/Línea/Láser EA300%\nRifle de rayos largo fabricado por Vector"}
+{"key": "exe/OV01#a4adf0", "es": "Uno/Línea/Láser EA120%/W-ACT\nRifle de rayos fabricado por Vector"}
 {"key": "exe/OV01#a4ae38", "es": "Uno/Línea/Perforación/W-ACT\nRifle del Ejército de la Federación"}
 {"key": "exe/OV01#a4ae70", "es": "Uno/Línea/Perforación/W-ACT\nSubfusil fabricado por Vector"}
 {"key": "exe/OV01#a4aeb8", "es": "Uno/Línea/Perforación/W-ACT\nSubfusil del Ejército de la Federación"}
@@ -598,7 +598,7 @@
 {"key": "exe/OV01#a4b1e8", "es": "Jr.: Pistola antigua digna de ser una reliquia"}
 {"key": "exe/OV01#a4b218", "es": "Jr.: Pistola estándar de Rook Co."}
 {"key": "exe/OV01#a4b240", "es": "Todos/Línea/Golpe\nLanzamisiles de Ziggy"}
-{"key": "exe/OV01#a4b270", "es": "Todos/Línea/Láser EA135%\nLanzaláser de Ziggy"}
+{"key": "exe/OV01#a4b270", "es": "Todos/Línea/Láser EA135%\nLanzarrayos de Ziggy"}
 {"key": "exe/OV01#a4b2d0", "es": "Vara pingüino"}
 {"key": "exe/OV01#a4b320", "es": "Vara dragón"}
 {"key": "exe/OV01#a4b368", "es": "Vara santa"}
@@ -609,7 +609,7 @@
 {"key": "exe/OV01#a4b4b8", "es": "Vara de combate"}
 {"key": "exe/OV01#a4b4c8", "es": "Todos/Línea/No elemental EA300%\nGuadaña que emite un campo de Éter"}
 {"key": "exe/OV01#a4b510", "es": "Uno/Línea/Perforación\nCañón de riel corto"}
-{"key": "exe/OV01#a4b548", "es": "Uno/Línea/Láser EA120%\nCráneo de Dragón"}
+{"key": "exe/OV01#a4b548", "es": "Uno/Línea/Láser EA120%\nCráneo de dragón"}
 {"key": "exe/OV01#a4b580", "es": "Todos/Aire/Golpe\nLanzamisiles de brazo"}
 {"key": "exe/OV01#a4b5b0", "es": "Uno/Línea/Perforación\nAmetralladora Gatling triple"}
 {"key": "exe/OV01#a4b620", "es": "Guantes agujereados"}
@@ -716,7 +716,7 @@
 {"key": "exe/OV01#a4c718", "es": "Preludio de batalla"}
 {"key": "exe/OV01#a4c730", "es": "Un enemigo/Línea   Solo transformada\nRoba objetos raros"}
 {"key": "exe/OV01#a4c778", "es": "Lanzamagia"}
-{"key": "exe/OV01#a4c788", "es": "Un enemigo/Línea/Láser   Solo transformada\nLáser MOMO"}
+{"key": "exe/OV01#a4c788", "es": "Un enemigo/Línea/Láser   Solo transformada\nRayo MOMO"}
 {"key": "exe/OV01#a4c7d0", "es": "Beso de MOMO"}
 {"key": "exe/OV01#a4c7e0", "es": "Un enemigo/Cerca/Golpe\nConvierte en objetos a los enemigos tipo G que derrota"}
 {"key": "exe/OV01#a4c828", "es": "Cetro Oscuro"}
@@ -744,9 +744,9 @@
 {"key": "exe/OV01#a4cb28", "es": "Puño relámpago"}
 {"key": "exe/OV01#a4cb38", "es": "Un enemigo/Cerca/Golpe/Fuego\nCien patadas de fuego"}
 {"key": "exe/OV01#a4cb68", "es": "Ciberpatada"}
-{"key": "exe/OV01#a4cb78", "es": "Todos los enemigos/Aire/Láser\nLluvia de láseres"}
+{"key": "exe/OV01#a4cb78", "es": "Todos los enemigos/Aire/Láser\nLluvia de rayos"}
 {"key": "exe/OV01#a4cba0", "es": "Lluvia de cuchillas"}
-{"key": "exe/OV01#a4cbb0", "es": "Un enemigo/Cerca/Corte/Láser\nRebana con una hoja láser"}
+{"key": "exe/OV01#a4cbb0", "es": "Un enemigo/Cerca/Corte/Láser\nRebana con una hoja de rayos"}
 {"key": "exe/OV01#a4cbe8", "es": "Hoja lunar"}
 {"key": "exe/OV01#a4cbf8", "es": "Un enemigo/Cerca/Golpe/S\n«Lentitud» contra tipos B y G"}
 {"key": "exe/OV01#a4cc30", "es": "Pozo gravitatorio"}
@@ -765,7 +765,7 @@
 {"key": "exe/OV01#a4ce38", "es": "Un enemigo/Línea/S\nVarios estados en tipos B, G y M"}
 {"key": "exe/OV01#a4ce90", "es": "Todos los enemigos/Línea/Láser\nArma de rayos abdominal de dispersión"}
 {"key": "exe/OV01#a4ced8", "es": "Un enemigo/Cerca/Perforación\nAtaca con un brazo taladro"}
-{"key": "exe/OV01#a4cf18", "es": "Un enemigo/Línea/Láser\nAtaca con un brazo láser"}
+{"key": "exe/OV01#a4cf18", "es": "Un enemigo/Línea/Láser\nAtaca con un brazo de rayos"}
 {"key": "exe/OV01#a4cf58", "es": "Un enemigo/Cerca/Corte\nAtaca con un brazo espada"}
 {"key": "exe/OV01#a4cf98", "es": "Un enemigo/Cerca/Perforación/Espíritu\nSolo disponible si un aliado queda KO"}
 {"key": "exe/OV01#a4cfd8", "es": "Lanza divina"}
