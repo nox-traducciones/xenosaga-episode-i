@@ -72,8 +72,6 @@ Lote u-m-n-002, líneas delicadas (solución provisional, ya guardada en `transl
 
 Lote u-m-n-002, decisiones del traductor sin regla (ya guardadas en `translation/`):
 
-- [ ] `sed/umn/0010`, `0012`, `0017` a `0020`, `0025` (traductor, E-): tratos. De usted: publicidad firmada desde una empresa (aunque informal), correos de inversiones y el aviso de la Primera División de I+D. `0024#010` a `#018`: de tú. → confirmar.
-- [ ] `sed/umn/0012` y otros (traductor, G-): «anomalías de estado», «insumos médicos», «medicamento para recuperar la salud», «fuerza mental», «empresa conjunta», «Aviso de inversión», «Dividendo», «Monto de inversión», «Grupo Comercial del U.M.N.» (el original dice *Group* solo en `0019#020`), «Centro de atención al cliente», «Dämmerung DRL (laboratorio de investigación de fármacos)», «Nueva Sendai», «botón Triángulo», «placa del EVS», «★ Complemento», «acelerador de partículas», «arma láser», «robots multiuso», «Prêt-à-porter». → aprobar y pasar al glosario.
 - [ ] `sed/umn/0011#002` (traductor): «Here's a Sprinkle» → «Aquí tienes un Sprinkle». Si juega con el sentido común de *sprinkle*, se pierde.
 
 Lote u-m-n-002, para ver en pantalla:
@@ -88,8 +86,6 @@ Lote u-m-n-003, líneas delicadas (solución provisional, ya guardada en `transl
 
 Lote u-m-n-003, decisiones del traductor sin regla (ya guardadas en `translation/`):
 
-- [ ] `sed/umn/0025` a `0048` (traductor, E-): tratos. De usted: correos de inversiones y dividendos (`0025`, `0034`, `0038`-`0040`, `0045`-`0047`), avisos de Vector N.S.S. (`0029`), informe de la IA (`0030#022`), publicidad (`0042`) y avisos de I+D (`0043`, `0044`, `0048`). Las respuestas del remitente van en primera persona, con asuntos en futuro (`0026`-`0028`, `0035`-`0037`). → confirmar.
-- [ ] `sed/umn/0029`-`0048` (traductor y revisor, G-): términos sin glosario. «IA Extraordinaria», «satélite generador de energía» (en la tabla, «Satélite gen. de energía LS13»), *Site* → «Zona» en el rótulo, «impulsores de masa», «naves Battle Free Gate», «acorazados espaciales», «concentrador del muelle», «placa EC», «Artículos de la Federación Galáctica», «planeta gaseoso Zol», «carguero (espacial)», «guardián», *I.T.* → «TI», «Grupo de Investigación de Computación Dispersa» (¿o «distribuida»?), «Universidad Dobson», «middleware», «mainframe», «OEM», «matriz» (*array*), «A quien corresponda:», «Permiso para usar Técnica», «Feria Encephareaks», «Nuevo mapa añadido»; quedan en inglés «Chemical Union Distribution Center», «R・DRILL» y «F・BSHOT». → aprobar y pasar al glosario.
 - [ ] `sed/umn/0038#012` (revisor): *munitions appropriations* es ambiguo («partidas de armamento destinadas al acelerador» o destinar el acelerador a uso armamentístico). → confirmar la lectura.
 
 Lote u-m-n-003, para ver en pantalla:
@@ -124,13 +120,7 @@ Lote u-m-n-004, líneas delicadas (solución provisional, ya guardada en `transl
 
 Lote u-m-n-004, decisiones del traductor sin regla (ya guardadas en `translation/`):
 
-- [ ] De usted: remitentes de `0049`, `0053`–`0055`, `0057`–`0060`, `0066`, `0069`–`0074`; remitente «FNM» en `0068` y `0077` (el más dudoso, sin precedente).
-- [ ] De tú: remitente de `0061` y `0067`, respuestas de `0063` (y copias), `0071` (según DECISIONS) y remitente de `0076`. `0056` no se dirige a nadie; `0075#010` saluda en plural.
 - [ ] Género marcado sin ficha ni apoyo: `0061#010`, `0067#012`, `0068#022`.
-- [ ] Términos de tecnología: «IA mejorada», «AG coevolutivo», «doble de IA», «nanomáquina interna», «biofiltración», «nanoensamblador», «nanorreactor», «biorreactor», «nanoterapia», «mainframe».
-- [ ] Armas e inversión: «subarma», «rayo sensor», «armas de rayos» (en `0044` quedó «arma láser»: unificar), «empaquetado de partículas con carga eléctrica», «planta satelital», «Inversión: manufactura».
-- [ ] Nombres y rótulos: «Alianza Abierta de la U.M.N.», «Rebelión de Panspelmia», «Centro de Control», «Monto del dividendo», «Información extra sobre el…», «Tarea / Pista / Respuestas posibles», «Juego de disparos aéreos en 3D», «Complemento descifrador» (`0061#040`).
-- [ ] Sin traducir: F・SCYTHE, F・RSHOT, F・BSHOT y las demás técnicas, «shatteredskies», nombres de empresas.
 - [ ] `0048#012`: el original dice «Industies»; se escribió «Industries».
 
 Lote u-m-n-004, para ver en pantalla:
@@ -151,14 +141,6 @@ Lote u-m-n-005, líneas delicadas (solución provisional, ya guardada en `transl
 
 Lote u-m-n-005, decisiones del traductor sin regla (ya guardadas en `translation/`):
 
-- [ ] Trato: `0077` de usted, como el resto del correo; tutoriales `0078`–`0080` de tú; base de datos `9000`–`9120` en tercera persona (`9093#005` se dirige al lector de tú).
-- [ ] Equipo: «posición de equipo», «casilla», «subarma», «Armadura / Casco / Auxiliar», «casco» (*headgear*), «pile bunkers», «Puntos de Ataque», «un turno sí y otro no», «※ Nota», «※ Aclaración»; comandos «Equipar» y «Piloto».
-- [ ] Sin traducir: TECH, SPEED, WAIT, LW, HI, DPOW, R ARM y demás rótulos de posición; «Kindling»; palabras extranjeras que el original explica (`9063#009`, `9112#009` y otras).
-- [ ] Fichas de la base de datos: «NACIMIENTO / EDAD / se desconoce»; títulos con mayúscula inicial.
-- [ ] Mundo: «unidad central madre», «estado autónomo», «dominio imaginario», «columna / tecnología de transferencia», «Generador de Transmisión», «warp», «warp-in», «warp-out», «Terminal Auto-Tech».
-- [ ] Instituciones y cargos: «Quinta Jerusalén», «Carta Federal de Emergencia», «Ley de Poderes de Emergencia de la Federación», «Subcomité de Encuentros Cercanos», «Comando de Operaciones Especiales», «Infantería de Marina», «contraalmirante», «jefe / subjefe de ingeniería», «director del Comité Ejecutivo».
-- [ ] Entradas: «Sujeción», «Partición de celdas», «Protocolo ficticio», «Protección de doble fase», «Aproximación directa», «Interenlace», «Difusión de la identidad», «Código de anulación de emergencia», «Variante del Reciclaje de Vida», «Meca», «Instalado de fábrica».
-- [ ] Obras: «La Eva futura», «El maravilloso mago de Oz», «Psicología y alquimia».
 - [ ] `9101#009`: «Gaignun Sr.» puede leerse como «señor». `9077#011`: errata del original en un nombre, escrita corregida.
 
 Lote u-m-n-005, dudas del revisor y del corrector (sin hallazgo):
@@ -187,12 +169,7 @@ Lote u-m-n-006, líneas delicadas (solución provisional, ya guardada en `transl
 
 Lote u-m-n-006, decisiones del traductor sin regla (ya guardadas en `translation/`):
 
-- [ ] Trato: base de datos en tercera persona; la primera persona del plural del original se mantiene.
 - [ ] Títulos con mayúscula inicial, salvo los que empiezan con «...» y `9151#001` y `9152#001` (palabras en francés): decidir si estas la llevan.
-- [ ] Tecnología: «generadores de transferencia», «cañón de transferencia de fase», «cartucho PT», «masa de transferencia de fase», «fase espacial», «desplazamiento de fase espacial», «escala de Planck», «espacio real», «torpedo de fotones», «Área MT», «ceguera al movimiento», «Mapeo de Penfield», «Nanomáquina», «Nanoterapia», «objetos de recuperación», «habilidades de Éter», «puños de combate», «bastones eléctricos».
-- [ ] Instituciones: «Centro de Investigación de Ciencias Cerebrales Mizrahi», «Instituto Yuriev», «Grupo Hyams», «División de Estrategia de la Fundación Kukai», «departamento de salud de la Federación», «Centro de reacondicionamiento de la personalidad», «procedimiento de corrección de la personalidad».
-- [ ] Rótulos: «Hombre de la capa escarlata», «Marca en la frente», «Servicio conmemorativo», «Aviso de finalización del proceso de clonación», «carguero de pasajeros», «comerciante de chatarra».
-- [ ] Siglas en inglés con la expansión traducida entre paréntesis (`9123#005`, `9138#005`, `9141#005`, `9157#005`).
 - [ ] Género marcado por el original, en femenino: `9136` y `9153#007`.
 
 Lote u-m-n-006, dudas del traductor, el revisor y el corrector (sin hallazgo):
@@ -219,10 +196,6 @@ Lote u-m-n-007, líneas delicadas (solución provisional, ya guardada en `transl
 
 Lote u-m-n-007, decisiones del traductor sin regla (ya guardadas en `translation/`):
 
-- [ ] Títulos: «Reparaciones de posguerra», «Fenómenos potenciales», «Cargador mecánico», «Espolón», «Sala del reactor», «Modo real», «Reciclador», «Recarga», «Equipo secundario», «Señal de rastreo S.M.S.», «Laboratorio de simulación táctica», «Sistema de transferencia», «Onda de transferencia», «Superhumanos», «Hilbert de rango ultraamplio», «Cabalgar la ola», «Blanqueamiento», «Variante», «Campo V4».
-- [ ] Instituciones: «Agencia de Administración de la U.M.N.», «Instituto de Neurociencia Mizrahi» (cotejar con «Centro de Investigación de Ciencias Cerebrales Mizrahi» de u-m-n-006), «Departamento de diseño de flotas», «Tercera División de I+D», «Laboratorio de Investigación de Tecnología de Combate», «Oficina de Policía de la Federación», «Ministerio de Energía de la Federación», «Cuerpo de Infantería de Marina».
-- [ ] Tecnología: «portal de transporte» (distinto de «portal de transferencia»), «drones remotos», «hangar de popa», «no localidad», «warps espaciales», «FTL», «UA».
-- [ ] Siglas con la expansión traducida entre paréntesis (`9189#005`, `9214#005`, `9215#005`, `9216#005`; este último da aviso de `largo`). En `9210#005` queda sin traducir.
 - [ ] «Rios» como lo escribe el original, aunque el glosario trae «RIOS».
 
 Lote u-m-n-007, dudas del traductor, el revisor y el corrector (sin hallazgo):
@@ -246,10 +219,7 @@ Lote u-m-n-008, líneas delicadas (solución provisional, ya guardada en `transl
 
 Lote u-m-n-008, decisiones del traductor sin regla (ya guardadas en `translation/`):
 
-- [ ] Tratos: Ukun y Shion se tutean (Ukun no tiene ficha); la base de datos va en tercera persona y `9237#007` tutea al lector.
 - [ ] Ukun no tiene ficha en `characters/`: faltan su género y su voz.
-- [ ] Rótulos: «Unidad de observación serie １００», «Realian serie １００», «Nivel ４００ del programa», «División １１７ de Infantería de Marina», «Flota de Operaciones Especiales ４７４»; los títulos conservan los dígitos de ancho completo.
-- [ ] Términos: «sistema serie 100», «Libro del Esplendor», «supersoldado», «adicción al DME», «Porter de ID», «IA tipo agente», «Máquina de inferencia», «modo furtivo», «front-end», «ruta falsa», «red en bucle», «salto cuántico», «nanomáquina letal», «multimatriz», «correo publicitario», «Instituto Tecnológico de Antwerpen».
 
 Lote u-m-n-008, dudas del traductor, el revisor y el corrector (sin hallazgo):
 

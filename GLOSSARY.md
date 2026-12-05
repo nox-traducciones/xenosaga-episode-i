@@ -1058,3 +1058,41 @@ Salieron en los lotes de campo y se aprobaron en bloque [DECISIONS 2026-12-04]. 
 | reactor core | núcleo del reactor | DECISIONS 2026-12-04 | |
 | elevator shafts | huecos de ascensor | DECISIONS 2026-12-04 | |
 | Kirschwasser (plural) | las Kirschwasser | DECISIONS 2026-12-04 | |
+
+### Palabras y términos de la U.M.N.
+
+Salieron en los lotes de U.M.N. y se aprobaron en bloque [DECISIONS 2026-12-05]. Como los rótulos, no se comprueban solos.
+
+| Palabra | Español | Fuente | Nota |
+|---|---|---|---|
+| beam weapon | arma de rayos | DECISIONS 2026-12-05 | |
+| sub-weapon | subarma | DECISIONS 2026-12-05 | |
+| mass driver | impulsor de masa | DECISIONS 2026-12-05 | |
+| space battleship | acorazado espacial | DECISIONS 2026-12-05 | |
+| PT cartridge | cartucho PT | DECISIONS 2026-12-05 | |
+| photon torpedo | torpedo de fotones | DECISIONS 2026-12-05 | |
+| phase transfer cannon | cañón de transferencia de fase | DECISIONS 2026-12-05 | |
+| particle accelerator | acelerador de partículas | DECISIONS 2026-12-05 | |
+| nanomachine | nanomáquina | DECISIONS 2026-12-05 | |
+| nanoreactor | nanorreactor | DECISIONS 2026-12-05 | |
+| nanoassembler | nanoensamblador | DECISIONS 2026-12-05 | |
+| bioreactor | biorreactor | DECISIONS 2026-12-05 | |
+| nanotherapy | nanoterapia | DECISIONS 2026-12-05 | |
+| mainframe | mainframe | DECISIONS 2026-12-05 | |
+| transport gate | portal de transporte | DECISIONS 2026-12-05 | |
+| agent-like A.I. | IA tipo agente | DECISIONS 2026-12-05 | |
+| Inference Machine | Máquina de inferencia | DECISIONS 2026-12-05 | |
+| stealth mode | modo furtivo | DECISIONS 2026-12-05 | |
+| loop network | red en bucle | DECISIONS 2026-12-05 | |
+| Federation Emergency Powers Act | Ley de Poderes de Emergencia de la Federación | DECISIONS 2026-12-05 | |
+| Rear Admiral | contraalmirante | DECISIONS 2026-12-05 | |
+| Federation Police Bureau | Oficina de Policía de la Federación | DECISIONS 2026-12-05 | |
+| Federation Marine Corps | Cuerpo de Infantería de Marina de la Federación | DECISIONS 2026-12-05 | |
+| Special Operations Command | Comando de Operaciones Especiales | DECISIONS 2026-12-05 | |
+| Subcommittee on Close Encounters | Subcomité de Encuentros Cercanos | DECISIONS 2026-12-05 | |
+| Executive Committee | Comité Ejecutivo | DECISIONS 2026-12-05 | |
+| Investment Notice | Aviso de inversión | DECISIONS 2026-12-05 | |
+| status abnormality | anomalía de estado | DECISIONS 2026-12-05 | |
+| medical supplies | insumos médicos | DECISIONS 2026-12-05 | |
+| joint venture | empresa conjunta | DECISIONS 2026-12-05 | |
+| To whom it may concern | A quien corresponda | DECISIONS 2026-12-05 | |
