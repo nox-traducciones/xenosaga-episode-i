@@ -1,16 +1,349 @@
+{"key": "exe/SLUS_204#36d838", "es": "Sin datos."}
+{"key": "exe/SLUS_204#4c3380", "es": "Objetos\nÉter\nTécnicas\nHabilidades\nPersonajes\nA.G.W.S.\nFormación\nU.M.N.\nOpciones"}
+{"key": "exe/SLUS_204#4c33d8", "es": "Guarda o carga datos."}
+{"key": "exe/SLUS_204#4c33e8", "es": "Configura varias opciones de juego."}
+{"key": "exe/SLUS_204#4c3408", "es": "Accede a la U.M.N. (Unus Mundus Network)."}
+{"key": "exe/SLUS_204#4c3438", "es": "Elige combatientes y cambia la formación."}
+{"key": "exe/SLUS_204#4c3468", "es": "Equipa armas y accesorios de A.G.W.S. Asigna pilotos."}
+{"key": "exe/SLUS_204#4c34a0", "es": "Equipa armas y accesorios de personaje. Cambia los personajes en pantalla."}
+{"key": "exe/SLUS_204#4c34e8", "es": "Asigna habilidades y extrae nuevas de los accesorios."}
+{"key": "exe/SLUS_204#4c3520", "es": "Asigna y mejora Técnicas."}
+{"key": "exe/SLUS_204#4c3540", "es": "Usa, asigna y evoluciona Éter. Transfiere Éter a otros personajes."}
+{"key": "exe/SLUS_204#4c3580", "es": "Usa objetos. Mira tu inventario de objetos especiales, armas y accesorios."}
+{"key": "exe/SLUS_204#4c35d0", "es": "Opciones"}
+{"key": "exe/SLUS_204#4c35e0", "es": "Formación"}
+{"key": "exe/SLUS_204#4c3608", "es": "Personajes"}
+{"key": "exe/SLUS_204#4c3618", "es": "Técnicas"}
+{"key": "exe/SLUS_204#4c3988", "es": "Objeto raro: "}
+{"key": "exe/SLUS_204#4c39d0", "es": "Análisis"}
+{"key": "exe/SLUS_204#4c3a90", "es": "Disco duro"}
+{"key": "exe/SLUS_204#4c3aa0", "es": "/Disco duro"}
+{"key": "exe/SLUS_204#4c3ab8", "es": "/Ranura 2 de MEMORY CARD"}
+{"key": "exe/SLUS_204#4c3ad0", "es": "/Ranura 1 de MEMORY CARD"}
+{"key": "exe/SLUS_204#4c3d58", "es": ".\nNo retires la Memory Card (PS2), no reinicies ni apagues la consola."}
+{"key": "exe/SLUS_204#4c3da0", "es": ".\nNo apagues la consola."}
+{"key": "exe/SLUS_204#4c3dc0", "es": "Comprobando Memory Card (PS2) en MEMORY CARD "}
+{"key": "exe/SLUS_204#4c3e00", "es": "Elige la ranura de MEMORY CARD para guardar."}
+{"key": "exe/SLUS_204#4c3e28", "es": "Elige la ranura de MEMORY CARD para cargar."}
+{"key": "exe/SLUS_204#4c3e50", "es": "No hay Memory Card (PS2) en MEMORY CARD "}
+{"key": "exe/SLUS_204#4c3e78", "es": "El disco duro no está conectado."}
+{"key": "exe/SLUS_204#4c3eb0", "es": "Elige dónde guardar los datos."}
+{"key": "exe/SLUS_204#4c3ed0", "es": "Elige los datos que quieres cargar."}
+{"key": "exe/SLUS_204#4c3ef8", "es": "Los nuevos datos se guardarán en la Memory Card (PS2) en\nMEMORY CARD "}
+{"key": "exe/SLUS_204#4c3f38", "es": "¿Sobrescribir los datos guardados elegidos?"}
+{"key": "exe/SLUS_204#4c3f58", "es": "Formateando Memory Card (PS2) en MEMORY CARD "}
+{"key": "exe/SLUS_204#4c3fa0", "es": "Guardando en Memory Card (PS2) en MEMORY CARD "}
+{"key": "exe/SLUS_204#4c3fd0", "es": "Cargando desde Memory Card (PS2) en MEMORY CARD "}
+{"key": "exe/SLUS_204#4c4000", "es": "Guardando datos de la nueva partida."}
+{"key": "exe/SLUS_204#4c4048", "es": "Cargar los datos elegidos de la Memory Card (PS2) en \nMEMORY CARD "}
+{"key": "exe/SLUS_204#4c40a0", "es": "Cargar los datos elegidos de la Memory Card (PS2) en\nMEMORY CARD "}
+{"key": "exe/SLUS_204#4c41c8", "es": "Memory Card (PS2) en MEMORY CARD "}
+{"key": "exe/SLUS_204#4c41f0", "es": "Formatear Memory Card (PS2) en MEMORY CARD "}
+{"key": "exe/SLUS_204#4c42b0", "es": "Cancelar guardado."}
+{"key": "exe/SLUS_204#4c42c0", "es": "Cancelar carga."}
+{"key": "exe/SLUS_204#4c4368", "es": "No hay espacio suficiente en la Memory Card (PS2) en \nMEMORY CARD "}
+{"key": "exe/SLUS_204#4c4450", "es": "No existen datos guardados de Xenosaga\nen la Memory Card (PS2) en MEMORY CARD "}
+{"key": "exe/SLUS_204#4c45a0", "es": "Se supera el máximo de archivos\nguardados en el disco duro."}
+{"key": "exe/SLUS_204#4c4848", "es": "¿Está bien?"}
+{"key": "exe/SLUS_204#4c4858", "es": "Ranura 1 de MEMORY CARD"}
+{"key": "exe/SLUS_204#4c4870", "es": "Ranura 2 de MEMORY CARD"}
+{"key": "exe/SLUS_204#4c4888", "es": "Formateando..."}
+{"key": "exe/SLUS_204#4c4898", "es": "Cargando..."}
+{"key": "exe/SLUS_204#4c48a8", "es": "Guardando..."}
+{"key": "exe/SLUS_204#4c48c8", "es": "Archivo nuevo"}
+{"key": "exe/SLUS_204#4c48d8", "es": "Datos rotos"}
+{"key": "exe/SLUS_204#4c48e8", "es": "No se guarda"}
+{"key": "exe/SLUS_204#4c48f8", "es": "No se puede cargar"}
+{"key": "exe/SLUS_204#4c4de0", "es": "Archivo segm."}
+{"key": "exe/SLUS_204#4c4df0", "es": "Munición de A.G.W.S."}
+{"key": "exe/SLUS_204#4c4e00", "es": "Accesorios de A.G.W.S."}
+{"key": "exe/SLUS_204#4c4e18", "es": "Armas de A.G.W.S."}
+{"key": "exe/SLUS_204#4c4e30", "es": "Munición de personaje"}
+{"key": "exe/SLUS_204#4c4e40", "es": "Accesorios de personaje"}
+{"key": "exe/SLUS_204#4c4e58", "es": "Armas de personaje"}
+{"key": "exe/SLUS_204#4c4e70", "es": "Objetos especiales"}
+{"key": "exe/SLUS_204#4c4e80", "es": "Orden por categoría"}
+{"key": "exe/SLUS_204#4c4e98", "es": "Orden numérico"}
+{"key": "exe/SLUS_204#4c4ea8", "es": "Orden alfabético"}
+{"key": "exe/SLUS_204#4c4ec0", "es": "Ordenar por "}
+{"key": "exe/SLUS_204#4c4ee8", "es": "Este objeto no se puede usar aquí."}
+{"key": "exe/SLUS_204#4c4f08", "es": "Este objeto solo se puede usar en los puntos de guardado."}
+{"key": "exe/SLUS_204#4c4f98", "es": "Por categoría\nNumérico\nAlfabético\nVolver"}
+{"key": "exe/SLUS_204#4c5040", "es": "Objeto raro"}
+{"key": "exe/SLUS_204#4c5050", "es": "Ubicación"}
+{"key": "exe/SLUS_204#4c51a8", "es": "Reserva registrada"}
+{"key": "exe/SLUS_204#4c51c0", "es": "Combatiente registrado"}
+{"key": "exe/SLUS_204#4c51d8", "es": "Combatiente"}
+{"key": "exe/SLUS_204#4c5260", "es": "Defensa etérica"}
+{"key": "exe/SLUS_204#4c5270", "es": "Ataque etérico"}
+{"key": "exe/SLUS_204#4c5280", "es": "Vitalidad"}
+{"key": "exe/SLUS_204#4c5290", "es": "Fuerza"}
 {"key": "exe/SLUS_204#4c52f0", "es": "Ziggurat 8"}
+{"key": "exe/SLUS_204#4c5570", "es": "Personajes"}
+{"key": "exe/SLUS_204#4c55a0", "es": "Formación"}
+{"key": "exe/SLUS_204#4c58c0", "es": "Equipa armas y accesorios."}
+{"key": "exe/SLUS_204#4c58e0", "es": "Quita accesorios."}
+{"key": "exe/SLUS_204#4c58f8", "es": "Usa Pts.T para mejorar las estadísticas del personaje."}
+{"key": "exe/SLUS_204#4c5930", "es": "Casilla vacía. Se puede equipar un arma."}
+{"key": "exe/SLUS_204#4c5958", "es": "Casilla vacía. Se puede equipar un accesorio."}
+{"key": "exe/SLUS_204#4c5988", "es": "Accesorio"}
+{"key": "exe/SLUS_204#4c59a8", "es": "Elige un personaje."}
+{"key": "exe/SLUS_204#4c59c8", "es": " no se puede elegir."}
+{"key": "exe/SLUS_204#4c59e0", "es": "Cambia la formación del combatiente."}
+{"key": "exe/SLUS_204#4c5a10", "es": "Sustituye al combatiente por uno de la reserva."}
+{"key": "exe/SLUS_204#4c5a80", "es": "Cambiar de lugar con "}
+{"key": "exe/SLUS_204#4c5b18", "es": "y sustituir por "}
+{"key": "exe/SLUS_204#4c5b78", "es": "Mejorar "}
+{"key": "exe/SLUS_204#4c5ba8", "es": "El máximo de "}
+{"key": "exe/SLUS_204#4c5bc0", "es": " subirá de "}
+{"key": "exe/SLUS_204#4c5bf8", "es": "No tienes suficientes Pts.T para más mejoras."}
+{"key": "exe/SLUS_204#4c5c30", "es": "Este es el máximo de "}
+{"key": "exe/SLUS_204#4c5c78", "es": "Elige un personaje."}
+{"key": "exe/SLUS_204#4c5c90", "es": "Se eligió un nuevo personaje en pantalla."}
+{"key": "exe/SLUS_204#4c5cc0", "es": "No se pueden elegir reservas como personajes en pantalla."}
+{"key": "exe/SLUS_204#4c5cf8", "es": "Este es el personaje en pantalla actual."}
+{"key": "exe/SLUS_204#4c5d28", "es": " no puede ser personaje en pantalla."}
+{"key": "exe/SLUS_204#4c6058", "es": "Retirar\nColocar\nCancelar"}
+{"key": "exe/SLUS_204#4c6068", "es": "Formación\nSustituir\nCancelar"}
+{"key": "exe/SLUS_204#4c60a8", "es": " ¿Está bien?"}
+{"key": "exe/SLUS_204#4c6550", "es": "：Elegir líder"}
+{"key": "exe/SLUS_204#4c6bc0", "es": "/Asignar piloto"}
+{"key": "exe/SLUS_204#4c6bd0", "es": "/Unidad motriz"}
+{"key": "exe/SLUS_204#4c6bf0", "es": "/Hombro izq."}
+{"key": "exe/SLUS_204#4c6c00", "es": "/Hombro der."}
+{"key": "exe/SLUS_204#4c6c30", "es": "Elige un A.G.W.S."}
+{"key": "exe/SLUS_204#4c6c48", "es": "Ver armas y accesorios de A.G.W.S."}
+{"key": "exe/SLUS_204#4c6c78", "es": "Asigna pilotos a los A.G.W.S."}
+{"key": "exe/SLUS_204#4c6c98", "es": "Quita las armas y los accesorios actuales."}
+{"key": "exe/SLUS_204#4c6cc8", "es": "Equipa armas y accesorios."}
+{"key": "exe/SLUS_204#4c6ce8", "es": "Hombro izq."}
+{"key": "exe/SLUS_204#4c6cf8", "es": "Hombro der."}
+{"key": "exe/SLUS_204#4c6d08", "es": "Disponible para equipar un accesorio."}
+{"key": "exe/SLUS_204#4c6d28", "es": "La munición sola no se puede quitar."}
+{"key": "exe/SLUS_204#4c6d48", "es": "Nada equipado."}
+{"key": "exe/SLUS_204#4c6d60", "es": "Disponible para equipar un arma."}
+{"key": "exe/SLUS_204#4c6d80", "es": "Equipar arma en "}
+{"key": "exe/SLUS_204#4c6d98", "es": " y equipar en "}
+{"key": "exe/SLUS_204#4c6da8", "es": "Quitar arma de "}
+{"key": "exe/SLUS_204#4c6dc0", "es": " y equipar otra arma."}
+{"key": "exe/SLUS_204#4c6de0", "es": " como piloto de este A.G.W.S."}
+{"key": "exe/SLUS_204#4c6e00", "es": " pasa a "}
+{"key": "exe/SLUS_204#4c6e38", "es": "Alt. der.\nAlt. izq."}
+{"key": "exe/SLUS_204#4c6e48", "es": "Hombro der.\nHombro izq."}
+{"key": "exe/SLUS_204#4c6e60", "es": "Brazo der.\nBrazo izq."}
+{"key": "exe/SLUS_204#4c6ec0", "es": " ¿Está bien?"}
+{"key": "exe/SLUS_204#4c6ed0", "es": "Asignar piloto\nQuitar piloto"}
+{"key": "exe/SLUS_204#4c6ef0", "es": "Equipar\nQuitar\nCancelar"}
+{"key": "exe/SLUS_204#4c6f08", "es": "Equipar\nQuitar\nPiloto"}
+{"key": "exe/SLUS_204#4c6f20", "es": "Asignar\nQuitar\nCancelar"}
+{"key": "exe/SLUS_204#4c6f38", "es": "Menú         Grupo"}
+{"key": "exe/SLUS_204#4c72f0", "es": "No hay objetos."}
+{"key": "exe/SLUS_204#4c7300", "es": "¡Objeto obtenido!"}
+{"key": "exe/SLUS_204#4c7310", "es": "Sube de nivel"}
+{"key": "exe/SLUS_204#4c7320", "es": "¡Nuevo Éter!"}
+{"key": "exe/SLUS_204#4c7330", "es": "¡Nuevo ataque!"}
+{"key": "exe/SLUS_204#4c7340", "es": "Combatiente"}
+{"key": "exe/SLUS_204#4c73b0", "es": "Comprar chasis"}
+{"key": "exe/SLUS_204#4c73c0", "es": "Restaurar FHP"}
+{"key": "exe/SLUS_204#4c73d0", "es": "Ajuste de A.G.W.S."}
+{"key": "exe/SLUS_204#4c73f0", "es": "Munición de A.G.W.S."}
+{"key": "exe/SLUS_204#4c7400", "es": "Accesorios de A.G.W.S."}
+{"key": "exe/SLUS_204#4c7418", "es": "Armas de A.G.W.S."}
+{"key": "exe/SLUS_204#4c7430", "es": "Munición de personaje"}
+{"key": "exe/SLUS_204#4c7440", "es": "Accesorios de personaje"}
+{"key": "exe/SLUS_204#4c7458", "es": "Armas de personaje"}
+{"key": "exe/SLUS_204#4c7470", "es": "Compra objetos y armas."}
+{"key": "exe/SLUS_204#4c7488", "es": "Vende objetos y armas."}
+{"key": "exe/SLUS_204#4c74a0", "es": "Ajusta A.G.W.S."}
+{"key": "exe/SLUS_204#4c74c0", "es": "Compra objetos."}
+{"key": "exe/SLUS_204#4c74d0", "es": "Vende objetos."}
+{"key": "exe/SLUS_204#4c7510", "es": " unidad(es) de "}
+{"key": "exe/SLUS_204#4c7530", "es": "Compra un chasis de A.G.W.S."}
+{"key": "exe/SLUS_204#4c7548", "es": "Compra un generador de A.G.W.S."}
+{"key": "exe/SLUS_204#4c7568", "es": "Restaura el FHP del A.G.W.S."}
+{"key": "exe/SLUS_204#4c75b0", "es": " recuperará todo el FHP."}
+{"key": "exe/SLUS_204#4c75d0", "es": " con "}
+{"key": "exe/SLUS_204#4c75e0", "es": "Cambiar por "}
+{"key": "exe/SLUS_204#4c75f0", "es": ": chasis "}
+{"key": "exe/SLUS_204#4c7600", "es": ": generador "}
+{"key": "exe/SLUS_204#4c7610", "es": "cambiado por "}
+{"key": "exe/SLUS_204#4c7670", "es": "Hyams Heavy Industries - Serie AG"}
+{"key": "exe/SLUS_204#4c7698", "es": "Vector Industries - Serie VX"}
+{"key": "exe/SLUS_204#4c76b8", "es": "Restaurar FHP "}
+{"key": "exe/SLUS_204#4c76c8", "es": "Comprar generador"}
+{"key": "exe/SLUS_204#4c76d8", "es": " ¿Restaurar?"}
+{"key": "exe/SLUS_204#4c76e8", "es": " ¿Vender?"}
+{"key": "exe/SLUS_204#4c76f8", "es": " ¿Comprar?"}
+{"key": "exe/SLUS_204#4c7858", "es": "Lista                  Precio"}
+{"key": "exe/SLUS_204#4c7ae0", "es": "/Usar Pts.E"}
+{"key": "exe/SLUS_204#4c7cd0", "es": "Elige un personaje."}
+{"key": "exe/SLUS_204#4c7ce8", "es": " no se puede elegir."}
+{"key": "exe/SLUS_204#4c7d00", "es": "Usa el Éter disponible de "}
+{"key": "exe/SLUS_204#4c7d20", "es": "Asigna Éter. Atención: debes completar este paso para usar cualquier habilidad de Éter."}
+{"key": "exe/SLUS_204#4c7d78", "es": "Usa Pts.E para obtener nuevas habilidades de Éter o transferirlas a otros personajes."}
+{"key": "exe/SLUS_204#4c7de0", "es": "Usa Pts.E para obtener nuevas habilidades de Éter."}
+{"key": "exe/SLUS_204#4c7e08", "es": "Usa Pts.E para transferir habilidades de Éter a otros personajes.\n(Usa 1/2 Pts.E)"}
+{"key": "exe/SLUS_204#4c7e60", "es": "Adquirir nueva habilidad de Éter, "}
+{"key": "exe/SLUS_204#4c7e80", "es": "Obtienes: "}
+{"key": "exe/SLUS_204#4c7e90", "es": "No hay suficientes Pts.E."}
+{"key": "exe/SLUS_204#4c7ea8", "es": "Este es el nivel más alto de evolución."}
+{"key": "exe/SLUS_204#4c7ed0", "es": "Ya tienes: "}
+{"key": "exe/SLUS_204#4c7ef0", "es": "Las habilidades de Éter transferidas no pueden evolucionar ni transferirse a otros."}
+{"key": "exe/SLUS_204#4c7f38", "es": "Esta habilidad de Éter solo está disponible durante el combate."}
+{"key": "exe/SLUS_204#4c7f70", "es": "Esta habilidad de Éter no se puede transferir."}
+{"key": "exe/SLUS_204#4c7fc0", "es": "Transferir "}
+{"key": "exe/SLUS_204#4c7fd0", "es": "No se puede transferir."}
+{"key": "exe/SLUS_204#4c7fe8", "es": "Este personaje ya tiene: "}
+{"key": "exe/SLUS_204#4c8010", "es": ".\nElige quién recibirá esta habilidad de Éter."}
+{"key": "exe/SLUS_204#4c8060", "es": "Se alcanzó el máximo \nde habilidades de Éter."}
+{"key": "exe/SLUS_204#4c8290", "es": "Evolucionar\nTransferir\nCancelar"}
+{"key": "exe/SLUS_204#4c82a8", "es": "Usar\nAsignar\nUsar Pts.E\nCancelar"}
+{"key": "exe/SLUS_204#4c82c8", "es": " ¿Está bien?"}
+{"key": "exe/SLUS_204#4c82de", "es": "：Busc. asig."}
+{"key": "exe/SLUS_204#4c88a0", "es": "/Usar Pts.T"}
+{"key": "exe/SLUS_204#4c88b0", "es": "Técnicas"}
+{"key": "exe/SLUS_204#4c89e0", "es": "Elige un personaje."}
+{"key": "exe/SLUS_204#4c89f8", "es": " no se puede elegir."}
+{"key": "exe/SLUS_204#4c8a10", "es": "Asigna una Técnica. \nNota: hay que asignar los ataques para usarlos."}
+{"key": "exe/SLUS_204#4c8a48", "es": "Usa Pts.T para mejorar las Técnicas."}
+{"key": "exe/SLUS_204#4c8a80", "es": "Nivel de XX"}
+{"key": "exe/SLUS_204#4c8ab8", "es": "El nivel puede subir."}
+{"key": "exe/SLUS_204#4c8ad0", "es": "\n(Aumenta el poder de ataque)"}
+{"key": "exe/SLUS_204#4c8af0", "es": "\n(Permite asignar la Técnica en la Casilla HI)"}
+{"key": "exe/SLUS_204#4c8b20", "es": "\n(Recuperación más rápida tras usar la Técnica)"}
+{"key": "exe/SLUS_204#4c8b50", "es": "No tienes suficientes Pts.T."}
+{"key": "exe/SLUS_204#4c8b70", "es": " no puede mejorar más."}
+{"key": "exe/SLUS_204#4c8bb0", "es": " cambiará a "}
+{"key": "exe/SLUS_204#4c8bc8", "es": " ahora es "}
+{"key": "exe/SLUS_204#4c8c20", "es": "Asigna una Técnica de SPEED HI en la Casilla HI."}
+{"key": "exe/SLUS_204#4c8c50", "es": "Asigna una Técnica de SPEED LW o HI en la Casilla LW."}
+{"key": "exe/SLUS_204#4c8c88", "es": "Como la SPEED de esta Técnica es LW,\nno se puede asignar en esta casilla."}
+{"key": "exe/SLUS_204#4c8cd0", "es": "Como la SPEED de esta Técnica es LW\ny choca con el alcance de la casilla,\nno se puede asignar en esta casilla."}
+{"key": "exe/SLUS_204#4c8d40", "es": "Como esta Técnica choca con el alcance de la casilla, no se puede asignar aquí."}
+{"key": "exe/SLUS_204#4c8ec0", "es": "Asignar\nUsar Pts.T\nCancelar"}
+{"key": "exe/SLUS_204#4c8ed8", "es": " ¿Está bien?"}
+{"key": "exe/SLUS_204#4c91a0", "es": "Espíritus absorbidos"}
+{"key": "exe/SLUS_204#4c91b8", "es": "Enemigos derrotados"}
+{"key": "exe/SLUS_204#4c91c8", "es": "Número de usos"}
+{"key": "exe/SLUS_204#4c9228", "es": "Completo"}
+{"key": "exe/SLUS_204#4c9328", "es": "Opciones"}
+{"key": "exe/SLUS_204#4c9338", "es": "Configura todo el sonido del juego en estéreo o mono. \nPredeterminado: Estéreo"}
+{"key": "exe/SLUS_204#4c9380", "es": "Recordar la posición del cursor.\nPredeterminado: Activado"}
+{"key": "exe/SLUS_204#4c93a8", "es": "Activa o desactiva la vibración.\nPredeterminado: Activado"}
+{"key": "exe/SLUS_204#4c93d0", "es": "Activa o desactiva el radar.\nPredeterminado: Activado"}
+{"key": "exe/SLUS_204#4c93f8", "es": "Ajusta la posición de la imagen del juego en el televisor."}
+{"key": "exe/SLUS_204#4c9428", "es": "Elige la ubicación de los datos.\nActivado: disco duro\nDesactivado: DVD-ROM"}
+{"key": "exe/SLUS_204#4c9460", "es": "Volver a la configuración predeterminada."}
+{"key": "exe/SLUS_204#4c94a0", "es": "Ajustes de pantalla"}
+{"key": "exe/SLUS_204#4c94b8", "es": "Radar en pantalla"}
+{"key": "exe/SLUS_204#4c94c8", "es": "Vibración"}
+{"key": "exe/SLUS_204#4c94d8", "es": "Memoria del cursor"}
+{"key": "exe/SLUS_204#4c94f0", "es": "Salida de sonido"}
+{"key": "exe/SLUS_204#4c9510", "es": "Configuración"}
+{"key": "exe/SLUS_204#4c9668", "es": "Elige un personaje."}
+{"key": "exe/SLUS_204#4c9680", "es": " no se puede elegir."}
+{"key": "exe/SLUS_204#4c9698", "es": "Extrae habilidades de los accesorios."}
+{"key": "exe/SLUS_204#4c96c0", "es": "Asigna habilidades."}
+{"key": "exe/SLUS_204#4c96e8", "es": "\nEfecto: "}
+{"key": "exe/SLUS_204#4c9720", "es": "La habilidad ya se extrajo."}
+{"key": "exe/SLUS_204#4c9748", "es": "No se puede extraer habilidad del objeto elegido."}
+{"key": "exe/SLUS_204#4c9918", "es": "Extraer\nAsignar\nCancelar"}
+{"key": "exe/SLUS_204#4c9930", "es": " ¿Extraer habilidad?"}
+{"key": "exe/SLUS_204#4c99f8", "es": "Asig. Habilidad"}
+{"key": "exe/SLUS_204#4c9a24", "es": "Pts.H"}
+{"key": "exe/SLUS_204#4ca4f8", "es": "Obtienes: %s."}
+{"key": "exe/SLUS_204#4ca520", "es": "Obtienes: %s %s."}
+{"key": "exe/SLUS_204#4ca550", "es": "Obtienes: %s%s %s"}
+{"key": "exe/SLUS_204#4cbf38", "es": "¡¡vacío!!"}
+{"key": "exe/SLUS_204#4cc870", "es": "---exp mala(%d)"}
+{"key": "exe/SLUS_204#4d7258", "es": "error en vfprintf: base mala"}
+{"key": "exe/SLUS_204#4da718", "es": "G One"}
+{"key": "exe/SLUS_204#4da720", "es": "Prueba"}
+{"key": "exe/SLUS_204#4da8a0", "es": "Habilidades"}
+{"key": "exe/SLUS_204#4da8a8", "es": "Éter"}
+{"key": "exe/SLUS_204#4da8b0", "es": "Objetos"}
+{"key": "exe/SLUS_204#4da8b8", "es": "Menú"}
+{"key": "exe/SLUS_204#4da9f8", "es": "ranura 2"}
+{"key": "exe/SLUS_204#4daa00", "es": "ranura 1"}
+{"key": "exe/SLUS_204#4daa08", "es": "Formatear"}
+{"key": "exe/SLUS_204#4daa10", "es": "Cargar"}
+{"key": "exe/SLUS_204#4daa18", "es": "Guardar"}
+{"key": "exe/SLUS_204#4daa20", "es": "Cancelar."}
 {"key": "exe/SLUS_204#4daa50", "es": "Sí\nNo"}
+{"key": "exe/SLUS_204#4daa58", "es": "Anular"}
+{"key": "exe/SLUS_204#4daa60", "es": "Elegir"}
+{"key": "exe/SLUS_204#4daab8", "es": "Objetos"}
+{"key": "exe/SLUS_204#4daac0", "es": "Cancelar."}
+{"key": "exe/SLUS_204#4daae8", "es": "Ordenar"}
+{"key": "exe/SLUS_204#4dab98", "es": "Objetivo"}
+{"key": "exe/SLUS_204#4daba0", "es": "De"}
+{"key": "exe/SLUS_204#4daba8", "es": "Usuario"}
+{"key": "exe/SLUS_204#4dabb0", "es": "Reserva"}
+{"key": "exe/SLUS_204#4dabb8", "es": "Evasión"}
 {"key": "exe/SLUS_204#4dac00", "es": "Bunnie"}
 {"key": "exe/SLUS_204#4dac78", "es": "Soldado"}
 {"key": "exe/SLUS_204#4dac80", "es": "Mary"}
 {"key": "exe/SLUS_204#4dac88", "es": "Virgil"}
 {"key": "exe/SLUS_204#4daca0", "es": "Ziggy"}
 {"key": "exe/SLUS_204#4daca8", "es": "Shion"}
+{"key": "exe/SLUS_204#4dacc0", "es": "Nada"}
+{"key": "exe/SLUS_204#4dad78", "es": "Cancelar."}
+{"key": "exe/SLUS_204#4dad80", "es": "Mover "}
+{"key": "exe/SLUS_204#4dad88", "es": "Quitar "}
 {"key": "exe/SLUS_204#4dadc0", "es": "Sí\nNo"}
+{"key": "exe/SLUS_204#4dadc8", "es": "Menú"}
+{"key": "exe/SLUS_204#4dadd0", "es": "Elegir"}
+{"key": "exe/SLUS_204#4dae50", "es": "Lista"}
+{"key": "exe/SLUS_204#4dae58", "es": "Pts.T"}
+{"key": "exe/SLUS_204#4daec8", "es": "/Alt. izq."}
+{"key": "exe/SLUS_204#4daed0", "es": "/Alt. der."}
+{"key": "exe/SLUS_204#4daed8", "es": "/Brazo izq."}
+{"key": "exe/SLUS_204#4daee0", "es": "/Brazo der."}
+{"key": "exe/SLUS_204#4daf00", "es": "Alt. izq."}
+{"key": "exe/SLUS_204#4daf08", "es": "Alt. der."}
+{"key": "exe/SLUS_204#4daf10", "es": "Brazo izq."}
+{"key": "exe/SLUS_204#4daf18", "es": "Brazo der."}
+{"key": "exe/SLUS_204#4daf30", "es": "Quitar "}
+{"key": "exe/SLUS_204#4daf38", "es": "Asignar "}
 {"key": "exe/SLUS_204#4daf70", "es": "Sí\nNo"}
+{"key": "exe/SLUS_204#4daf80", "es": "Menú"}
+{"key": "exe/SLUS_204#4daf88", "es": "Elegir"}
+{"key": "exe/SLUS_204#4db078", "es": "Grupo"}
+{"key": "exe/SLUS_204#4db080", "es": " : Fin"}
+{"key": "exe/SLUS_204#4db088", "es": " : Sig."}
+{"key": "exe/SLUS_204#4db0e0", "es": "Cartas"}
+{"key": "exe/SLUS_204#4db0e8", "es": "Objetos"}
+{"key": "exe/SLUS_204#4db0f0", "es": "Vender"}
+{"key": "exe/SLUS_204#4db0f8", "es": "Comprar"}
 {"key": "exe/SLUS_204#4db100", "es": "Tienda"}
+{"key": "exe/SLUS_204#4db108", "es": "Salir."}
+{"key": "exe/SLUS_204#4db110", "es": "Elegir "}
+{"key": "exe/SLUS_204#4db158", "es": "Salir"}
 {"key": "exe/SLUS_204#4db160", "es": "Sí\nNo"}
+{"key": "exe/SLUS_204#4db170", "es": "Elegir"}
+{"key": "exe/SLUS_204#4db1a0", "es": "Pagar"}
+{"key": "exe/SLUS_204#4db1b8", "es": "Objetivo"}
+{"key": "exe/SLUS_204#4db230", "es": "Balas"}
+{"key": "exe/SLUS_204#4db270", "es": "Éter"}
+{"key": "exe/SLUS_204#4db280", "es": "Cancelar."}
 {"key": "exe/SLUS_204#4db2c0", "es": "Sí\nNo"}
+{"key": "exe/SLUS_204#4db2c8", "es": "Menú"}
+{"key": "exe/SLUS_204#4db2d0", "es": "Elegir"}
+{"key": "exe/SLUS_204#4db2f8", "es": "Result."}
+{"key": "exe/SLUS_204#4db380", "es": "Cancelar."}
 {"key": "exe/SLUS_204#4db428", "es": "Sí\nNo"}
+{"key": "exe/SLUS_204#4db430", "es": "Menú"}
+{"key": "exe/SLUS_204#4db438", "es": "Elegir"}
+{"key": "exe/SLUS_204#4db458", "es": "Lista"}
+{"key": "exe/SLUS_204#4db460", "es": "Lejos"}
+{"key": "exe/SLUS_204#4db468", "es": "Cerca"}
+{"key": "exe/SLUS_204#4db540", "es": "Predeterminado"}
+{"key": "exe/SLUS_204#4db550", "es": "Mono"}
+{"key": "exe/SLUS_204#4db558", "es": "Estéreo"}
+{"key": "exe/SLUS_204#4db560", "es": "Desactivado"}
 {"key": "exe/SLUS_204#4db570", "es": "Sí\nNo"}
+{"key": "exe/SLUS_204#4db5d8", "es": "Habilidades"}
+{"key": "exe/SLUS_204#4db5e8", "es": "Cancelar."}
 {"key": "exe/SLUS_204#4db608", "es": "Sí\nNo"}
+{"key": "exe/SLUS_204#4db610", "es": "Menú"}
+{"key": "exe/SLUS_204#4db640", "es": "Asignar"}

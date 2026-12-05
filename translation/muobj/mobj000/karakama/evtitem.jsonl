@@ -1,3 +1,144 @@
+{"key": "muobj/mobj000/karakama/evtitem#000.nombre", "es": "Llave de misión"}
+{"key": "muobj/mobj000/karakama/evtitem#000.desc", "es": "Necesaria para superar la misión del Encéfalo."}
+{"key": "muobj/mobj000/karakama/evtitem#001.nombre", "es": "Llave maestra"}
+{"key": "muobj/mobj000/karakama/evtitem#001.desc", "es": "Llave de una celda."}
+{"key": "muobj/mobj000/karakama/evtitem#002.nombre", "es": "Tarjeta núm. 3"}
+{"key": "muobj/mobj000/karakama/evtitem#002.desc", "es": "Tarjeta llave que lleva inscrito el número 3."}
+{"key": "muobj/mobj000/karakama/evtitem#003.nombre", "es": "Tarjeta U-TIC"}
+{"key": "muobj/mobj000/karakama/evtitem#003.desc", "es": "Esta tarjeta desactivará el cierre electrónico del pasillo número 5."}
+{"key": "muobj/mobj000/karakama/evtitem#004.nombre", "es": "Semilla de flor"}
+{"key": "muobj/mobj000/karakama/evtitem#004.desc", "es": "Semilla de la flor de Ariadne."}
+{"key": "muobj/mobj000/karakama/evtitem#005.nombre", "es": "Llave del tripulante"}
+{"key": "muobj/mobj000/karakama/evtitem#005.desc", "es": "Llave del camarote del tripulante a bordo del Woglinde."}
+{"key": "muobj/mobj000/karakama/evtitem#006.nombre", "es": "Complemento vaporizador"}
+{"key": "muobj/mobj000/karakama/evtitem#006.desc", "es": "Complemento vaporizador para el Connection Gear. Úsalo para destruir obstáculos en el mapa. "}
+{"key": "muobj/mobj000/karakama/evtitem#007.nombre", "es": "Datos de mantenimiento"}
+{"key": "muobj/mobj000/karakama/evtitem#007.desc", "es": "Datos que se usan para ajustar el estado psicológico de los Realians."}
+{"key": "muobj/mobj000/karakama/evtitem#008.nombre", "es": "Mapa de zonas peligrosas"}
+{"key": "muobj/mobj000/karakama/evtitem#008.desc", "es": "Identifica las zonas peligrosas."}
+{"key": "muobj/mobj000/karakama/evtitem#009.nombre", "es": "M.W.S."}
+{"key": "muobj/mobj000/karakama/evtitem#009.desc", "es": "Arma portátil diseñada y desarrollada por Miyuki. Lleva incorporadas una multitud de armas ocultas."}
+{"key": "muobj/mobj000/karakama/evtitem#010.nombre", "es": "Archivo segm."}
+{"key": "muobj/mobj000/karakama/evtitem#010.desc", "es": "Archivo con información sobre almacenes ocultos. Revisa la información presionando el botón #8B."}
+{"key": "muobj/mobj000/karakama/evtitem#011.nombre", "es": "Pase de combate"}
+{"key": "muobj/mobj000/karakama/evtitem#011.desc", "es": "Úsalo en los puntos EVS para jugar un minijuego de A.G.W.S."}
+{"key": "muobj/mobj000/karakama/evtitem#012.nombre", "es": "Pase de cartas"}
+{"key": "muobj/mobj000/karakama/evtitem#012.desc", "es": "Úsalo en los puntos EVS para jugar un juego de cartas (incluye un mazo completo)."}
+{"key": "muobj/mobj000/karakama/evtitem#013.nombre", "es": "Pase del casino"}
+{"key": "muobj/mobj000/karakama/evtitem#013.desc", "es": "Úsalo en los puntos EVS para jugar en un casino. Prueba suerte en las tragamonedas y el póker."}
+{"key": "muobj/mobj000/karakama/evtitem#014.nombre", "es": "Pase del taladro"}
+{"key": "muobj/mobj000/karakama/evtitem#014.desc", "es": "Úsalo en los puntos EVS para jugar un juego de taladro."}
+{"key": "muobj/mobj000/karakama/evtitem#015.nombre", "es": "Decodificador 1"}
+{"key": "muobj/mobj000/karakama/evtitem#015.desc", "es": "Decodificador para desactivar el cierre de «Segment Address n.º 1»."}
+{"key": "muobj/mobj000/karakama/evtitem#016.nombre", "es": "Decodificador 2"}
+{"key": "muobj/mobj000/karakama/evtitem#016.desc", "es": "Decodificador para desactivar el cierre de «Segment Address n.º 2»."}
+{"key": "muobj/mobj000/karakama/evtitem#017.nombre", "es": "Decodificador 3"}
+{"key": "muobj/mobj000/karakama/evtitem#017.desc", "es": "Decodificador para desactivar el cierre de «Segment Address n.º 3»."}
+{"key": "muobj/mobj000/karakama/evtitem#018.nombre", "es": "Decodificador 4"}
+{"key": "muobj/mobj000/karakama/evtitem#018.desc", "es": "Decodificador para desactivar el cierre de «Segment Address n.º 4»."}
+{"key": "muobj/mobj000/karakama/evtitem#019.nombre", "es": "Decodificador 5"}
+{"key": "muobj/mobj000/karakama/evtitem#019.desc", "es": "Decodificador para desactivar el cierre de «Segment Address n.º 5»."}
+{"key": "muobj/mobj000/karakama/evtitem#020.nombre", "es": "Decodificador 6"}
+{"key": "muobj/mobj000/karakama/evtitem#020.desc", "es": "Decodificador para desactivar el cierre de «Segment Address n.º 6»."}
+{"key": "muobj/mobj000/karakama/evtitem#021.nombre", "es": "Decodificador 7"}
+{"key": "muobj/mobj000/karakama/evtitem#021.desc", "es": "Decodificador para desactivar el cierre de «Segment Address n.º 7»."}
+{"key": "muobj/mobj000/karakama/evtitem#022.nombre", "es": "Decodificador 8"}
+{"key": "muobj/mobj000/karakama/evtitem#022.desc", "es": "Decodificador para desactivar el cierre de «Segment Address n.º 8»."}
+{"key": "muobj/mobj000/karakama/evtitem#023.nombre", "es": "Decodificador 9"}
+{"key": "muobj/mobj000/karakama/evtitem#023.desc", "es": "Decodificador para desactivar el cierre de «Segment Address n.º 9»."}
+{"key": "muobj/mobj000/karakama/evtitem#024.nombre", "es": "Decodificador 10"}
+{"key": "muobj/mobj000/karakama/evtitem#024.desc", "es": "Decodificador para desactivar el cierre de «Segment Address n.º 10»."}
+{"key": "muobj/mobj000/karakama/evtitem#025.nombre", "es": "Decodificador 11"}
+{"key": "muobj/mobj000/karakama/evtitem#025.desc", "es": "Decodificador para desactivar el cierre de «Segment Address n.º 11»."}
+{"key": "muobj/mobj000/karakama/evtitem#026.nombre", "es": "Decodificador 12"}
+{"key": "muobj/mobj000/karakama/evtitem#026.desc", "es": "Decodificador para desactivar el cierre de «Segment Address n.º 12»."}
+{"key": "muobj/mobj000/karakama/evtitem#027.nombre", "es": "Decodificador 13"}
+{"key": "muobj/mobj000/karakama/evtitem#027.desc", "es": "Decodificador para desactivar el cierre de «Segment Address n.º 13»."}
+{"key": "muobj/mobj000/karakama/evtitem#028.nombre", "es": "Decodificador 14"}
+{"key": "muobj/mobj000/karakama/evtitem#028.desc", "es": "Decodificador para desactivar el cierre de «Segment Address n.º 14»."}
+{"key": "muobj/mobj000/karakama/evtitem#029.nombre", "es": "Decodificador 15"}
+{"key": "muobj/mobj000/karakama/evtitem#029.desc", "es": "Decodificador para desactivar el cierre de «Segment Address n.º 15»."}
+{"key": "muobj/mobj000/karakama/evtitem#030.nombre", "es": "Decodificador 16"}
+{"key": "muobj/mobj000/karakama/evtitem#030.desc", "es": "Decodificador para desactivar el cierre de «Segment Address n.º 16»."}
+{"key": "muobj/mobj000/karakama/evtitem#031.nombre", "es": "Decodificador 17"}
+{"key": "muobj/mobj000/karakama/evtitem#031.desc", "es": "Decodificador para desactivar el cierre de «Segment Address n.º 17»."}
+{"key": "muobj/mobj000/karakama/evtitem#032.nombre", "es": "Decodificador 18"}
+{"key": "muobj/mobj000/karakama/evtitem#032.desc", "es": "Decodificador para desactivar el cierre de «Segment Address n.º 18»."}
+{"key": "muobj/mobj000/karakama/evtitem#033.nombre", "es": "Decodificador 19"}
+{"key": "muobj/mobj000/karakama/evtitem#033.desc", "es": "Decodificador para desactivar el cierre de «Segment Address n.º 19»."}
+{"key": "muobj/mobj000/karakama/evtitem#034.nombre", "es": "Decodificador 20"}
+{"key": "muobj/mobj000/karakama/evtitem#034.desc", "es": "Decodificador para desactivar el cierre de «Segment Address n.º 20»."}
+{"key": "muobj/mobj000/karakama/evtitem#035.nombre", "es": "Carta PM A"}
+{"key": "muobj/mobj000/karakama/evtitem#035.desc", "es": "Carta promocional del juego de cartas."}
+{"key": "muobj/mobj000/karakama/evtitem#036.nombre", "es": "Carta PM B"}
+{"key": "muobj/mobj000/karakama/evtitem#036.desc", "es": "Carta promocional del juego de cartas."}
+{"key": "muobj/mobj000/karakama/evtitem#037.nombre", "es": "Carta PM C"}
+{"key": "muobj/mobj000/karakama/evtitem#037.desc", "es": "Carta promocional del juego de cartas."}
+{"key": "muobj/mobj000/karakama/evtitem#038.nombre", "es": "Carta PM D"}
+{"key": "muobj/mobj000/karakama/evtitem#038.desc", "es": "Carta promocional del juego de cartas."}
+{"key": "muobj/mobj000/karakama/evtitem#039.nombre", "es": "Carta PM E"}
+{"key": "muobj/mobj000/karakama/evtitem#039.desc", "es": "Carta promocional del juego de cartas."}
+{"key": "muobj/mobj000/karakama/evtitem#040.nombre", "es": "Carta PM F"}
+{"key": "muobj/mobj000/karakama/evtitem#040.desc", "es": "Carta promocional del juego de cartas."}
+{"key": "muobj/mobj000/karakama/evtitem#041.nombre", "es": "Carta PM G"}
+{"key": "muobj/mobj000/karakama/evtitem#041.desc", "es": "Carta promocional del juego de cartas."}
+{"key": "muobj/mobj000/karakama/evtitem#042.nombre", "es": "Carta PM H"}
+{"key": "muobj/mobj000/karakama/evtitem#042.desc", "es": "Carta promocional del juego de cartas."}
+{"key": "muobj/mobj000/karakama/evtitem#043.nombre", "es": "Carta PM I"}
+{"key": "muobj/mobj000/karakama/evtitem#043.desc", "es": "Carta promocional del juego de cartas."}
+{"key": "muobj/mobj000/karakama/evtitem#044.nombre", "es": "Carta PM J"}
+{"key": "muobj/mobj000/karakama/evtitem#044.desc", "es": "Carta promocional del juego de cartas."}
+{"key": "muobj/mobj000/karakama/evtitem#045.nombre", "es": "Carta PM K"}
+{"key": "muobj/mobj000/karakama/evtitem#045.desc", "es": "Carta promocional del juego de cartas."}
+{"key": "muobj/mobj000/karakama/evtitem#046.nombre", "es": "Carta PM L"}
+{"key": "muobj/mobj000/karakama/evtitem#046.desc", "es": "Carta promocional del juego de cartas."}
+{"key": "muobj/mobj000/karakama/evtitem#047.nombre", "es": "Carta PM M"}
+{"key": "muobj/mobj000/karakama/evtitem#047.desc", "es": "Carta promocional del juego de cartas."}
+{"key": "muobj/mobj000/karakama/evtitem#048.nombre", "es": "Carta PM N"}
+{"key": "muobj/mobj000/karakama/evtitem#048.desc", "es": "Carta promocional del juego de cartas."}
+{"key": "muobj/mobj000/karakama/evtitem#049.nombre", "es": "Carta PM O"}
+{"key": "muobj/mobj000/karakama/evtitem#049.desc", "es": "Carta promocional del juego de cartas."}
+{"key": "muobj/mobj000/karakama/evtitem#050.nombre", "es": "Carta PM P"}
+{"key": "muobj/mobj000/karakama/evtitem#050.desc", "es": "Carta promocional del juego de cartas."}
+{"key": "muobj/mobj000/karakama/evtitem#051.nombre", "es": "Carta PM Q"}
+{"key": "muobj/mobj000/karakama/evtitem#051.desc", "es": "Carta promocional del juego de cartas."}
+{"key": "muobj/mobj000/karakama/evtitem#052.nombre", "es": "Mazo de inicio"}
+{"key": "muobj/mobj000/karakama/evtitem#052.desc", "es": "Mazo de inicio del juego de cartas."}
+{"key": "muobj/mobj000/karakama/evtitem#053.nombre", "es": "Sobre de cartas ##1"}
+{"key": "muobj/mobj000/karakama/evtitem#053.desc", "es": "Sobre ##1 del juego de cartas. "}
+{"key": "muobj/mobj000/karakama/evtitem#054.nombre", "es": "Sobre de cartas ##2"}
+{"key": "muobj/mobj000/karakama/evtitem#054.desc", "es": "Sobre ##2 del juego de cartas."}
 {"key": "muobj/mobj000/karakama/evtitem#055.nombre", "es": "Pieza de robot: cabeza"}
+{"key": "muobj/mobj000/karakama/evtitem#055.desc", "es": "Pieza de chatarra de forma extraña que parece que podría servir."}
+{"key": "muobj/mobj000/karakama/evtitem#056.nombre", "es": "Pieza de robot: brazo derecho"}
+{"key": "muobj/mobj000/karakama/evtitem#056.desc", "es": "Pieza de chatarra de forma extraña que parece tener muchos usos distintos."}
+{"key": "muobj/mobj000/karakama/evtitem#057.nombre", "es": "Pieza de robot: brazo izquierdo"}
+{"key": "muobj/mobj000/karakama/evtitem#057.desc", "es": "Pieza de chatarra de forma extraña que parece tener muchos usos distintos."}
 {"key": "muobj/mobj000/karakama/evtitem#058.nombre", "es": "Pieza de robot: torso"}
+{"key": "muobj/mobj000/karakama/evtitem#058.desc", "es": "Pieza de chatarra de forma extraña que se parece a un dragón."}
 {"key": "muobj/mobj000/karakama/evtitem#059.nombre", "es": "Pieza de robot: pierna derecha"}
+{"key": "muobj/mobj000/karakama/evtitem#059.desc", "es": "Pieza de chatarra de forma extraña que parece formar parte de un conjunto."}
+{"key": "muobj/mobj000/karakama/evtitem#060.nombre", "es": "Pieza de robot: pierna izquierda"}
+{"key": "muobj/mobj000/karakama/evtitem#060.desc", "es": "Pieza de chatarra de forma extraña que parece formar parte de un conjunto."}
+{"key": "muobj/mobj000/karakama/evtitem#061.nombre", "es": "Jugo S. de zanahoria"}
+{"key": "muobj/mobj000/karakama/evtitem#061.desc", "es": "Superjugo de zanahoria (la bebida favorita de Bunnie)."}
+{"key": "muobj/mobj000/karakama/evtitem#062.nombre", "es": "Llave de la armería"}
+{"key": "muobj/mobj000/karakama/evtitem#062.desc", "es": "Llave de la armería del Durandal."}
+{"key": "muobj/mobj000/karakama/evtitem#063.nombre", "es": "Llave de desbloqueo"}
+{"key": "muobj/mobj000/karakama/evtitem#063.desc", "es": "Tarjeta llave que contiene el código de desbloqueo de la cubierta deslizante."}
+{"key": "muobj/mobj000/karakama/evtitem#064.nombre", "es": "Llave del taladro"}
+{"key": "muobj/mobj000/karakama/evtitem#064.desc", "es": "Llave para obtener premios raros."}
+{"key": "muobj/mobj000/karakama/evtitem#065.nombre", "es": "Llave del taladro"}
+{"key": "muobj/mobj000/karakama/evtitem#065.desc", "es": "Llave para obtener premios raros."}
+{"key": "muobj/mobj000/karakama/evtitem#066.nombre", "es": "Llave del taladro"}
+{"key": "muobj/mobj000/karakama/evtitem#066.desc", "es": "Llave para obtener premios raros."}
+{"key": "muobj/mobj000/karakama/evtitem#067.nombre", "es": "Llave del taladro"}
+{"key": "muobj/mobj000/karakama/evtitem#067.desc", "es": "Llave para obtener premios raros."}
+{"key": "muobj/mobj000/karakama/evtitem#068.nombre", "es": "Llave del taladro"}
+{"key": "muobj/mobj000/karakama/evtitem#068.desc", "es": "Llave para obtener premios raros."}
+{"key": "muobj/mobj000/karakama/evtitem#069.nombre", "es": "Objeto de equipo"}
+{"key": "muobj/mobj000/karakama/evtitem#069.desc", "es": "Datos de relleno de Objeto de equipo."}
+{"key": "muobj/mobj000/karakama/evtitem#070.nombre", "es": "Detector de peces"}
+{"key": "muobj/mobj000/karakama/evtitem#070.desc", "es": "Objeto que permite atrapar peces con las manos."}
+{"key": "muobj/mobj000/karakama/evtitem#071.nombre", "es": "Anillo de compromiso"}
+{"key": "muobj/mobj000/karakama/evtitem#071.desc", "es": "No pierdas este objeto, o si no#62"}
