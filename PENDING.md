@@ -103,7 +103,6 @@ Lote u-m-n-008, para ver en pantalla:
 
 U.M.N., lo que queda después de revisar las dudas:
 
-- [ ] Ukun no tiene ficha en `characters/`: faltan su género y su voz.
 - [ ] `sed/umn/9006#009`, `9077#005`: «n.º ##667/669» puede duplicar el signo de número. → verlo en pantalla y, si se duplica, quitar «n.º».
 - [ ] `sed/umn/9140#001`, `9147#007`, `9156#011`, `9158#001`, `9200#007`, `9224#001`, `9224#005`, `9191#009`: citan frases del juego que no aparecen en los textos extraídos. → cotejar al oírlas o verlas en el juego.
 

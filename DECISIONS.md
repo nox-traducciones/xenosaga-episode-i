@@ -57,3 +57,4 @@ Lo que el usuario decidió, con fecha, para no volver a discutirlo. Una regla de
 - **2026-12-05** El alias «Encantador de Serpientes» va en femenino solo donde nombra a Raz como persona (`sed/umn/0077#024`); como firma y para Lev, en masculino (GLOSSARY.md).
 - **2026-12-05** «Gaignun Sr.» (*senior*) → «Gaignun sénior», para que no se lea «señor».
 - **2026-12-05** `sed/umn/0038#012`, *munitions appropriations*: se lee como el uso armamentístico del acelerador.
+- **2026-12-05** Ficha de Ukun aprobada: masculino (por *ボク* en la versión de apoyo), tú con Shion y voz casual (characters/ukun.md).
