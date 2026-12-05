@@ -1,0 +1,58 @@
+{"key": "think/think001#0262", "es": "\n               <Ataque normal>\n"}
+{"key": "think/think001#0290", "es": "　El personaje de más a la izquierda en la Ventana de turnos\n　del grupo (GTW), abajo a la derecha de la pantalla, actúa\n　primero. Luego sigue el que está al lado del personaje\n　de más a la izquierda."}
+{"key": "think/think001#035e", "es": "　El orden se rehace cuando los iconos de los personajes\n　desaparecen de la GTW. Los personajes que no aparecen\n　en la GTW no pueden actuar hasta que se\n　reorganice el orden."}
+{"key": "think/think001#0424", "es": "　Presiona izquierda/derecha en los botones de dirección para\n　elegir el objetivo y presiona  {1E:1C}  o  {1E:1D}  para hacer\n　un Ataque normal."}
+{"key": "think/think001#04aa", "es": "　Hay tres tipos de enemigos:\n　{1E:3A} , {1E:3B}  y  {1E:3C}.\n　Al elegir el objetivo, se marcan como\n　{1E:3D}, {1E:3E} y {1E:3F}."}
+{"key": "think/think001#0534", "es": "　Cada Ataque normal usa 2 AP. Como recibes 4 AP\n　en cada turno, puedes hacer hasta dos\n　Ataques normales."}
+{"key": "think/think001#05c4", "es": "　Como regla básica,  {1E:1C}  es un ataque físico y  {1E:1D}\n　es un ataque de tipo Éter. Las descripciones de los\n　ataques de tipo Éter se muestran en rojo."}
+{"key": "think/think001#0710", "es": "\n                 <Técnicas>\n"}
+{"key": "think/think001#073e", "es": "　Se requieren 6 AP para usar una Técnica. Si solo atacas\n　una vez y usas   {1E:1E}   para terminar el turno, 2 AP\n　pasan al turno siguiente.\n　(Defenderse es otro método eficaz.)"}
+{"key": "think/think001#0806", "es": "　Como recibes 4 AP en cada turno, se suman a los\n　2 que pasaron, para un total de 6 AP."}
+{"key": "think/think001#088a", "es": "　Si solo atacas una vez y usas {1E:1E} para terminar el turno,\n　2 AP pasan al turno siguiente.\n\n　(Defenderse es otro método eficaz.)"}
+{"key": "think/think001#0930", "es": "　Ahora puedes usar una Técnica con los 6 AP.\n　Para usar una Técnica hay que ingresar\n　comandos específicos."}
+{"key": "think/think001#0a04", "es": "　<Técnicas de Shion>\n　{1E:1C}{1E:1C}{1E:1B}　 Estallido Relámpago\n　{1E:1D}{1E:1D}{1E:1B}　 Rayo Hechizo"}
+{"key": "think/think001#0a72", "es": "　<Técnicas de KOS-MOS>\n　{1E:1C}{1E:1C}{1E:1B}　 R・BLADE\n　{1E:1D}{1E:1D}{1E:1B}　 R・CANNON\n　{1E:1B}          F・GSHOT o F・MSHOT"}
+{"key": "think/think001#0ae8", "es": "　¡Advertencia!\n　Los ataques de subarma, que se hacen al presionar  {1E:1B},\n　solo se pueden usar cierto número de veces por combate."}
+{"key": "think/think001#0b66", "es": "　Para saber si se puede usar, mira el panel a la derecha\n　del panel de botones. El contenido es:\n　Munición→EP consumido→AP requerido. El ataque solo\n　se puede usar si se cumplen todos los requisitos."}
+{"key": "think/think001#0c8c", "es": "\n                    <Submenú>\n"}
+{"key": "think/think001#0cbe", "es": "　Al presionar  {1E:1E}  sin hacer nada más,\n　aparece el submenú."}
+{"key": "think/think001#0d22", "es": "　[ÉTER] (consume 4 AP)\n　Usa los Éter asignados. Se requiere EP para\n　usar Éter."}
+{"key": "think/think001#0d9a", "es": "　[OBJETO] (consume 3 AP)\n　Usa los objetos que tienes. Si el objeto que quieres tiene\n　una W al lado, se puede usar como Objeto W."}
+{"key": "think/think001#0e2c", "es": "　<Cómo usar Objeto W>\n　Se requieren 6 AP para usar Objeto W. Pon el cursor sobre\n　un objeto y presiona  {1E:1D}  para elegirlo."}
+{"key": "think/think001#0eaa", "es": "　El objeto afecta a todo el grupo.\n　Sin embargo, se usan dos objetos, así que Objeto W solo\n　funciona si tienes al menos dos del mismo objeto."}
+{"key": "think/think001#0f5c", "es": "　[MOVER] (consume 2 AP)\n　Cambia de posición en combate. Las formas de atacar\n　y el daño recibido cambian según\n　la ubicación."}
+{"key": "think/think001#1008", "es": "　[A.G.W.S.] (consume 4 AP)\n　Subes al A.G.W.S. asignado.　Los personajes sin un\n　A.G.W.S. asignado no pueden usar este comando."}
+{"key": "think/think001#10a4", "es": "　[DEFENSA] (consume 2 AP)\n　Reduce el daño recibido. Úsala también para\n　acumular AP para una Técnica."}
+{"key": "think/think001#1126", "es": "　En este juego no existe el comando «Huida». Para huir\n　de un combate debes usar un «Kit de escape»\n　o el «Adiós» de Shion."}
+{"key": "think/think001#11ce", "es": "\n                    <Impulso>\n"}
+{"key": "think/think001#11f8", "es": "　La Barra de Impulso sube cada vez que acierta un Ataque\n　normal o una Técnica. Cuando se llena por completo,\n　el Contador de Impulso sube en 1."}
+{"key": "think/think001#1298", "es": "　Como es difícil subir el contador en este combate,\n　pondremos el Contador de Impulso en 2."}
+{"key": "think/think001#131e", "es": "　Para usar Impulso, el personaje debe tener al menos\n　1 en el Contador de Impulso y no aparecer en la GTW\n　de la esquina inferior derecha de la pantalla."}
+{"key": "think/think001#13c6", "es": "　Los personajes que pueden usar Impulso aparecen al presionar\n　el botón R1 o el botón R2.\n\n　(Los personajes sin Impulso no aparecen.)"}
+{"key": "think/think001#1478", "es": "　Los personajes mostrados se asignan a\n　{1E:1C} , {1E:1D}  y  {1E:1B} , empezando por la izquierda."}
+{"key": "think/think001#14de", "es": "　Al presionar el botón correspondiente, puedes hacer que\n　el personaje se adelante y actúe justo después de que\n　termine la acción del personaje actual."}
+{"key": "think/think001#1582", "es": "　Además, se puede usar Impulso durante el ataque enemigo\n　presionando el botón R1 o el botón R2.\n\n　(Tu turno llegará cuando termine el turno enemigo.)"}
+{"key": "think/think001#1640", "es": "\n                    <Casilla de evento>\n"}
+{"key": "think/think001#1670", "es": "　La casilla pequeña a la izquierda de la GTW cambia en el\n　siguiente orden con cada turno:\n\n　　　{1E:22}→{1E:1F}→{1E:20}→{1E:21}"}
+{"key": "think/think001#16ec", "es": "　¡Esta es la Casilla de evento! ⇒⇒"}
+{"key": "think/think001#1718", "es": "\n         Efectos de los iconos de casilla\n"}
+{"key": "think/think001#174a", "es": "\n　　　{1E:1F}⇔ «Más golpes críticos»\n\n　　　Aumenta la probabilidad de Golpes críticos."}
+{"key": "think/think001#17a8", "es": "\n　{1E:1F} Nota: ¡Si este icono aparece en el turno enemigo,\n　　　　　　aumenta su probabilidad de Golpes críticos!"}
+{"key": "think/think001#1826", "es": "\n　　　{1E:20}⇔ «Sube más la Barra de Impulso»\n\n　　　Es más fácil subir la Barra de Impulso."}
+{"key": "think/think001#1884", "es": "\n　　　{1E:21}⇔ «Más Puntos especiales»\n\n　　　Ganas más Puntos especiales."}
+{"key": "think/think001#18d2", "es": "\n          ¿Qué son los Puntos especiales?\n"}
+{"key": "think/think001#1904", "es": "　Se ganan puntos al vencer enemigos. Con los Puntos\n　especiales, puedes aumentar y evolucionar las habilidades\n　de los personajes más allá de las subidas de nivel normales."}
+{"key": "think/think001#19bc", "es": "　[Pts.E] (puntos de Éter)\n　Úsalos para evolucionar hechizos de Éter o pasar hechizos\n　a otros personajes."}
+{"key": "think/think001#1a34", "es": "　[Pts.H] (puntos de Habilidad)\n　Extrae habilidades de los accesorios."}
+{"key": "think/think001#1a7e", "es": "　[Pts.T] (puntos de Técnica)\n　Cambia los parámetros básicos de los personajes."}
+{"key": "think/think001#1ad4", "es": "\n               <Combate real>\n"}
+{"key": "think/think001#1b02", "es": "　Desde ahora, los enemigos atacarán. Vigila el orden de\n　ataque para no recibir daño innecesario."}
+{"key": "think/think001#1b86", "es": "　Vence primero al enemigo de la derecha, ya que puede\n　atacar a todos a la vez."}
+{"key": "think/think001#1be6", "es": "　Como el enemigo del centro tiene mucho HP, conviene\n　vencerlo con Técnicas."}
+{"key": "think/think001#1c56", "es": "　Los enemigos se dividen en tres tipos.\n　Algunos ataques son eficaces contra ciertos tipos,\n　así que estudia la descripción de cada ataque."}
+{"key": "think/think001#1cf0", "es": "　En la GTW aparecen los siguientes iconos:　\n　・{1E:3A}＆{1E:3D}⇔ «Tipo Bio»\n　・{1E:3B}＆{1E:3E}⇔ «Tipo Mec»\n　・{1E:3C}＆{1E:3F}⇔ «Tipo Gnosis»"}
+{"key": "think/think001#1d98", "es": "　Vence a este enemigo con una Técnica."}
+{"key": "think/think001#1e58", "es": "　Granada　　E/F\n"}
+{"key": "think/think001#1e80", "es": "　Observando"}
+{"key": "think/think001#1eca", "es": "　Bala de energía　　E/L\n"}
+{"key": "think/think001#1f3c", "es": "　Observando"}

@@ -146,3 +146,27 @@ Lote interfaz-004, decisiones sin regla (ya guardadas en `translation/`; claves 
 Lote interfaz-004, para ver en pantalla:
 
 - [ ] Páginas de ayuda a 32 columnas (`a44918` y `a44a88` con un renglón más), renglón «Automático» (`a428d8`, `a42930`, `a42990`), galería de `exe/OV11` (renglones de unos 50 caracteres; «？» en `a0c130`–`a0c190`), frases partidas entre cajas (`a491e5`/`a49205`, `a49485`/`a494a5`, `a49645`–`a496a5`, `a4dcfd`) y si los títulos en mayúsculas (`a47f00`–`a482d0`) dibujan ¿ y tildes.
+
+Lote combate-002, líneas delicadas (solución provisional, ya guardada en `translation/`; las mismas frases de `think/think050` —`#0a6c`, `#0abc`, `#0b22`, `#0b6c`, `#0c02`— reciben el mismo texto como copias idénticas):
+
+- [ ] `think/think089#05a0` (delicadas, E-23, E-20): `"I HATE ♂!"` → `«¡ODIO a los ♂!»`. Sin cambios. Por qué: el símbolo ♂ como palabra es un rasgo de Mintia que ya trae el japonés («♂はキライ！») y el inglés lo conservó. En español se lee igual («los machos»), así que dejarlo es el equivalente natural; el artículo «los» lo hace gramatical y marca el plural. «ODIO» va en mayúsculas como el original (E-56). La fuente ya lo dibuja, porque el inglés lo usa. Alternativa: «¡ODIO a los hombres!», sin el símbolo, si se prefiere que se lea sin esfuerzo.
+- [ ] `think/think089#05f0` (delicadas, E-23, E-30): `"Didn't you hear me?! I HATE ♂!"` → `«¡¿No me oyeron?! ¡ODIO a los ♂!»`. Antes: «¡¿No me oíste?!...». Por qué: ♂, como en `#05a0`. En esta pelea, Mintia le habla al grupo de «ustedes» («que usan», «no pueden usarlas», de «あんたたち» en el japonés), y el plural sirve tanto si le reclama al grupo como si va por uno solo; el singular solo sirve en el segundo caso. Alternativa: «¡¿No me oíste?!», si en el juego se ve que se lo dice a un solo personaje.
+- [ ] `think/think089#0656` (delicadas, E-23): `"Bibo!"` → `«¡Bibo!»`. Sin cambios. Por qué: el japonés solo dice «ビボ！！» y la palabra no aparece en ningún otro texto. Puede ser un nombre, porque la línea siguiente es una orden a alguien («¡Absórbele la vida...!»), o un grito sin significado. Si se adapta, se inventa un dato (E-23). Alternativa: ninguna que no agregue datos. Si en el juego resulta ser un nombre (aparece o actúa algo al decirlo), pasarlo al glosario sin traducir.
+- [ ] `think/think089#06a0` (delicadas, E-23): `"Drain the life of this wretched ♂!"` → `«¡Absórbele la vida a ese miserable ♂!»`. Sin cambios. Por qué: ♂, como en `#05a0`; «miserable» sigue al inglés (el japonés trae un insulto tapado, «○○な»), y «absorber» va con «Absorción de EP» del glosario. El imperativo con tú supone que le ordena a uno solo (quizá a quien llama en `#0656`). Alternativa: «¡A absorberle la vida a ese miserable ♂!», que no dice a cuántos les ordena.
+- [ ] `think/think089#0736` (delicadas, E-23): `" What a pathetic ♂!"` → `«¡Qué ♂ tan patético!»`. Sin cambios. Por qué: ♂, como en `#05a0`; «patético» concuerda en masculino con el símbolo (E-40). La comilla mal puesta del original (`\n" What`) quedó como en los demás mensajes (`\n «`), sin tocar el salto. Alternativa: «¡Qué hombre tan patético!», si se quita el símbolo en todas.
+
+Lote combate-002, decisiones sin regla (ya guardadas en `translation/`; claves de `think/`):
+
+- [ ] (traductor, E-): tutoriales con tú; en los gritos y órdenes, tú o plural según a quién parece hablar el personaje (`think000#17c6`-`#24c0`, `think011`, `think057`, `think089`).
+- [ ] (traductor, G-): «Counter Boost» → «Impulso de contraataque», «Booster» → «propulsor», «Ether str down» → «Fue. etérica baja», «Stamina Down» → «Resistencia baja», «Poison atk» → «Atq. venenoso», «Instant KO (Rare)» → «KO instantáneo (raro)», «Special Points» → «Puntos especiales».
+- [ ] (traductor, G-): nombres de ataques enemigos fuera del glosario, propuestos en este lote; quedan sin traducir *Aird*, *Gigapure*, R・BLADE, R・CANNON, F・GSHOT y F・MSHOT. → revisarlos antes de pasarlos al glosario.
+- [ ] `think040#0ae4`, `#0b2c`, `#0b78`, `#0bb0` (revisor y corrector, E-2): sentido dudoso de «one move ago» (quedó «un movimiento antes») y de «consciousness». → verlo en el juego.
+- [ ] `think003#014a` (corrector, E-50): los iconos quedan entre el verbo y el sustantivo, como en el original. → ver si se lee bien. No se movieron.
+- [ ] `think042#0446`, `#052a`, `think006#026e`, `think059#03ac` (revisor, G-3): «Beam» en nombres de ataque pasó a «Láser»; para *beam weapon* DECISIONS fija «arma de rayos». → confirmar el término.
+- [ ] `think000#219a`, `#21bc`, `#245a`, `think011#0706`, `#073a` (traductor y revisor, E-40): género sin datos del destinatario o del hablante.
+- [ ] `think001#174a`, `#17a8` (revisor y corrector, E-59): «Golpes críticos» con mayúscula a media frase.
+- [ ] (corrector, E-50): «Embestida campeona» (`think051#0238`), «Shion y Jr...» (`think040#0be6`), «Haaa... haaa...» (`think000#247e`), «los Éter» (`think001#0d22`).
+
+Lote combate-002, para ver en pantalla:
+
+- [ ] (traductor, T-3): etiquetas de ataque y avisos más anchos que el original, sobre todo `think021` y `think008`; alineación de la tabla de técnicas (`think001#0a72`).
