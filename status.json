@@ -3,13 +3,13 @@
  "status": "beta",
  "stage": "Prueba en el juego",
  "version": "0.9.0",
- "lines": 15573,
- "done": 15573,
+ "lines": 15587,
+ "done": 15587,
  "sections": [
   {
    "name": "Interfaz",
-   "lines": 2263,
-   "done": 2263,
+   "lines": 2277,
+   "done": 2277,
    "common": true
   },
   {
@@ -60,7 +60,7 @@
    "n": 2,
    "name": "Inventario y costo",
    "state": "done",
-   "note": "15.573 líneas"
+   "note": "15.587 líneas"
   },
   {
    "n": 3,

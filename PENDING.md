@@ -30,6 +30,11 @@ Se deciden al ver la pantalla.
 
 ## De los lotes
 
+Prueba de la 0.9.0, textos que el extractor se salta:
+
+- [ ] `exe/SLUS_204` (técnico, extractor): quedan más rótulos de los menús que empiezan con el byte 01 y no se exportan: «Reserve», «Current», «Price», «Equip», «Target», «Stock», «Result», «Total», «Weight», «Wait», «Speed», «Tech», «Num» y las siglas de las características («Str», «Vit», «Eatk», «Edef», «Dex», «Eva», «Agl»...). → verlos en el juego, decidir los nombres y agregarlos a `TAGGED` (`tools/exe.py`). Por qué: sin ver el ancho ni decidir las siglas.
+- [ ] Combate, barra de abajo (técnico): «CHANGE» y «BOOST» salen en inglés y no se sabe si son texto o imagen. → ubicarlos. Por qué: no se buscaron a fondo.
+
 - [ ] `think/` (orquestador, G-): la letra «S» de las etiquetas («Hyper-rocket Launcher P/S», «E/B/S») no se sabe a qué tipo corresponde (la llevan los ataques que causan un estado: ¿«Special» o «Status»?). → mirarlo en el juego o en el tutorial del combate; si es la inicial de un tipo, adaptarla como las demás (DECISIONS 2026-12-01). Por qué: sin saberlo no se puede adaptar.
 
 - [ ] `golden.jsonl` O-1 (set de oro, E-40): el caso exige «preocupada», pero el traductor evitó marcar el género («me preocupan todos») y es válido. → la próxima vez que se toque el set, dejar solo `no_debe: ["preocupado"]`. Por qué: cambiar el set obliga a aprobarlo y probarlo otra vez; la prueba oro-001 se aceptó así.

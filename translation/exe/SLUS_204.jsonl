@@ -171,6 +171,7 @@
 {"key": "exe/SLUS_204#4c6f08", "es": "Equipar\nQuitar\nPiloto"}
 {"key": "exe/SLUS_204#4c6f20", "es": "Asignar\nQuitar\nCancelar"}
 {"key": "exe/SLUS_204#4c6f38", "es": "Menú         Grupo"}
+{"key": "exe/SLUS_204#4c72e0", "es": "Tiempo"}
 {"key": "exe/SLUS_204#4c72f0", "es": "No hay objetos."}
 {"key": "exe/SLUS_204#4c7300", "es": "¡Objeto obtenido!"}
 {"key": "exe/SLUS_204#4c7310", "es": "Sube de nivel"}
@@ -306,6 +307,10 @@
 {"key": "exe/SLUS_204#4da8a8", "es": "Éter"}
 {"key": "exe/SLUS_204#4da8b0", "es": "Objetos"}
 {"key": "exe/SLUS_204#4da8b8", "es": "Menú"}
+{"key": "exe/SLUS_204#4da8c0", "es": "Dinero"}
+{"key": "exe/SLUS_204#4da8c8", "es": "Tiempo"}
+{"key": "exe/SLUS_204#4da8f0", "es": "Sig.Lv"}
+{"key": "exe/SLUS_204#4da960", "es": "Dinero"}
 {"key": "exe/SLUS_204#4da9f8", "es": "ranura 2"}
 {"key": "exe/SLUS_204#4daa00", "es": "ranura 1"}
 {"key": "exe/SLUS_204#4daa08", "es": "Formatear"}
@@ -315,6 +320,8 @@
 {"key": "exe/SLUS_204#4daa50", "es": "Sí\nNo"}
 {"key": "exe/SLUS_204#4daa58", "es": "Anular"}
 {"key": "exe/SLUS_204#4daa60", "es": "Elegir"}
+{"key": "exe/SLUS_204#4daa68", "es": "Dinero"}
+{"key": "exe/SLUS_204#4daa70", "es": "Tiempo"}
 {"key": "exe/SLUS_204#4daab8", "es": "Objetos"}
 {"key": "exe/SLUS_204#4daac0", "es": "Cancelar."}
 {"key": "exe/SLUS_204#4daae8", "es": "Ordenar"}
@@ -351,6 +358,7 @@
 {"key": "exe/SLUS_204#4daf70", "es": "Sí\nNo"}
 {"key": "exe/SLUS_204#4daf80", "es": "Menú"}
 {"key": "exe/SLUS_204#4daf88", "es": "Elegir"}
+{"key": "exe/SLUS_204#4db070", "es": "Dinero"}
 {"key": "exe/SLUS_204#4db078", "es": "Grupo"}
 {"key": "exe/SLUS_204#4db080", "es": " : Fin"}
 {"key": "exe/SLUS_204#4db088", "es": " : Sig."}
@@ -365,6 +373,7 @@
 {"key": "exe/SLUS_204#4db158", "es": "Salir"}
 {"key": "exe/SLUS_204#4db160", "es": "Sí\nNo"}
 {"key": "exe/SLUS_204#4db170", "es": "Elegir"}
+{"key": "exe/SLUS_204#4db190", "es": "Dinero"}
 {"key": "exe/SLUS_204#4db1a0", "es": "Pagar"}
 {"key": "exe/SLUS_204#4db1b8", "es": "Objetivo"}
 {"key": "exe/SLUS_204#4db230", "es": "Balas"}
