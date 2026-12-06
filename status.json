@@ -2,7 +2,7 @@
  "updated": "2026-12-05",
  "status": "beta",
  "stage": "Prueba en el juego",
- "version": "0.9.0",
+ "version": "0.9.1",
  "lines": 15587,
  "done": 15587,
  "sections": [
@@ -100,6 +100,16 @@
   }
  ],
  "changes": [
+  {
+   "version": "0.9.1",
+   "date": "2026-12-05",
+   "title": "Arreglos de la primera prueba en el combate.",
+   "items": [
+    "Los mensajes del combate, que salían en inglés, ahora salen en español.",
+    "Comandos del combate que faltaban, en español.",
+    "«Tiempo», «Dinero» y siguiente nivel en el resultado del combate y los menús."
+   ]
+  },
   {
    "version": "0.9.0",
    "date": "2026-12-05",
